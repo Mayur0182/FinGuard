@@ -28,15 +28,27 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-# Download precomputed models and database
+# Download runtime assets
 RUN python -c "import urllib.request, zipfile, os; \
 urllib.request.urlretrieve('https://github.com/Mayur0182/FinGuard/releases/download/v1.0.0/FinGuard-Lite.zip', '/tmp/runtime.zip'); \
 zipfile.ZipFile('/tmp/runtime.zip').extractall('/app'); \
 os.remove('/tmp/runtime.zip')"
+
+# Verify database exists
+RUN ls -lh /app/data/processed/ && \
+    test -s /app/data/processed/finguard_india.duckdb
+
+# Verify DuckDB connection
+RUN python -c "import duckdb; \
+conn=duckdb.connect('/app/data/processed/finguard_india.duckdb', read_only=True); \
+print(conn.execute('SELECT table_schema, table_name FROM information_schema.tables').fetchall()); \
+conn.close(); \
+print('DuckDB connection successful')"
 
 # Copy compiled frontend
 COPY --from=frontend-builder /app/frontend/dist/ ./frontend/dist/
 
 EXPOSE 8000
 
-CMD ["sh", "-c", "exec uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
+# Validate database before starting server
+CMD ["sh", "-c", "test -s /app/data/processed/finguard_india.duckdb || { echo 'ERROR: DuckDB database missing'; exit 1; }; exec uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
