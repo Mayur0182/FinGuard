@@ -35,12 +35,12 @@ upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-08,Actual
 upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-09,Actual,240683.8,,,,,Exponential Smoothing
 upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-10,Actual,254666.92,,,,,Exponential Smoothing
 upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-11,Actual,247150.06,,,,,Exponential Smoothing
-upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-12,Forecast,253294.362,250699.549,255889.175,249326.015,257262.71,Exponential Smoothing
-upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-01,Forecast,257301.217,253631.597,260970.837,251689.126,262913.308,Exponential Smoothing
-upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-02,Forecast,252090.028,247595.68,256584.377,245216.649,258963.408,Exponential Smoothing
-upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-03,Forecast,268637.5,263447.873,273827.127,260700.805,276574.195,Exponential Smoothing
-upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-04,Forecast,266764.02,260961.841,272566.199,257890.525,275637.515,Exponential Smoothing
-upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-05,Forecast,274264.777,267908.808,280620.745,264544.35,283985.203,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-12,Forecast,253295.308,250272.977,256317.639,248673.141,257917.474,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-01,Forecast,257302.946,253028.724,261577.167,250766.215,263839.676,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-02,Forecast,252088.076,246853.245,257322.906,244082.248,260093.903,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-03,Forecast,268641.149,262596.488,274685.811,259396.816,277885.482,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-04,Forecast,266767.279,260009.142,273525.416,256431.801,277102.757,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-05,Forecast,274268.618,266865.45,281671.787,262946.669,285590.568,Exponential Smoothing
 upi_value_crore,Official RBI UPI Monthly Value,INR crore,2023-12,Actual,1822949.0,,,,,Exponential Smoothing
 upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-01,Actual,1841084.0,,,,,Exponential Smoothing
 upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-02,Actual,1827869.0,,,,,Exponential Smoothing
@@ -77,12 +77,12 @@ upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-08,Actual,2982356.
 upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-09,Actual,2937397.0,,,,,Exponential Smoothing
 upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-10,Actual,3152929.0,,,,,Exponential Smoothing
 upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-11,Actual,3112917.0,,,,,Exponential Smoothing
-upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-12,Forecast,3188810.76,3118738.333,3258883.187,3081646.312,3295975.209,Exponential Smoothing
-upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-01,Forecast,3231498.617,3132401.24,3330595.994,3079945.201,3383052.033,Exponential Smoothing
-upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-02,Forecast,3145669.312,3024300.308,3267038.316,2960055.043,3331283.582,Exponential Smoothing
-upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-03,Forecast,3361644.716,3221499.862,3501789.57,3147315.819,3575973.613,Exponential Smoothing
-upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-04,Forecast,3321547.371,3164860.661,3478234.082,3081920.38,3561174.363,Exponential Smoothing
-upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-05,Forecast,3410533.422,3238891.73,3582175.113,3148035.204,3673031.639,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-12,Forecast,3188409.625,3126931.901,3249887.349,3094389.385,3282429.864,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-01,Forecast,3231050.111,3144107.48,3317992.742,3098085.413,3364014.809,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-02,Forecast,3145219.874,3038737.333,3251702.416,2982372.042,3308067.706,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-03,Forecast,3361080.732,3238125.284,3484036.18,3173040.253,3549121.211,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-04,Forecast,3320941.747,3183473.377,3458410.117,3110706.1,3531177.394,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-05,Forecast,3409850.12,3259261.066,3560439.175,3179548.508,3640151.733,Exponential Smoothing
 cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-09,Actual,1.71,,,,,SARIMA
 cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-10,Actual,1.79,,,,,SARIMA
 cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-11,Actual,2.06,,,,,SARIMA

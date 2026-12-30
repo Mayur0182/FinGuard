@@ -28,3 +28,8 @@ data/processed/*.sqlite
 data/processed/*.parquet
 models/*.joblib
 .venv/
+
+/data/processed/
+/data/parquet/
+/data/official/
+/data/synthetic/

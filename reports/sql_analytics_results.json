@@ -2617,10 +2617,10 @@
           "change_bps": 0.0
         },
         {
-          "bank_group": "PSBs",
-          "nnpa_2324_pct": 0.8,
+          "bank_group": "SCBs",
+          "nnpa_2324_pct": 0.6,
           "nnpa_2425_pct": 0.5,
-          "change_bps": -30.0
+          "change_bps": -10.0
         },
         {
           "bank_group": "PVBs",
@@ -2629,10 +2629,10 @@
           "change_bps": 0.0
         },
         {
-          "bank_group": "SCBs",
-          "nnpa_2324_pct": 0.6,
+          "bank_group": "PSBs",
+          "nnpa_2324_pct": 0.8,
           "nnpa_2425_pct": 0.5,
-          "change_bps": -10.0
+          "change_bps": -30.0
         },
         {
           "bank_group": "SFBs",
@@ -3469,20 +3469,20 @@
       ],
       "preview": [
         {
-          "reporting_regime": "Pre-Jul 2024 Regime",
-          "months_count": 22,
-          "avg_monthly_vol_lakh": 2.227,
-          "avg_monthly_val_cr": 346.23,
-          "avg_fts_bps": 0.1655,
-          "avg_one_in_x": 61870.0
-        },
-        {
           "reporting_regime": "Jul 2024+ Regime",
           "months_count": 29,
           "avg_monthly_vol_lakh": 2.648,
           "avg_monthly_val_cr": 406.86,
           "avg_fts_bps": 0.1452,
           "avg_one_in_x": 92440.0
+        },
+        {
+          "reporting_regime": "Pre-Jul 2024 Regime",
+          "months_count": 22,
+          "avg_monthly_vol_lakh": 2.227,
+          "avg_monthly_val_cr": 346.23,
+          "avg_fts_bps": 0.1655,
+          "avg_one_in_x": 61870.0
         }
       ]
     },
@@ -4640,20 +4640,20 @@
           "avg_genuine_amt_inr": 30114.39
         },
         {
-          "merchant_category": "E-Commerce",
-          "txn_count": 54767,
-          "fraud_count": 502.0,
-          "fraud_rate_pct": 0.9166,
-          "avg_fraud_amt_inr": 123856.99,
-          "avg_genuine_amt_inr": 28671.23
-        },
-        {
           "merchant_category": "Fuel",
           "txn_count": 21929,
           "fraud_count": 201.0,
           "fraud_rate_pct": 0.9166,
           "avg_fraud_amt_inr": 154695.3,
           "avg_genuine_amt_inr": 30658.5
+        },
+        {
+          "merchant_category": "E-Commerce",
+          "txn_count": 54767,
+          "fraud_count": 502.0,
+          "fraud_rate_pct": 0.9166,
+          "avg_fraud_amt_inr": 123856.99,
+          "avg_genuine_amt_inr": 28671.23
         },
         {
           "merchant_category": "Entertainment",
@@ -4766,92 +4766,92 @@
         {
           "primary_account_type": "Current",
           "has_loan": 0,
-          "customer_count": 1689,
-          "avg_total_spend_inr": 141197.1,
-          "avg_balance_inr": 84277.34,
-          "avg_credit_score": 602.7,
+          "customer_count": 1685,
+          "avg_total_spend_inr": 146962.44,
+          "avg_balance_inr": 82595.74,
+          "avg_credit_score": 601.6,
           "avg_emi_inr": 0.0
         },
         {
           "primary_account_type": "Current",
           "has_loan": 1,
-          "customer_count": 16787,
-          "avg_total_spend_inr": 211123.78,
-          "avg_balance_inr": 84355.76,
-          "avg_credit_score": 599.6,
-          "avg_emi_inr": 2612.04
+          "customer_count": 17077,
+          "avg_total_spend_inr": 208938.96,
+          "avg_balance_inr": 84336.95,
+          "avg_credit_score": 599.5,
+          "avg_emi_inr": 2629.17
         },
         {
           "primary_account_type": "Fixed Deposit",
           "has_loan": 0,
-          "customer_count": 256,
-          "avg_total_spend_inr": 111750.49,
-          "avg_balance_inr": 82774.01,
-          "avg_credit_score": 597.5,
+          "customer_count": 260,
+          "avg_total_spend_inr": 93915.74,
+          "avg_balance_inr": 77836.86,
+          "avg_credit_score": 595.2,
           "avg_emi_inr": 0.0
         },
         {
           "primary_account_type": "Fixed Deposit",
           "has_loan": 1,
-          "customer_count": 1584,
-          "avg_total_spend_inr": 172196.04,
-          "avg_balance_inr": 81866.63,
-          "avg_credit_score": 599.1,
-          "avg_emi_inr": 2825.49
+          "customer_count": 1577,
+          "avg_total_spend_inr": 185286.25,
+          "avg_balance_inr": 82787.98,
+          "avg_credit_score": 601.2,
+          "avg_emi_inr": 2762.7
         },
         {
           "primary_account_type": "NRI",
           "has_loan": 0,
-          "customer_count": 317,
-          "avg_total_spend_inr": 103096.16,
-          "avg_balance_inr": 80171.8,
-          "avg_credit_score": 587.9,
+          "customer_count": 343,
+          "avg_total_spend_inr": 88328.54,
+          "avg_balance_inr": 84122.21,
+          "avg_credit_score": 593.1,
           "avg_emi_inr": 0.0
         },
         {
           "primary_account_type": "NRI",
           "has_loan": 1,
-          "customer_count": 1880,
-          "avg_total_spend_inr": 175782.63,
-          "avg_balance_inr": 82751.57,
-          "avg_credit_score": 601.6,
-          "avg_emi_inr": 2716.74
+          "customer_count": 2011,
+          "avg_total_spend_inr": 189736.03,
+          "avg_balance_inr": 83623.76,
+          "avg_credit_score": 600.7,
+          "avg_emi_inr": 2729.48
         },
         {
           "primary_account_type": "Salary",
           "has_loan": 0,
-          "customer_count": 1255,
-          "avg_total_spend_inr": 135433.69,
-          "avg_balance_inr": 81808.58,
-          "avg_credit_score": 598.8,
+          "customer_count": 1283,
+          "avg_total_spend_inr": 141319.85,
+          "avg_balance_inr": 81919.6,
+          "avg_credit_score": 601.5,
           "avg_emi_inr": 0.0
         },
         {
           "primary_account_type": "Salary",
           "has_loan": 1,
-          "customer_count": 10906,
-          "avg_total_spend_inr": 206784.28,
-          "avg_balance_inr": 84426.5,
+          "customer_count": 11198,
+          "avg_total_spend_inr": 203198.02,
+          "avg_balance_inr": 84227.11,
           "avg_credit_score": 599.8,
-          "avg_emi_inr": 2616.15
+          "avg_emi_inr": 2613.83
         },
         {
           "primary_account_type": "Savings",
           "has_loan": 0,
-          "customer_count": 3633,
-          "avg_total_spend_inr": 136591.11,
-          "avg_balance_inr": 83675.28,
-          "avg_credit_score": 598.3,
+          "customer_count": 3579,
+          "avg_total_spend_inr": 134762.91,
+          "avg_balance_inr": 84448.98,
+          "avg_credit_score": 597.7,
           "avg_emi_inr": 0.0
         },
         {
           "primary_account_type": "Savings",
           "has_loan": 1,
-          "customer_count": 41609,
-          "avg_total_spend_inr": 218230.94,
-          "avg_balance_inr": 84574.86,
+          "customer_count": 40903,
+          "avg_total_spend_inr": 219194.38,
+          "avg_balance_inr": 84566.88,
           "avg_credit_score": 599.8,
-          "avg_emi_inr": 2572.35
+          "avg_emi_inr": 2566.62
         }
       ]
     },
@@ -5523,15 +5523,6 @@
           "fraud_rate_pct": 0.094
         },
         {
-          "sender_bank": "Axis",
-          "receiver_bank": "SBI",
-          "corridor_type": "Inter-Bank",
-          "txn_count": 6325,
-          "total_value_crore": 0.84,
-          "fraud_count": 15.0,
-          "fraud_rate_pct": 0.2372
-        },
-        {
           "sender_bank": "SBI",
           "receiver_bank": "Yes Bank",
           "corridor_type": "Inter-Bank",
@@ -5539,6 +5530,15 @@
           "total_value_crore": 0.84,
           "fraud_count": 13.0,
           "fraud_rate_pct": 0.2066
+        },
+        {
+          "sender_bank": "Axis",
+          "receiver_bank": "SBI",
+          "corridor_type": "Inter-Bank",
+          "txn_count": 6325,
+          "total_value_crore": 0.84,
+          "fraud_count": 15.0,
+          "fraud_rate_pct": 0.2372
         },
         {
           "sender_bank": "SBI",
@@ -5550,15 +5550,6 @@
           "fraud_rate_pct": 0.2081
         },
         {
-          "sender_bank": "PNB",
-          "receiver_bank": "SBI",
-          "corridor_type": "Inter-Bank",
-          "txn_count": 6212,
-          "total_value_crore": 0.82,
-          "fraud_count": 13.0,
-          "fraud_rate_pct": 0.2093
-        },
-        {
           "sender_bank": "IndusInd",
           "receiver_bank": "SBI",
           "corridor_type": "Inter-Bank",
@@ -5566,6 +5557,15 @@
           "total_value_crore": 0.82,
           "fraud_count": 15.0,
           "fraud_rate_pct": 0.2393
+        },
+        {
+          "sender_bank": "PNB",
+          "receiver_bank": "SBI",
+          "corridor_type": "Inter-Bank",
+          "txn_count": 6212,
+          "total_value_crore": 0.82,
+          "fraud_count": 13.0,
+          "fraud_rate_pct": 0.2093
         },
         {
           "sender_bank": "Yes Bank",

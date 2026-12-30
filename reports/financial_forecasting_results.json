@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T09:31:39.470998+00:00",
+  "generated_at_utc": "2026-12-30T11:18:06.895588+00:00",
   "disclaimer": "Forecasts are generated from official RBI historical series using rolling-origin backtesting. Predicted values and uncertainty intervals are strictly separated from historical observations and must not be treated as official RBI projections.",
   "series": {
     "upi_volume_lakh": {
@@ -29,9 +29,9 @@
         {
           "model": "Exponential Smoothing",
           "backtest_windows": 6,
-          "mae": 1435.4047,
-          "rmse": 2024.6671,
-          "mape_pct": 0.59
+          "mae": 1981.8772,
+          "rmse": 2358.2482,
+          "mape_pct": 0.82
         },
         {
           "model": "ARIMA",
@@ -238,56 +238,56 @@
       "forecast": [
         {
           "period": "2026-12",
-          "forecast": 253294.362,
-          "lower_80": 250699.549,
-          "upper_80": 255889.175,
-          "lower_95": 249326.015,
-          "upper_95": 257262.71,
+          "forecast": 253295.308,
+          "lower_80": 250272.977,
+          "upper_80": 256317.639,
+          "lower_95": 248673.141,
+          "upper_95": 257917.474,
           "is_forecast": true
         },
         {
           "period": "2027-01",
-          "forecast": 257301.217,
-          "lower_80": 253631.597,
-          "upper_80": 260970.837,
-          "lower_95": 251689.126,
-          "upper_95": 262913.308,
+          "forecast": 257302.946,
+          "lower_80": 253028.724,
+          "upper_80": 261577.167,
+          "lower_95": 250766.215,
+          "upper_95": 263839.676,
           "is_forecast": true
         },
         {
           "period": "2027-02",
-          "forecast": 252090.028,
-          "lower_80": 247595.68,
-          "upper_80": 256584.377,
-          "lower_95": 245216.649,
-          "upper_95": 258963.408,
+          "forecast": 252088.076,
+          "lower_80": 246853.245,
+          "upper_80": 257322.906,
+          "lower_95": 244082.248,
+          "upper_95": 260093.903,
           "is_forecast": true
         },
         {
           "period": "2027-03",
-          "forecast": 268637.5,
-          "lower_80": 263447.873,
-          "upper_80": 273827.127,
-          "lower_95": 260700.805,
-          "upper_95": 276574.195,
+          "forecast": 268641.149,
+          "lower_80": 262596.488,
+          "upper_80": 274685.811,
+          "lower_95": 259396.816,
+          "upper_95": 277885.482,
           "is_forecast": true
         },
         {
           "period": "2027-04",
-          "forecast": 266764.02,
-          "lower_80": 260961.841,
-          "upper_80": 272566.199,
-          "lower_95": 257890.525,
-          "upper_95": 275637.515,
+          "forecast": 266767.279,
+          "lower_80": 260009.142,
+          "upper_80": 273525.416,
+          "lower_95": 256431.801,
+          "upper_95": 277102.757,
           "is_forecast": true
         },
         {
           "period": "2027-05",
-          "forecast": 274264.777,
-          "lower_80": 267908.808,
-          "upper_80": 280620.745,
-          "lower_95": 264544.35,
-          "upper_95": 283985.203,
+          "forecast": 274268.618,
+          "lower_80": 266865.45,
+          "upper_80": 281671.787,
+          "lower_95": 262946.669,
+          "upper_95": 285590.568,
           "is_forecast": true
         }
       ]
@@ -319,9 +319,9 @@
         {
           "model": "Exponential Smoothing",
           "backtest_windows": 6,
-          "mae": 44674.3455,
-          "rmse": 54675.739,
-          "mape_pct": 1.46
+          "mae": 39608.4733,
+          "rmse": 47969.51,
+          "mape_pct": 1.3
         },
         {
           "model": "ARIMA",
@@ -333,8 +333,8 @@
         {
           "model": "SARIMA",
           "backtest_windows": 6,
-          "mae": 63902.3194,
-          "rmse": 84976.4305,
+          "mae": 63902.3195,
+          "rmse": 84976.4309,
           "mape_pct": 2.1
         }
       ],
@@ -528,56 +528,56 @@
       "forecast": [
         {
           "period": "2026-12",
-          "forecast": 3188810.76,
-          "lower_80": 3118738.333,
-          "upper_80": 3258883.187,
-          "lower_95": 3081646.312,
-          "upper_95": 3295975.209,
+          "forecast": 3188409.625,
+          "lower_80": 3126931.901,
+          "upper_80": 3249887.349,
+          "lower_95": 3094389.385,
+          "upper_95": 3282429.864,
           "is_forecast": true
         },
         {
           "period": "2027-01",
-          "forecast": 3231498.617,
-          "lower_80": 3132401.24,
-          "upper_80": 3330595.994,
-          "lower_95": 3079945.201,
-          "upper_95": 3383052.033,
+          "forecast": 3231050.111,
+          "lower_80": 3144107.48,
+          "upper_80": 3317992.742,
+          "lower_95": 3098085.413,
+          "upper_95": 3364014.809,
           "is_forecast": true
         },
         {
           "period": "2027-02",
-          "forecast": 3145669.312,
-          "lower_80": 3024300.308,
-          "upper_80": 3267038.316,
-          "lower_95": 2960055.043,
-          "upper_95": 3331283.582,
+          "forecast": 3145219.874,
+          "lower_80": 3038737.333,
+          "upper_80": 3251702.416,
+          "lower_95": 2982372.042,
+          "upper_95": 3308067.706,
           "is_forecast": true
         },
         {
           "period": "2027-03",
-          "forecast": 3361644.716,
-          "lower_80": 3221499.862,
-          "upper_80": 3501789.57,
-          "lower_95": 3147315.819,
-          "upper_95": 3575973.613,
+          "forecast": 3361080.732,
+          "lower_80": 3238125.284,
+          "upper_80": 3484036.18,
+          "lower_95": 3173040.253,
+          "upper_95": 3549121.211,
           "is_forecast": true
         },
         {
           "period": "2027-04",
-          "forecast": 3321547.371,
-          "lower_80": 3164860.661,
-          "upper_80": 3478234.082,
-          "lower_95": 3081920.38,
-          "upper_95": 3561174.363,
+          "forecast": 3320941.747,
+          "lower_80": 3183473.377,
+          "upper_80": 3458410.117,
+          "lower_95": 3110706.1,
+          "upper_95": 3531177.394,
           "is_forecast": true
         },
         {
           "period": "2027-05",
-          "forecast": 3410533.422,
-          "lower_80": 3238891.73,
-          "upper_80": 3582175.113,
-          "lower_95": 3148035.204,
-          "upper_95": 3673031.639,
+          "forecast": 3409850.12,
+          "lower_80": 3259261.066,
+          "upper_80": 3560439.175,
+          "lower_95": 3179548.508,
+          "upper_95": 3640151.733,
           "is_forecast": true
         }
       ]
@@ -974,9 +974,9 @@
         {
           "model": "Exponential Smoothing",
           "backtest_windows": 6,
-          "mae": 65.6,
-          "rmse": 82.7365,
-          "mape_pct": 12.16
+          "mae": 65.6457,
+          "rmse": 82.8105,
+          "mape_pct": 12.17
         },
         {
           "model": "ARIMA",

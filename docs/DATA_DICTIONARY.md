@@ -36,7 +36,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `fraud_value_inr_crore` | `int64` | 0.0000% |
 | `one_in_x_payments_fraudulent` | `float64` | 0.0000% |
 | `fraud_to_payment_value_bps` | `float64` | 0.0000% |
-| `financial_year` | `object` | 0.0000% |
+| `financial_year` | `string` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
 
 ## `rbi_fraud_by_bank_group_annual_reports` (official_rbi_parliament)
@@ -56,7 +56,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `source_count` | `string` | 0.0000% |
 | `source_amount` | `string` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
-| `is_total_row` | `boolean` | 0.0000% |
+| `is_total_row` | `bool[pyarrow]` | 0.0000% |
 
 ## `rbi_fraud_by_operation_2004_2025` (official_rbi_parliament)
 - **Source File**: `rbi_fraud_by_operation_2004_2025.csv`
@@ -76,7 +76,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `publication_date` | `string` | 0.0000% |
 | `is_full_year` | `int64` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
-| `is_total_row` | `boolean` | 0.0000% |
+| `is_total_row` | `bool[pyarrow]` | 0.0000% |
 
 ## `rbi_fraud_by_operation_annual_reports` (official_rbi_parliament)
 - **Source File**: `rbi_fraud_by_operation_annual_reports.csv`
@@ -95,7 +95,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `source_count` | `string` | 0.0000% |
 | `source_amount` | `string` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
-| `is_total_row` | `boolean` | 0.0000% |
+| `is_total_row` | `bool[pyarrow]` | 0.0000% |
 
 ## `rbi_npa_and_advances_by_bank_group` (official_rbi_parliament)
 - **Source File**: `rbi_npa_and_advances_by_bank_group.csv`
@@ -117,7 +117,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `net_npa_pct_net_advances` | `float64` | 0.0000% |
 | `net_npa_pct_total_assets` | `float64` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
-| `is_aggregate_group` | `boolean` | 0.0000% |
+| `is_aggregate_group` | `bool[pyarrow]` | 0.0000% |
 | `provision_coverage_proxy_pct` | `float64` | 0.0000% |
 
 ## `rbi_npa_movement_writeoffs_recovery` (official_rbi_parliament)
@@ -166,10 +166,10 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `value_inr_crore` | `int64` | 0.0000% |
 | `source_vintage_month` | `string` | 0.0000% |
 | `source_url` | `string` | 0.0000% |
-| `financial_year` | `object` | 0.0000% |
+| `financial_year` | `string` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
 | `avg_txn_value_inr` | `float64` | 0.0000% |
-| `is_aggregate_row` | `boolean` | 0.0000% |
+| `is_aggregate_row` | `bool[pyarrow]` | 0.0000% |
 
 ## `rbi_payment_system_monthly_vintages` (official_rbi_parliament)
 - **Source File**: `rbi_payment_system_monthly_vintages.csv`
@@ -186,10 +186,10 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `value_inr_crore` | `int64` | 0.0000% |
 | `source_vintage_month` | `string` | 0.0000% |
 | `source_url` | `string` | 0.0000% |
-| `financial_year` | `object` | 0.0000% |
+| `financial_year` | `string` | 0.0000% |
 | `fy_start_year` | `Int64` | 0.0000% |
 | `avg_txn_value_inr` | `float64` | 0.0000% |
-| `is_aggregate_row` | `boolean` | 0.0000% |
+| `is_aggregate_row` | `bool[pyarrow]` | 0.0000% |
 
 ## `indian_banking_transactions` (synthetic_kaggle_cc0)
 - **Source File**: `indian_banking_transactions.csv`
@@ -220,13 +220,13 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `kyc_status` | `string` | 0.0000% |
 | `is_fraud` | `int64` | 0.0000% |
 | `transaction_hour` | `int64` | 0.0000% |
-| `timestamp` | `datetime64[ns]` | 0.0000% |
+| `timestamp` | `datetime64[us]` | 0.0000% |
 | `year` | `Int32` | 0.0000% |
-| `month` | `object` | 0.0000% |
-| `financial_year` | `object` | 0.0000% |
-| `day_of_week` | `object` | 0.0000% |
+| `month` | `str` | 0.0000% |
+| `financial_year` | `str` | 0.0000% |
+| `day_of_week` | `str` | 0.0000% |
 | `is_weekend` | `int8` | 0.0000% |
-| `amount_band` | `object` | 0.0000% |
+| `amount_band` | `str` | 0.0000% |
 | `is_synthetic` | `bool` | 0.0000% |
 
 ## `upi_transactions_2024` (synthetic_kaggle_cc0)
@@ -239,7 +239,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | Column | Data Type | Missing % |
 |---|---|---:|
 | `transaction_id` | `string` | 0.0000% |
-| `timestamp` | `datetime64[ns]` | 0.0000% |
+| `timestamp` | `datetime64[us]` | 0.0000% |
 | `transaction_type` | `string` | 0.0000% |
 | `merchant_category` | `string` | 0.0000% |
 | `amount_inr` | `int64` | 0.0000% |
@@ -255,7 +255,7 @@ Official RBI/Parliament tables (`official` schema) and Synthetic Kaggle CC0 tabl
 | `hour_of_day` | `int64` | 0.0000% |
 | `day_of_week` | `string` | 0.0000% |
 | `is_weekend` | `int64` | 0.0000% |
-| `month` | `object` | 0.0000% |
-| `financial_year` | `object` | 0.0000% |
-| `amount_band` | `object` | 0.0000% |
+| `month` | `str` | 0.0000% |
+| `financial_year` | `str` | 0.0000% |
+| `amount_band` | `str` | 0.0000% |
 | `is_synthetic` | `bool` | 0.0000% |
