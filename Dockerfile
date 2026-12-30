@@ -30,7 +30,7 @@ COPY . .
 
 # Download runtime assets
 RUN python -c "import urllib.request, zipfile, os; \
-urllib.request.urlretrieve('https://github.com/Mayur0182/FinGuard/releases/download/v1.0.0/FinGuard-Lite.zip', '/tmp/runtime.zip'); \
+urllib.request.urlretrieve('https://github.com/Mayur0182/FinGuard/releases/download/v1.0.1/FinGuard-Cloud-v2.zip', '/tmp/runtime.zip'); \
 zipfile.ZipFile('/tmp/runtime.zip').extractall('/app'); \
 os.remove('/tmp/runtime.zip')"
 
