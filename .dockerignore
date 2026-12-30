@@ -1,0 +1,16 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+frontend/node_modules
+frontend/dist
+data/official
+data/synthetic
+data/processed
+data/parquet
+models/*.joblib
+models/mlflow.db
+mlruns
+*.zip
+.env
+.env.*

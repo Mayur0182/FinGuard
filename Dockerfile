@@ -1,14 +1,42 @@
+# Stage 1: Build React frontend
+FROM node:22-alpine AS frontend-builder
+
+WORKDIR /app/frontend
+
+COPY frontend/package*.json ./
+RUN npm install
+
+COPY frontend/ ./
+RUN npm run build
+
+# Stage 2: Python backend
 FROM python:3.11-slim
 
 WORKDIR /app
 
+ENV PYTHONUNBUFFERED=1
+ENV OMP_NUM_THREADS=1
+ENV OPENBLAS_NUM_THREADS=1
+ENV MKL_NUM_THREADS=1
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends libgomp1 && \
+    rm -rf /var/lib/apt/lists/*
+
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY backend/ ./backend/
-COPY src/ ./src/
-COPY database/ ./database/
-COPY frontend/dist/ ./frontend/dist/
+COPY . .
+
+# Download precomputed models and database
+RUN python -c "import urllib.request, zipfile, os; \
+urllib.request.urlretrieve('https://github.com/Mayur0182/FinGuard/releases/download/v1.0.0/FinGuard-Lite.zip', '/tmp/runtime.zip'); \
+zipfile.ZipFile('/tmp/runtime.zip').extractall('/app'); \
+os.remove('/tmp/runtime.zip')"
+
+# Copy compiled frontend
+COPY --from=frontend-builder /app/frontend/dist/ ./frontend/dist/
 
 EXPOSE 8000
-CMD ["python", "-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+CMD ["sh", "-c", "exec uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
