@@ -1,0 +1,49 @@
+annual_report_vintage,financial_year,bank_group,fraud_count,amount_involved_inr_crore,source_count,source_amount,fy_start_year,is_total_row
+2023-24,2021-22,Public Sector Banks,3044.0,32288.0,"3,044","32,288",2021,false
+2023-24,2022-23,Public Sector Banks,3392.0,18750.0,"3,392","18,750",2022,false
+2023-24,2023-24,Public Sector Banks,7472.0,10507.0,"7,472","10,507",2023,false
+2023-24,2021-22,Private Sector Banks,5312.0,10653.0,"5,312","10,653",2021,false
+2023-24,2022-23,Private Sector Banks,8979.0,6159.0,"8,979","6,159",2022,false
+2023-24,2023-24,Private Sector Banks,24210.0,3170.0,"24,210","3,170",2023,false
+2023-24,2021-22,Foreign Banks,494.0,1206.0,494,"1,206",2021,false
+2023-24,2022-23,Foreign Banks,804.0,292.0,804,292,2022,false
+2023-24,2023-24,Foreign Banks,2899.0,154.0,"2,899",154,2023,false
+2023-24,2021-22,Financial Institutions,9.0,1178.0,9,"1,178",2021,false
+2023-24,2022-23,Financial Institutions,10.0,888.0,10,888,2022,false
+2023-24,2023-24,Financial Institutions,1.0,,1,-,2023,false
+2023-24,2021-22,Small Finance Banks,155.0,30.0,155,30,2021,false
+2023-24,2022-23,Small Finance Banks,311.0,31.0,311,31,2022,false
+2023-24,2023-24,Small Finance Banks,1019.0,64.0,"1,019",64,2023,false
+2023-24,2021-22,Payments Banks,30.0,1.0,30,1,2021,false
+2023-24,2022-23,Payments Banks,68.0,7.0,68,7,2022,false
+2023-24,2023-24,Payments Banks,472.0,35.0,472,35,2023,false
+2023-24,2021-22,Local Area Banks,2.0,2.0,2,2,2021,false
+2023-24,2022-23,Local Area Banks,,,-,-,2022,false
+2023-24,2023-24,Local Area Banks,2.0,,2,-,2023,false
+2023-24,2021-22,Total,9046.0,45358.0,"9,046","45,358",2021,true
+2023-24,2022-23,Total,13564.0,26127.0,"13,564","26,127",2022,true
+2023-24,2023-24,Total,36075.0,13930.0,"36,075","13,930",2023,true
+2025-26,2023-24,Public Sector Banks,7446.0,8092.0,"7,446","8,092",2023,false
+2025-26,2024-25,Public Sector Banks,6916.0,23617.0,"6,916","23,617",2024,false
+2025-26,2025-26,Public Sector Banks,5418.0,35709.0,"5,418","35,709",2025,false
+2025-26,2023-24,Private Sector Banks,23965.0,2667.0,"23,965","2,667",2023,false
+2025-26,2024-25,Private Sector Banks,14024.0,8927.0,"14,024","8,927",2024,false
+2025-26,2025-26,Private Sector Banks,3956.0,11399.0,"3,956","11,399",2025,false
+2025-26,2023-24,Foreign Banks,2899.0,154.0,"2,899",154,2023,false
+2025-26,2024-25,Foreign Banks,1447.0,181.0,"1,447",181,2024,false
+2025-26,2025-26,Foreign Banks,210.0,290.0,210,290,2025,false
+2025-26,2023-24,Financial Institutions,1.0,1.0,1,1,2023,false
+2025-26,2024-25,Financial Institutions,2.0,13.0,2,13,2024,false
+2025-26,2025-26,Financial Institutions,13.0,498.0,13,498,2025,false
+2025-26,2023-24,Small Finance Banks,1019.0,64.0,"1,019",64,2023,false
+2025-26,2024-25,Small Finance Banks,1215.0,58.0,"1,215",58,2024,false
+2025-26,2025-26,Small Finance Banks,467.0,114.0,467,114,2025,false
+2025-26,2023-24,Payments Banks,468.0,35.0,468,35,2023,false
+2025-26,2024-25,Payments Banks,113.0,6.0,113,6,2024,false
+2025-26,2025-26,Payments Banks,47.0,11.0,47,11,2025,false
+2025-26,2023-24,Local Area Banks,2.0,,2,-,2023,false
+2025-26,2024-25,Local Area Banks,5.0,1.0,5,1,2024,false
+2025-26,2025-26,Local Area Banks,3.0,,3,-,2025,false
+2025-26,2023-24,Total,35800.0,11013.0,"35,800","11,013",2023,true
+2025-26,2024-25,Total,23722.0,32803.0,"23,722","32,803",2024,true
+2025-26,2025-26,Total,10114.0,48021.0,"10,114","48,021",2025,true

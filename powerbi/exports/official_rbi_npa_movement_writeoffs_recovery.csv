@@ -1,0 +1,71 @@
+bank_group,section,metric,value,unit
+PSBs,Gross NPAs,Closing Balance for 2023-24,339541.0,INR crore
+PVBs,Gross NPAs,Closing Balance for 2023-24,129164.0,INR crore
+FBs,Gross NPAs,Closing Balance for 2023-24,6523.0,INR crore
+SFBs,Gross NPAs,Closing Balance for 2023-24,5590.0,INR crore
+SCBs,Gross NPAs,Closing Balance for 2023-24,480818.0,INR crore
+PSBs,Gross NPAs,Opening Balance for 2024-25,339541.0,INR crore
+PVBs,Gross NPAs,Opening Balance for 2024-25,129164.0,INR crore
+FBs,Gross NPAs,Opening Balance for 2024-25,6523.0,INR crore
+SFBs,Gross NPAs,Opening Balance for 2024-25,5391.0,INR crore
+SCBs,Gross NPAs,Opening Balance for 2024-25,480619.0,INR crore
+PSBs,Gross NPAs,Addition during the year 2024-25,82762.0,INR crore
+PVBs,Gross NPAs,Addition during the year 2024-25,121735.0,INR crore
+FBs,Gross NPAs,Addition during the year 2024-25,7256.0,INR crore
+SFBs,Gross NPAs,Addition during the year 2024-25,14607.0,INR crore
+SCBs,Gross NPAs,Addition during the year 2024-25,226359.0,INR crore
+PSBs,Gross NPAs,Reduction during the year 2024-25,138653.0,INR crore
+PVBs,Gross NPAs,Reduction during the year 2024-25,118224.0,INR crore
+FBs,Gross NPAs,Reduction during the year 2024-25,8458.0,INR crore
+SFBs,Gross NPAs,Reduction during the year 2024-25,10009.0,INR crore
+SCBs,Gross NPAs,Reduction during the year 2024-25,275344.0,INR crore
+PSBs,Gross NPAs,i. Recovered,33630.0,INR crore
+PVBs,Gross NPAs,i. Recovered,29320.0,INR crore
+FBs,Gross NPAs,i. Recovered,2779.0,INR crore
+SFBs,Gross NPAs,i. Recovered,1963.0,INR crore
+SCBs,Gross NPAs,i. Recovered,67693.0,INR crore
+PSBs,Gross NPAs,ii. Upgradations,13847.0,INR crore
+PVBs,Gross NPAs,ii. Upgradations,30360.0,INR crore
+FBs,Gross NPAs,ii. Upgradations,3322.0,INR crore
+SFBs,Gross NPAs,ii. Upgradations,2559.0,INR crore
+SCBs,Gross NPAs,ii. Upgradations,50087.0,INR crore
+PSBs,Gross NPAs,iii. Written-off,91176.0,INR crore
+PVBs,Gross NPAs,iii. Written-off,58544.0,INR crore
+FBs,Gross NPAs,iii. Written-off,2357.0,INR crore
+SFBs,Gross NPAs,iii. Written-off,5486.0,INR crore
+SCBs,Gross NPAs,iii. Written-off,157563.0,INR crore
+PSBs,Gross NPAs,Closing Balance for 2024-25,283650.0,INR crore
+PVBs,Gross NPAs,Closing Balance for 2024-25,132674.0,INR crore
+FBs,Gross NPAs,Closing Balance for 2024-25,5321.0,INR crore
+SFBs,Gross NPAs,Closing Balance for 2024-25,9989.0,INR crore
+SCBs,Gross NPAs,Closing Balance for 2024-25,431634.0,INR crore
+PSBs,Gross NPAs as per cent of Gross Advances*,2023-24,3.5,percent
+PVBs,Gross NPAs as per cent of Gross Advances*,2023-24,1.9,percent
+FBs,Gross NPAs as per cent of Gross Advances*,2023-24,1.2,percent
+SFBs,Gross NPAs as per cent of Gross Advances*,2023-24,2.4,percent
+SCBs,Gross NPAs as per cent of Gross Advances*,2023-24,2.7,percent
+PSBs,Gross NPAs as per cent of Gross Advances*,2024-25,2.6,percent
+PVBs,Gross NPAs as per cent of Gross Advances*,2024-25,1.8,percent
+FBs,Gross NPAs as per cent of Gross Advances*,2024-25,0.9,percent
+SFBs,Gross NPAs as per cent of Gross Advances*,2024-25,3.6,percent
+SCBs,Gross NPAs as per cent of Gross Advances*,2024-25,2.2,percent
+PSBs,Net NPAs,2023-24,72544.0,INR crore
+PVBs,Net NPAs,2023-24,31594.0,INR crore
+FBs,Net NPAs,2023-24,812.0,INR crore
+SFBs,Net NPAs,2023-24,1796.0,INR crore
+SCBs,Net NPAs,2023-24,106745.0,INR crore
+PSBs,Net NPAs,2024-25,55634.0,INR crore
+PVBs,Net NPAs,2024-25,35069.0,INR crore
+FBs,Net NPAs,2024-25,776.0,INR crore
+SFBs,Net NPAs,2024-25,3910.0,INR crore
+SCBs,Net NPAs,2024-25,95388.0,INR crore
+PSBs,Net NPAs as per cent of Net Advances,2023-24,0.8,percent
+PVBs,Net NPAs as per cent of Net Advances,2023-24,0.5,percent
+FBs,Net NPAs as per cent of Net Advances,2023-24,0.1,percent
+SFBs,Net NPAs as per cent of Net Advances,2023-24,0.8,percent
+SCBs,Net NPAs as per cent of Net Advances,2023-24,0.6,percent
+PSBs,Net NPAs as per cent of Net Advances,2024-25,0.5,percent
+PVBs,Net NPAs as per cent of Net Advances,2024-25,0.5,percent
+FBs,Net NPAs as per cent of Net Advances,2024-25,0.1,percent
+SFBs,Net NPAs as per cent of Net Advances,2024-25,1.4,percent
+SCBs,Net NPAs as per cent of Net Advances,2024-25,0.5,percent

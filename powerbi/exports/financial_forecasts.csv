@@ -1,0 +1,213 @@
+series_key,title,unit,period,record_type,value,lower_80,upper_80,lower_95,upper_95,model
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2023-12,Actual,120202.26,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-01,Actual,122030.18,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-02,Actual,121026.73,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-03,Actual,134400.04,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-04,Actual,133039.94,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-05,Actual,140358.43,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-06,Actual,138851.42,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-07,Actual,144355.54,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-08,Actual,149630.47,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-09,Actual,150417.47,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-10,Actual,165849.66,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-11,Actual,154820.21,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2024-12,Actual,167300.09,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-01,Actual,169960.01,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-02,Actual,161061.93,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-03,Actual,183015.08,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-04,Actual,178934.24,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-05,Actual,186774.6,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-06,Actual,183950.06,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-07,Actual,194679.48,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-08,Actual,200083.1,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-09,Actual,196334.33,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-10,Actual,207009.21,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-11,Actual,204669.79,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2025-12,Actual,216346.68,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-01,Actual,217034.45,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-02,Actual,203941.84,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-03,Actual,226411.08,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-04,Actual,223467.97,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-05,Actual,232019.28,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-06,Actual,227160.66,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-07,Actual,236583.53,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-08,Actual,245089.58,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-09,Actual,240683.8,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-10,Actual,254666.92,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-11,Actual,247150.06,,,,,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2026-12,Forecast,253294.362,250699.549,255889.175,249326.015,257262.71,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-01,Forecast,257301.217,253631.597,260970.837,251689.126,262913.308,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-02,Forecast,252090.028,247595.68,256584.377,245216.649,258963.408,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-03,Forecast,268637.5,263447.873,273827.127,260700.805,276574.195,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-04,Forecast,266764.02,260961.841,272566.199,257890.525,275637.515,Exponential Smoothing
+upi_volume_lakh,Official RBI UPI Monthly Volume,lakh transactions,2027-05,Forecast,274264.777,267908.808,280620.745,264544.35,283985.203,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2023-12,Actual,1822949.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-01,Actual,1841084.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-02,Actual,1827869.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-03,Actual,1978353.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-04,Actual,1964465.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-05,Actual,2044937.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-06,Actual,2007081.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-07,Actual,2064292.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-08,Actual,2060736.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-09,Actual,2063995.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-10,Actual,2349821.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-11,Actual,2155187.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2024-12,Actual,2324700.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-01,Actual,2348037.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-02,Actual,2196482.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-03,Actual,2477222.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-04,Actual,2394926.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-05,Actual,2514297.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-06,Actual,2403931.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-07,Actual,2508498.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-08,Actual,2485473.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-09,Actual,2489737.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-10,Actual,2727791.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-11,Actual,2631633.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2025-12,Actual,2796713.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-01,Actual,2833481.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-02,Actual,2684229.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-03,Actual,2952542.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-04,Actual,2902988.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-05,Actual,2990424.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-06,Actual,2892139.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-07,Actual,2987880.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-08,Actual,2982356.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-09,Actual,2937397.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-10,Actual,3152929.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-11,Actual,3112917.0,,,,,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2026-12,Forecast,3188810.76,3118738.333,3258883.187,3081646.312,3295975.209,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-01,Forecast,3231498.617,3132401.24,3330595.994,3079945.201,3383052.033,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-02,Forecast,3145669.312,3024300.308,3267038.316,2960055.043,3331283.582,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-03,Forecast,3361644.716,3221499.862,3501789.57,3147315.819,3575973.613,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-04,Forecast,3321547.371,3164860.661,3478234.082,3081920.38,3561174.363,Exponential Smoothing
+upi_value_crore,Official RBI UPI Monthly Value,INR crore,2027-05,Forecast,3410533.422,3238891.73,3582175.113,3148035.204,3673031.639,Exponential Smoothing
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-09,Actual,1.71,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-10,Actual,1.79,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-11,Actual,2.06,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2022-12,Actual,1.54,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-01,Actual,1.57,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-02,Actual,2.29,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-03,Actual,2.25,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-04,Actual,1.75,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-05,Actual,2.03,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-06,Actual,1.74,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-07,Actual,2.24,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-08,Actual,2.4,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-09,Actual,2.52,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-10,Actual,2.23,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-11,Actual,2.57,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2023-12,Actual,2.92,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-01,Actual,2.69,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-02,Actual,2.57,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-03,Actual,2.57,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-04,Actual,2.38,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-05,Actual,2.81,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-06,Actual,2.36,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-07,Actual,2.54,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-08,Actual,2.34,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-09,Actual,2.19,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-10,Actual,2.35,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-11,Actual,2.03,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2024-12,Actual,2.59,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-01,Actual,2.3,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-02,Actual,1.83,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-03,Actual,1.84,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-04,Actual,1.8,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-05,Actual,1.87,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-06,Actual,1.87,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-07,Actual,2.87,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-08,Actual,2.4,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-09,Actual,3.03,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-10,Actual,2.81,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-11,Actual,2.42,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2025-12,Actual,2.54,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-01,Actual,2.57,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-02,Actual,2.61,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-03,Actual,2.59,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-04,Actual,2.87,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-05,Actual,2.61,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-06,Actual,3.53,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-07,Actual,3.43,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-08,Actual,3.43,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-09,Actual,3.58,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-10,Actual,4.13,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-11,Actual,3.83,,,,,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2026-12,Forecast,3.939,3.382,4.496,3.088,4.79,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2027-01,Forecast,3.907,3.12,4.694,2.703,5.11,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2027-02,Forecast,3.924,2.96,4.888,2.45,5.399,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2027-03,Forecast,3.917,2.804,5.03,2.215,5.62,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2027-04,Forecast,3.95,2.706,5.195,2.047,5.854,SARIMA
+cpfir_fraud_volume_lakh,Official RBI CPFIR Domestic Payment Fraud Volume,lakh cases,2027-05,Forecast,3.921,2.557,5.284,1.836,6.006,SARIMA
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2022-09,Actual,249.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2022-10,Actual,220.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2022-11,Actual,257.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2022-12,Actual,204.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-01,Actual,195.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-02,Actual,317.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-03,Actual,333.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-04,Actual,273.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-05,Actual,285.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-06,Actual,265.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-07,Actual,286.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-08,Actual,320.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-09,Actual,366.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-10,Actual,335.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-11,Actual,428.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2023-12,Actual,432.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-01,Actual,435.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-02,Actual,507.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-03,Actual,471.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-04,Actual,414.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-05,Actual,545.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-06,Actual,480.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-07,Actual,462.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-08,Actual,401.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-09,Actual,401.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-10,Actual,411.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-11,Actual,345.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2024-12,Actual,425.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-01,Actual,361.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-02,Actual,288.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-03,Actual,291.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-04,Actual,307.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-05,Actual,329.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-06,Actual,303.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-07,Actual,440.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-08,Actual,411.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-09,Actual,431.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-10,Actual,407.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-11,Actual,356.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2025-12,Actual,408.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-01,Actual,383.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-02,Actual,383.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-03,Actual,337.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-04,Actual,410.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-05,Actual,385.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-06,Actual,489.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-07,Actual,458.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-08,Actual,460.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-09,Actual,493.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-10,Actual,599.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-11,Actual,625.0,,,,,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2026-12,Forecast,625.0,542.635,707.365,499.035,750.965,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2027-01,Forecast,625.0,508.518,741.482,446.859,803.141,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2027-02,Forecast,625.0,482.339,767.661,406.823,843.177,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2027-03,Forecast,625.0,460.269,789.731,373.071,876.929,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2027-04,Forecast,625.0,440.825,809.175,343.334,906.666,Naive
+cpfir_fraud_value_crore,Official RBI CPFIR Domestic Payment Fraud Value,INR crore,2027-05,Forecast,625.0,423.247,826.753,316.451,933.549,Naive
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2013-14,Actual,3.8,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2014-15,Actual,4.3,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2015-16,Actual,7.5,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2016-17,Actual,9.3,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2017-18,Actual,11.2,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2018-19,Actual,9.1,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2019-20,Actual,8.2,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2020-21,Actual,7.3,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2021-22,Actual,5.8,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2022-23,Actual,3.9,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2023-24,Actual,2.7,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2024-25,Actual,2.2,,,,,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2025-26,Forecast,1.623,0.666,2.581,0.159,3.088,Exponential Smoothing
+scb_gross_npa_pct,Official RBI Scheduled Commercial Banks Gross NPA Ratio,% of gross advances,2026-27,Forecast,1.171,0.0,2.525,0.0,3.242,Exponential Smoothing

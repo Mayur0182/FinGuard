@@ -1,0 +1,1439 @@
+{
+  "generated_at_utc": "2026-12-30T09:31:39.470998+00:00",
+  "disclaimer": "Forecasts are generated from official RBI historical series using rolling-origin backtesting. Predicted values and uncertainty intervals are strictly separated from historical observations and must not be treated as official RBI projections.",
+  "series": {
+    "upi_volume_lakh": {
+      "series_key": "upi_volume_lakh",
+      "title": "Official RBI UPI Monthly Volume",
+      "unit": "lakh transactions",
+      "frequency": "monthly",
+      "data_type": "official_rbi",
+      "observations": 36,
+      "horizon": 6,
+      "best_model": "Exponential Smoothing",
+      "backtest_comparison": [
+        {
+          "model": "Naive",
+          "backtest_windows": 6,
+          "mae": 8115.55,
+          "rmse": 8719.6261,
+          "mape_pct": 3.33
+        },
+        {
+          "model": "Moving Average (3)",
+          "backtest_windows": 6,
+          "mae": 6827.5367,
+          "rmse": 8824.7661,
+          "mape_pct": 2.78
+        },
+        {
+          "model": "Exponential Smoothing",
+          "backtest_windows": 6,
+          "mae": 1435.4047,
+          "rmse": 2024.6671,
+          "mape_pct": 0.59
+        },
+        {
+          "model": "ARIMA",
+          "backtest_windows": 6,
+          "mae": 7810.433,
+          "rmse": 8482.3922,
+          "mape_pct": 3.2
+        },
+        {
+          "model": "SARIMA",
+          "backtest_windows": 6,
+          "mae": 6756.2188,
+          "rmse": 7295.0387,
+          "mape_pct": 2.77
+        }
+      ],
+      "decomposition": {
+        "period": 12,
+        "seasonal_strength_std": 5085.623,
+        "trend_direction": "downward"
+      },
+      "history": [
+        {
+          "period": "2023-12",
+          "actual": 120202.26,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-01",
+          "actual": 122030.18,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-02",
+          "actual": 121026.73,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-03",
+          "actual": 134400.04,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-04",
+          "actual": 133039.94,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-05",
+          "actual": 140358.43,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-06",
+          "actual": 138851.42,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-07",
+          "actual": 144355.54,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-08",
+          "actual": 149630.47,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-09",
+          "actual": 150417.47,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-10",
+          "actual": 165849.66,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-11",
+          "actual": 154820.21,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-12",
+          "actual": 167300.09,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-01",
+          "actual": 169960.01,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-02",
+          "actual": 161061.93,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-03",
+          "actual": 183015.08,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-04",
+          "actual": 178934.24,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-05",
+          "actual": 186774.6,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-06",
+          "actual": 183950.06,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-07",
+          "actual": 194679.48,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-08",
+          "actual": 200083.1,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-09",
+          "actual": 196334.33,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-10",
+          "actual": 207009.21,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-11",
+          "actual": 204669.79,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-12",
+          "actual": 216346.68,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-01",
+          "actual": 217034.45,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-02",
+          "actual": 203941.84,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-03",
+          "actual": 226411.08,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-04",
+          "actual": 223467.97,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-05",
+          "actual": 232019.28,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-06",
+          "actual": 227160.66,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-07",
+          "actual": 236583.53,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-08",
+          "actual": 245089.58,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-09",
+          "actual": 240683.8,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-10",
+          "actual": 254666.92,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-11",
+          "actual": 247150.06,
+          "is_forecast": false
+        }
+      ],
+      "forecast": [
+        {
+          "period": "2026-12",
+          "forecast": 253294.362,
+          "lower_80": 250699.549,
+          "upper_80": 255889.175,
+          "lower_95": 249326.015,
+          "upper_95": 257262.71,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-01",
+          "forecast": 257301.217,
+          "lower_80": 253631.597,
+          "upper_80": 260970.837,
+          "lower_95": 251689.126,
+          "upper_95": 262913.308,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-02",
+          "forecast": 252090.028,
+          "lower_80": 247595.68,
+          "upper_80": 256584.377,
+          "lower_95": 245216.649,
+          "upper_95": 258963.408,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-03",
+          "forecast": 268637.5,
+          "lower_80": 263447.873,
+          "upper_80": 273827.127,
+          "lower_95": 260700.805,
+          "upper_95": 276574.195,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-04",
+          "forecast": 266764.02,
+          "lower_80": 260961.841,
+          "upper_80": 272566.199,
+          "lower_95": 257890.525,
+          "upper_95": 275637.515,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-05",
+          "forecast": 274264.777,
+          "lower_80": 267908.808,
+          "upper_80": 280620.745,
+          "lower_95": 264544.35,
+          "upper_95": 283985.203,
+          "is_forecast": true
+        }
+      ]
+    },
+    "upi_value_crore": {
+      "series_key": "upi_value_crore",
+      "title": "Official RBI UPI Monthly Value",
+      "unit": "INR crore",
+      "frequency": "monthly",
+      "data_type": "official_rbi",
+      "observations": 36,
+      "horizon": 6,
+      "best_model": "Exponential Smoothing",
+      "backtest_comparison": [
+        {
+          "model": "Naive",
+          "backtest_windows": 6,
+          "mae": 83342.1667,
+          "rmse": 107186.0608,
+          "mape_pct": 2.74
+        },
+        {
+          "model": "Moving Average (3)",
+          "backtest_windows": 6,
+          "mae": 71758.7778,
+          "rmse": 90616.3826,
+          "mape_pct": 2.34
+        },
+        {
+          "model": "Exponential Smoothing",
+          "backtest_windows": 6,
+          "mae": 44674.3455,
+          "rmse": 54675.739,
+          "mape_pct": 1.46
+        },
+        {
+          "model": "ARIMA",
+          "backtest_windows": 6,
+          "mae": 77411.5154,
+          "rmse": 103306.0099,
+          "mape_pct": 2.54
+        },
+        {
+          "model": "SARIMA",
+          "backtest_windows": 6,
+          "mae": 63902.3194,
+          "rmse": 84976.4305,
+          "mape_pct": 2.1
+        }
+      ],
+      "decomposition": {
+        "period": 12,
+        "seasonal_strength_std": 80557.363,
+        "trend_direction": "downward"
+      },
+      "history": [
+        {
+          "period": "2023-12",
+          "actual": 1822949.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-01",
+          "actual": 1841084.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-02",
+          "actual": 1827869.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-03",
+          "actual": 1978353.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-04",
+          "actual": 1964465.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-05",
+          "actual": 2044937.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-06",
+          "actual": 2007081.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-07",
+          "actual": 2064292.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-08",
+          "actual": 2060736.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-09",
+          "actual": 2063995.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-10",
+          "actual": 2349821.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-11",
+          "actual": 2155187.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-12",
+          "actual": 2324700.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-01",
+          "actual": 2348037.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-02",
+          "actual": 2196482.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-03",
+          "actual": 2477222.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-04",
+          "actual": 2394926.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-05",
+          "actual": 2514297.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-06",
+          "actual": 2403931.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-07",
+          "actual": 2508498.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-08",
+          "actual": 2485473.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-09",
+          "actual": 2489737.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-10",
+          "actual": 2727791.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-11",
+          "actual": 2631633.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-12",
+          "actual": 2796713.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-01",
+          "actual": 2833481.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-02",
+          "actual": 2684229.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-03",
+          "actual": 2952542.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-04",
+          "actual": 2902988.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-05",
+          "actual": 2990424.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-06",
+          "actual": 2892139.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-07",
+          "actual": 2987880.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-08",
+          "actual": 2982356.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-09",
+          "actual": 2937397.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-10",
+          "actual": 3152929.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-11",
+          "actual": 3112917.0,
+          "is_forecast": false
+        }
+      ],
+      "forecast": [
+        {
+          "period": "2026-12",
+          "forecast": 3188810.76,
+          "lower_80": 3118738.333,
+          "upper_80": 3258883.187,
+          "lower_95": 3081646.312,
+          "upper_95": 3295975.209,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-01",
+          "forecast": 3231498.617,
+          "lower_80": 3132401.24,
+          "upper_80": 3330595.994,
+          "lower_95": 3079945.201,
+          "upper_95": 3383052.033,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-02",
+          "forecast": 3145669.312,
+          "lower_80": 3024300.308,
+          "upper_80": 3267038.316,
+          "lower_95": 2960055.043,
+          "upper_95": 3331283.582,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-03",
+          "forecast": 3361644.716,
+          "lower_80": 3221499.862,
+          "upper_80": 3501789.57,
+          "lower_95": 3147315.819,
+          "upper_95": 3575973.613,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-04",
+          "forecast": 3321547.371,
+          "lower_80": 3164860.661,
+          "upper_80": 3478234.082,
+          "lower_95": 3081920.38,
+          "upper_95": 3561174.363,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-05",
+          "forecast": 3410533.422,
+          "lower_80": 3238891.73,
+          "upper_80": 3582175.113,
+          "lower_95": 3148035.204,
+          "upper_95": 3673031.639,
+          "is_forecast": true
+        }
+      ]
+    },
+    "cpfir_fraud_volume_lakh": {
+      "series_key": "cpfir_fraud_volume_lakh",
+      "title": "Official RBI CPFIR Domestic Payment Fraud Volume",
+      "unit": "lakh cases",
+      "frequency": "monthly",
+      "data_type": "official_rbi",
+      "observations": 51,
+      "horizon": 6,
+      "best_model": "SARIMA",
+      "backtest_comparison": [
+        {
+          "model": "Naive",
+          "backtest_windows": 6,
+          "mae": 0.3367,
+          "rmse": 0.4603,
+          "mape_pct": 9.05
+        },
+        {
+          "model": "Moving Average (3)",
+          "backtest_windows": 6,
+          "mae": 0.3983,
+          "rmse": 0.4822,
+          "mape_pct": 10.88
+        },
+        {
+          "model": "Exponential Smoothing",
+          "backtest_windows": 6,
+          "mae": 0.3451,
+          "rmse": 0.5232,
+          "mape_pct": 9.36
+        },
+        {
+          "model": "ARIMA",
+          "backtest_windows": 6,
+          "mae": 0.3578,
+          "rmse": 0.4631,
+          "mape_pct": 9.74
+        },
+        {
+          "model": "SARIMA",
+          "backtest_windows": 6,
+          "mae": 0.3154,
+          "rmse": 0.4343,
+          "mape_pct": 8.54
+        }
+      ],
+      "decomposition": {
+        "period": 12,
+        "seasonal_strength_std": 0.178,
+        "trend_direction": "downward"
+      },
+      "history": [
+        {
+          "period": "2022-09",
+          "actual": 1.71,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-10",
+          "actual": 1.79,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-11",
+          "actual": 2.06,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-12",
+          "actual": 1.54,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-01",
+          "actual": 1.57,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-02",
+          "actual": 2.29,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-03",
+          "actual": 2.25,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-04",
+          "actual": 1.75,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-05",
+          "actual": 2.03,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-06",
+          "actual": 1.74,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-07",
+          "actual": 2.24,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-08",
+          "actual": 2.4,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-09",
+          "actual": 2.52,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-10",
+          "actual": 2.23,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-11",
+          "actual": 2.57,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-12",
+          "actual": 2.92,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-01",
+          "actual": 2.69,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-02",
+          "actual": 2.57,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-03",
+          "actual": 2.57,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-04",
+          "actual": 2.38,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-05",
+          "actual": 2.81,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-06",
+          "actual": 2.36,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-07",
+          "actual": 2.54,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-08",
+          "actual": 2.34,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-09",
+          "actual": 2.19,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-10",
+          "actual": 2.35,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-11",
+          "actual": 2.03,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-12",
+          "actual": 2.59,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-01",
+          "actual": 2.3,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-02",
+          "actual": 1.83,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-03",
+          "actual": 1.84,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-04",
+          "actual": 1.8,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-05",
+          "actual": 1.87,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-06",
+          "actual": 1.87,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-07",
+          "actual": 2.87,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-08",
+          "actual": 2.4,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-09",
+          "actual": 3.03,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-10",
+          "actual": 2.81,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-11",
+          "actual": 2.42,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-12",
+          "actual": 2.54,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-01",
+          "actual": 2.57,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-02",
+          "actual": 2.61,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-03",
+          "actual": 2.59,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-04",
+          "actual": 2.87,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-05",
+          "actual": 2.61,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-06",
+          "actual": 3.53,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-07",
+          "actual": 3.43,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-08",
+          "actual": 3.43,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-09",
+          "actual": 3.58,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-10",
+          "actual": 4.13,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-11",
+          "actual": 3.83,
+          "is_forecast": false
+        }
+      ],
+      "forecast": [
+        {
+          "period": "2026-12",
+          "forecast": 3.939,
+          "lower_80": 3.382,
+          "upper_80": 4.496,
+          "lower_95": 3.088,
+          "upper_95": 4.79,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-01",
+          "forecast": 3.907,
+          "lower_80": 3.12,
+          "upper_80": 4.694,
+          "lower_95": 2.703,
+          "upper_95": 5.11,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-02",
+          "forecast": 3.924,
+          "lower_80": 2.96,
+          "upper_80": 4.888,
+          "lower_95": 2.45,
+          "upper_95": 5.399,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-03",
+          "forecast": 3.917,
+          "lower_80": 2.804,
+          "upper_80": 5.03,
+          "lower_95": 2.215,
+          "upper_95": 5.62,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-04",
+          "forecast": 3.95,
+          "lower_80": 2.706,
+          "upper_80": 5.195,
+          "lower_95": 2.047,
+          "upper_95": 5.854,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-05",
+          "forecast": 3.921,
+          "lower_80": 2.557,
+          "upper_80": 5.284,
+          "lower_95": 1.836,
+          "upper_95": 6.006,
+          "is_forecast": true
+        }
+      ]
+    },
+    "cpfir_fraud_value_crore": {
+      "series_key": "cpfir_fraud_value_crore",
+      "title": "Official RBI CPFIR Domestic Payment Fraud Value",
+      "unit": "INR crore",
+      "frequency": "monthly",
+      "data_type": "official_rbi",
+      "observations": 51,
+      "horizon": 6,
+      "best_model": "Naive",
+      "backtest_comparison": [
+        {
+          "model": "Naive",
+          "backtest_windows": 6,
+          "mae": 50.3333,
+          "rmse": 64.2677,
+          "mape_pct": 9.5
+        },
+        {
+          "model": "Moving Average (3)",
+          "backtest_windows": 6,
+          "mae": 69.6667,
+          "rmse": 84.0126,
+          "mape_pct": 12.74
+        },
+        {
+          "model": "Exponential Smoothing",
+          "backtest_windows": 6,
+          "mae": 65.6,
+          "rmse": 82.7365,
+          "mape_pct": 12.16
+        },
+        {
+          "model": "ARIMA",
+          "backtest_windows": 6,
+          "mae": 54.2497,
+          "rmse": 70.0957,
+          "mape_pct": 9.89
+        },
+        {
+          "model": "SARIMA",
+          "backtest_windows": 6,
+          "mae": 53.3615,
+          "rmse": 68.1594,
+          "mape_pct": 9.76
+        }
+      ],
+      "decomposition": {
+        "period": 12,
+        "seasonal_strength_std": 16.102,
+        "trend_direction": "downward"
+      },
+      "history": [
+        {
+          "period": "2022-09",
+          "actual": 249.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-10",
+          "actual": 220.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-11",
+          "actual": 257.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-12",
+          "actual": 204.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-01",
+          "actual": 195.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-02",
+          "actual": 317.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-03",
+          "actual": 333.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-04",
+          "actual": 273.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-05",
+          "actual": 285.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-06",
+          "actual": 265.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-07",
+          "actual": 286.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-08",
+          "actual": 320.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-09",
+          "actual": 366.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-10",
+          "actual": 335.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-11",
+          "actual": 428.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-12",
+          "actual": 432.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-01",
+          "actual": 435.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-02",
+          "actual": 507.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-03",
+          "actual": 471.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-04",
+          "actual": 414.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-05",
+          "actual": 545.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-06",
+          "actual": 480.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-07",
+          "actual": 462.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-08",
+          "actual": 401.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-09",
+          "actual": 401.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-10",
+          "actual": 411.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-11",
+          "actual": 345.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-12",
+          "actual": 425.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-01",
+          "actual": 361.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-02",
+          "actual": 288.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-03",
+          "actual": 291.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-04",
+          "actual": 307.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-05",
+          "actual": 329.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-06",
+          "actual": 303.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-07",
+          "actual": 440.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-08",
+          "actual": 411.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-09",
+          "actual": 431.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-10",
+          "actual": 407.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-11",
+          "actual": 356.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2025-12",
+          "actual": 408.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-01",
+          "actual": 383.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-02",
+          "actual": 383.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-03",
+          "actual": 337.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-04",
+          "actual": 410.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-05",
+          "actual": 385.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-06",
+          "actual": 489.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-07",
+          "actual": 458.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-08",
+          "actual": 460.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-09",
+          "actual": 493.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-10",
+          "actual": 599.0,
+          "is_forecast": false
+        },
+        {
+          "period": "2026-11",
+          "actual": 625.0,
+          "is_forecast": false
+        }
+      ],
+      "forecast": [
+        {
+          "period": "2026-12",
+          "forecast": 625.0,
+          "lower_80": 542.635,
+          "upper_80": 707.365,
+          "lower_95": 499.035,
+          "upper_95": 750.965,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-01",
+          "forecast": 625.0,
+          "lower_80": 508.518,
+          "upper_80": 741.482,
+          "lower_95": 446.859,
+          "upper_95": 803.141,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-02",
+          "forecast": 625.0,
+          "lower_80": 482.339,
+          "upper_80": 767.661,
+          "lower_95": 406.823,
+          "upper_95": 843.177,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-03",
+          "forecast": 625.0,
+          "lower_80": 460.269,
+          "upper_80": 789.731,
+          "lower_95": 373.071,
+          "upper_95": 876.929,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-04",
+          "forecast": 625.0,
+          "lower_80": 440.825,
+          "upper_80": 809.175,
+          "lower_95": 343.334,
+          "upper_95": 906.666,
+          "is_forecast": true
+        },
+        {
+          "period": "2027-05",
+          "forecast": 625.0,
+          "lower_80": 423.247,
+          "upper_80": 826.753,
+          "lower_95": 316.451,
+          "upper_95": 933.549,
+          "is_forecast": true
+        }
+      ]
+    },
+    "scb_gross_npa_pct": {
+      "series_key": "scb_gross_npa_pct",
+      "title": "Official RBI Scheduled Commercial Banks Gross NPA Ratio",
+      "unit": "% of gross advances",
+      "frequency": "annual_fy",
+      "data_type": "official_rbi",
+      "observations": 12,
+      "horizon": 2,
+      "best_model": "Exponential Smoothing",
+      "backtest_comparison": [
+        {
+          "model": "Naive",
+          "backtest_windows": 3,
+          "mae": 1.2,
+          "rmse": 1.3292,
+          "mape_pct": 38.63
+        },
+        {
+          "model": "Moving Average (3)",
+          "backtest_windows": 3,
+          "mae": 2.7,
+          "rmse": 2.7555,
+          "mape_pct": 93.27
+        },
+        {
+          "model": "Exponential Smoothing",
+          "backtest_windows": 3,
+          "mae": 0.5725,
+          "rmse": 0.7471,
+          "mape_pct": 18.07
+        },
+        {
+          "model": "ARIMA",
+          "backtest_windows": 3,
+          "mae": 0.5631,
+          "rmse": 0.7559,
+          "mape_pct": 16.44
+        }
+      ],
+      "decomposition": null,
+      "history": [
+        {
+          "period": "2013-14",
+          "actual": 3.8,
+          "is_forecast": false
+        },
+        {
+          "period": "2014-15",
+          "actual": 4.3,
+          "is_forecast": false
+        },
+        {
+          "period": "2015-16",
+          "actual": 7.5,
+          "is_forecast": false
+        },
+        {
+          "period": "2016-17",
+          "actual": 9.3,
+          "is_forecast": false
+        },
+        {
+          "period": "2017-18",
+          "actual": 11.2,
+          "is_forecast": false
+        },
+        {
+          "period": "2018-19",
+          "actual": 9.1,
+          "is_forecast": false
+        },
+        {
+          "period": "2019-20",
+          "actual": 8.2,
+          "is_forecast": false
+        },
+        {
+          "period": "2020-21",
+          "actual": 7.3,
+          "is_forecast": false
+        },
+        {
+          "period": "2021-22",
+          "actual": 5.8,
+          "is_forecast": false
+        },
+        {
+          "period": "2022-23",
+          "actual": 3.9,
+          "is_forecast": false
+        },
+        {
+          "period": "2023-24",
+          "actual": 2.7,
+          "is_forecast": false
+        },
+        {
+          "period": "2024-25",
+          "actual": 2.2,
+          "is_forecast": false
+        }
+      ],
+      "forecast": [
+        {
+          "period": "2025-26",
+          "forecast": 1.623,
+          "lower_80": 0.666,
+          "upper_80": 2.581,
+          "lower_95": 0.159,
+          "upper_95": 3.088,
+          "is_forecast": true
+        },
+        {
+          "period": "2026-27",
+          "forecast": 1.171,
+          "lower_80": 0.0,
+          "upper_80": 2.525,
+          "lower_95": 0.0,
+          "upper_95": 3.242,
+          "is_forecast": true
+        }
+      ]
+    }
+  }
+}

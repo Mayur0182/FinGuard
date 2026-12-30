@@ -1,0 +1,84 @@
+// ============================================================================
+// FinGuard India 360 — Power BI DAX Measures Library
+// Strictly separates Official RBI/Parliament metrics from Synthetic metrics.
+// ============================================================================
+
+// --- 1. OFFICIAL BANKING FRAUD (Parliament & RBI) ---
+Official_Bank_Fraud_Cases =
+    SUM(official_parliament_bankwise_reported_fraud[fraud_count])
+
+Official_Bank_Fraud_Amount_Cr =
+    SUM(official_parliament_bankwise_reported_fraud[amount_involved_inr_crore])
+
+Official_Avg_Amount_Per_Case_Cr =
+    DIVIDE([Official_Bank_Fraud_Amount_Cr], [Official_Bank_Fraud_Cases], 0)
+
+Official_FullYear_Operation_Fraud_Cr =
+    CALCULATE(
+        SUM(official_rbi_fraud_by_operation_2004_2025[amount_involved_inr_crore]),
+        official_rbi_fraud_by_operation_2004_2025[is_total_row] = FALSE(),
+        official_rbi_fraud_by_operation_2004_2025[is_full_year] = 1
+    )
+
+// --- 2. OFFICIAL RBI DIGITAL PAYMENTS (UPI, NEFT, IMPS, RTGS, Cards) ---
+Official_UPI_Volume_Lakh =
+    CALCULATE(
+        SUM(official_rbi_payment_system_monthly_latest[volume_lakh]),
+        official_rbi_payment_system_monthly_latest[payment_system] = "UPI"
+    )
+
+Official_UPI_Value_Cr =
+    CALCULATE(
+        SUM(official_rbi_payment_system_monthly_latest[value_inr_crore]),
+        official_rbi_payment_system_monthly_latest[payment_system] = "UPI"
+    )
+
+Official_UPI_ATV_INR =
+    DIVIDE([Official_UPI_Value_Cr], [Official_UPI_Volume_Lakh], 0) * 100
+
+Official_Payment_Channels_Excl_Total_Cr =
+    CALCULATE(
+        SUM(official_rbi_payment_system_monthly_latest[value_inr_crore]),
+        official_rbi_payment_system_monthly_latest[is_aggregate_row] = FALSE()
+    )
+
+// --- 3. OFFICIAL RBI NPA & CREDIT RISK (SCBs / Bank Groups) ---
+Official_SCB_Gross_NPA_Cr =
+    CALCULATE(
+        SUM(official_rbi_npa_and_advances_by_bank_group[gross_npa_inr_crore]),
+        official_rbi_npa_and_advances_by_bank_group[bank_group] = "Scheduled Commercial Banks"
+    )
+
+Official_SCB_Gross_NPA_Ratio_Pct =
+    CALCULATE(
+        AVERAGE(official_rbi_npa_and_advances_by_bank_group[gross_npa_pct_gross_advances]),
+        official_rbi_npa_and_advances_by_bank_group[bank_group] = "Scheduled Commercial Banks"
+    )
+
+Official_SCB_Net_NPA_Ratio_Pct =
+    CALCULATE(
+        AVERAGE(official_rbi_npa_and_advances_by_bank_group[net_npa_pct_net_advances]),
+        official_rbi_npa_and_advances_by_bank_group[bank_group] = "Scheduled Commercial Banks"
+    )
+
+Official_SCB_Provision_Coverage_Proxy_Pct =
+    CALCULATE(
+        AVERAGE(official_rbi_npa_and_advances_by_bank_group[provision_coverage_proxy_pct]),
+        official_rbi_npa_and_advances_by_bank_group[bank_group] = "Scheduled Commercial Banks"
+    )
+
+// --- 4. SYNTHETIC TRANSACTION ANALYTICS (EXPLICITLY LABELED SYNTHETIC) ---
+Synthetic_UPI_Total_Txns =
+    SUM(synthetic_state_upi_summary[txn_count])
+
+Synthetic_UPI_Fraud_Rate_Pct =
+    DIVIDE(SUM(synthetic_state_upi_summary[synthetic_fraud_count]), [Synthetic_UPI_Total_Txns], 0) * 100
+
+Synthetic_Banking_Total_Txns =
+    SUM(synthetic_state_banking_summary[txn_count])
+
+Synthetic_Banking_Fraud_Rate_Pct =
+    DIVIDE(SUM(synthetic_state_banking_summary[synthetic_fraud_count]), [Synthetic_Banking_Total_Txns], 0) * 100
+
+Synthetic_Best_Model_PR_AUC =
+    MAX(synthetic_model_evaluations[pr_auc])

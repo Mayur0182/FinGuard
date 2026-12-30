@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: finguard_india_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-finguard_dev_pwd}
+      MYSQL_DATABASE: finguard_official
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./database/schemas/01_mysql_schemas_and_tables.sql:/docker-entrypoint-initdb.d/01_schemas.sql:ro
+      - ./database/indexes/03_mysql_indexes.sql:/docker-entrypoint-initdb.d/02_indexes.sql:ro
+      - ./database/views/04_mysql_views.sql:/docker-entrypoint-initdb.d/03_views.sql:ro
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: finguard_india_api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+    depends_on:
+      - mysql
+    restart: unless-stopped
+
+volumes:
+  mysql_data:

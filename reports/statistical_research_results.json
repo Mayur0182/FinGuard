@@ -1,0 +1,327 @@
+{
+  "total_tests": 9,
+  "official_tests": 3,
+  "synthetic_tests": 6,
+  "alpha_default": 0.05,
+  "tests": [
+    {
+      "id": "ST01",
+      "domain": "Synthetic Banking (2019-2024)",
+      "data_type": "synthetic",
+      "title": "Transaction Amount Difference: Simulated Fraud vs Genuine",
+      "test_name": "Mann-Whitney U & Welch's Two-Sample t-test",
+      "null_hypothesis": "H0: Simulated fraudulent and genuine banking transactions share the same amount distribution.",
+      "alt_hypothesis": "H1: Simulated fraudulent and genuine banking transactions have different amount distributions.",
+      "assumptions": "Independent observations; Mann-Whitney U requires no normality (skewed INR amounts); Welch's t-test allows unequal variances.",
+      "alpha": 0.05,
+      "sample_size": {
+        "fraud": 4873,
+        "genuine": 545127,
+        "total": 550000
+      },
+      "summary_stats": {
+        "fraud_mean_inr": 119446.21,
+        "fraud_median_inr": 2691.95,
+        "genuine_mean_inr": 29106.69,
+        "genuine_median_inr": 2030.99,
+        "mean_diff_ci95_inr": [
+          79768.9474,
+          100910.1047
+        ]
+      },
+      "statistic": {
+        "mann_whitney_u": 1457788853.5,
+        "welch_t": 16.7508
+      },
+      "p_value": 7.537722294168296e-32,
+      "welch_p_value": 2.7898666176464963e-61,
+      "effect_size": {
+        "cohens_d": 0.6483,
+        "rank_biserial_r": -0.0976
+      },
+      "reject_null": true,
+      "interpretation": "Simulated fraudulent transactions (median INR 2,691.95, mean INR 119,446.21) differ significantly from genuine transactions (median INR 2,030.99, mean INR 29,106.69; U p=7.538e-32, Cohen's d=0.648). Reflects synthetic generator rules, not real-world Indian bank causation."
+    },
+    {
+      "id": "ST02",
+      "domain": "Synthetic Banking (2019-2024)",
+      "data_type": "synthetic",
+      "title": "Association Between Transaction Type and Simulated Fraud Flag",
+      "test_name": "Pearson Chi-Square Test of Independence",
+      "null_hypothesis": "H0: Simulated fraud label is independent of transaction_type.",
+      "alt_hypothesis": "H1: Simulated fraud rate varies by transaction_type.",
+      "assumptions": "Categorical variables; all expected cell counts >= 5.",
+      "alpha": 0.05,
+      "sample_size": {
+        "total": 550000,
+        "categories": 10
+      },
+      "summary_stats": {
+        "fraud_rate_by_type_pct": {
+          "ATM_Withdrawal": 0.8275,
+          "Auto_Debit": 0.682,
+          "Cheque": 1.1791,
+          "Credit_Card": 0.8523,
+          "IMPS": 0.81,
+          "NEFT": 0.8722,
+          "Net_Banking": 0.8477,
+          "POS": 0.798,
+          "RTGS": 1.8535,
+          "UPI": 0.7864
+        }
+      },
+      "statistic": {
+        "chi2": 416.5554,
+        "dof": 9
+      },
+      "p_value": 4.009381390467395e-84,
+      "effect_size": {
+        "cramers_v": 0.0275
+      },
+      "reject_null": true,
+      "interpretation": "Chi-square=416.56 (dof=9, p=4.009e-84, Cramer's V=0.0275). Statistically significant association between transaction_type and simulated fraud in this synthetic dataset (non-causal)."
+    },
+    {
+      "id": "ST03",
+      "domain": "Synthetic Banking (2019-2024)",
+      "data_type": "synthetic",
+      "title": "Association Between Banking Channel and Simulated Fraud Flag",
+      "test_name": "Pearson Chi-Square Test of Independence",
+      "null_hypothesis": "H0: Simulated fraud label is independent of banking channel.",
+      "alt_hypothesis": "H1: Simulated fraud rate differs across banking channels.",
+      "assumptions": "Categorical variables; all expected cell counts >= 5.",
+      "alpha": 0.05,
+      "sample_size": {
+        "total": 550000,
+        "categories": 6
+      },
+      "summary_stats": {
+        "fraud_rate_by_channel_pct": {
+          "API": 0.8956,
+          "ATM": 0.8477,
+          "Branch": 0.9462,
+          "Mobile_App": 0.8682,
+          "POS_Terminal": 0.9153,
+          "Web": 0.8925
+        }
+      },
+      "statistic": {
+        "chi2": 4.8193,
+        "dof": 5
+      },
+      "p_value": 0.43832406163044,
+      "effect_size": {
+        "cramers_v": 0.003
+      },
+      "reject_null": false,
+      "interpretation": "Chi-square=4.82 (dof=5, p=4.383e-01, Cramer's V=0.0030). Non-significant channel-fraud association in synthetic data."
+    },
+    {
+      "id": "ST04",
+      "domain": "Synthetic Banking (2019-2024)",
+      "data_type": "synthetic",
+      "title": "Transaction Amount Variation Across Merchant Categories",
+      "test_name": "Kruskal-Wallis H-Test & One-Way ANOVA",
+      "null_hypothesis": "H0: All merchant categories have identical transaction amount distributions.",
+      "alt_hypothesis": "H1: At least one merchant category differs in transaction amount distribution.",
+      "assumptions": "Independent groups; Kruskal-Wallis handles heavy right skew in INR amounts.",
+      "alpha": 0.05,
+      "sample_size": {
+        "total": 550000,
+        "groups": 15
+      },
+      "summary_stats": {
+        "median_by_category_inr": {
+          "E-Commerce": 2018.59,
+          "Education": 2025.77,
+          "Entertainment": 2012.09,
+          "Food & Dining": 2065.79,
+          "Fuel": 2137.54,
+          "Government": 2000.0,
+          "Healthcare": 2030.23,
+          "Insurance": 2000.0,
+          "Investment": 2106.32,
+          "Peer Transfer": 2017.18,
+          "Real Estate": 2031.99,
+          "Retail": 2027.49,
+          "Salary": 2052.18,
+          "Travel": 2020.05,
+          "Utilities": 2047.61
+        }
+      },
+      "statistic": {
+        "kruskal_h": 24.1884,
+        "anova_f": 0.7862
+      },
+      "p_value": 0.04347773342955667,
+      "anova_p_value": 0.6854835903016278,
+      "effect_size": {
+        "epsilon_squared": 2e-05
+      },
+      "reject_null": true,
+      "interpretation": "Kruskal-Wallis H=24.19 (p=4.348e-02, epsilon^2=0.00002). Significant spend distribution difference across merchant categories."
+    },
+    {
+      "id": "ST05",
+      "domain": "Synthetic UPI (2024)",
+      "data_type": "synthetic",
+      "title": "UPI Amount Distribution: Simulated Fraud vs Genuine",
+      "test_name": "Mann-Whitney U & Welch's t-test",
+      "null_hypothesis": "H0: Simulated fraudulent and genuine UPI transactions have the same amount distribution.",
+      "alt_hypothesis": "H1: Simulated fraudulent and genuine UPI transactions differ in amount distribution.",
+      "assumptions": "Independent samples; nonparametric Mann-Whitney U complements Welch's t-test.",
+      "alpha": 0.05,
+      "sample_size": {
+        "fraud": 480,
+        "genuine": 249520,
+        "total": 250000
+      },
+      "summary_stats": {
+        "fraud_mean_inr": 1499.23,
+        "fraud_median_inr": 618.5,
+        "genuine_mean_inr": 1311.4,
+        "genuine_median_inr": 629.0,
+        "mean_diff_ci95_inr": [
+          -12.7519,
+          388.4236
+        ]
+      },
+      "statistic": {
+        "mann_whitney_u": 59867245.5,
+        "welch_t": 1.8354
+      },
+      "p_value": 0.9911334685026422,
+      "welch_p_value": 0.06706498464724671,
+      "effect_size": {
+        "cohens_d": 0.1016
+      },
+      "reject_null": false,
+      "interpretation": "Simulated UPI fraud mean INR 1,499.23 vs genuine INR 1,311.40 (U p=0.9911, Cohen's d=0.1016). No statistically significant amount difference in this synthetic UPI set."
+    },
+    {
+      "id": "ST06",
+      "domain": "Synthetic UPI (2024)",
+      "data_type": "synthetic",
+      "title": "Association Between UPI Transaction Type (P2P/P2M/etc.) and Simulated Fraud",
+      "test_name": "Pearson Chi-Square Test of Independence",
+      "null_hypothesis": "H0: Simulated UPI fraud flag is independent of transaction_type.",
+      "alt_hypothesis": "H1: Simulated UPI fraud rate varies by transaction_type.",
+      "assumptions": "Categorical variables; expected counts >= 5.",
+      "alpha": 0.05,
+      "sample_size": {
+        "total": 250000,
+        "categories": 4
+      },
+      "summary_stats": {
+        "fraud_rate_by_upi_type_pct": {
+          "Bill Payment": 0.2061,
+          "P2M": 0.1905,
+          "P2P": 0.1832,
+          "Recharge": 0.2395
+        }
+      },
+      "statistic": {
+        "chi2": 2.3238,
+        "dof": 3
+      },
+      "p_value": 0.507985217270233,
+      "effect_size": {
+        "cramers_v": 0.003
+      },
+      "reject_null": false,
+      "interpretation": "Chi-square=2.32 (dof=3, p=0.5080, Cramer's V=0.0030). No significant association between UPI transaction type and simulated fraud."
+    },
+    {
+      "id": "ST07",
+      "domain": "Official RBI CPFIR Domestic Payment Fraud",
+      "data_type": "official",
+      "title": "Monthly Reported Domestic Payment Fraud Value: Pre-July 2024 vs Post-July 2024 Reporting Regime",
+      "test_name": "Mann-Whitney U Test (Two-Sided)",
+      "null_hypothesis": "H0: Monthly reported domestic payment fraud value has the same distribution before and after July 2024.",
+      "alt_hypothesis": "H1: Monthly reported domestic payment fraud value shifted following July 2024 reporting changes.",
+      "assumptions": "Time-ordered monthly aggregates; autocorrelation may exist so p-value is descriptive rather than strictly i.i.d.",
+      "alpha": 0.05,
+      "sample_size": {
+        "pre_jul_2024_months": 22,
+        "post_jul_2024_months": 29,
+        "total": 51
+      },
+      "summary_stats": {
+        "pre_mean_crore": 346.23,
+        "post_mean_crore": 406.86,
+        "pre_median_crore": 326.5,
+        "post_median_crore": 407.0
+      },
+      "statistic": {
+        "mann_whitney_u": 212.0
+      },
+      "p_value": 0.04280387326889503,
+      "effect_size": {
+        "cohens_d": 0.6694
+      },
+      "reject_null": true,
+      "interpretation": "Average monthly reported domestic payment fraud value moved from INR 346.2 Cr (pre-Jul 2024) to INR 406.9 Cr (Jul 2024+; Mann-Whitney U p=4.280e-02, d=0.67). Reflects formal RBI reporting definition changes in July 2024 as well as underlying volume growth; not causal."
+    },
+    {
+      "id": "ST08",
+      "domain": "Official RBI NPA & Advances (FY 2013-14 to FY 2024-25)",
+      "data_type": "official",
+      "title": "Public Sector Banks vs Private Sector Banks Gross NPA Ratio Distribution",
+      "test_name": "Mann-Whitney U Test",
+      "null_hypothesis": "H0: PSB and PVB Gross NPA ratios over FY 2013-14 to FY 2024-25 have identical distributions.",
+      "alt_hypothesis": "H1: PSB and PVB Gross NPA ratios differ significantly over the 12-year period.",
+      "assumptions": "Annual bank-group macro aggregates (n=12 per group); sequential years are temporally correlated.",
+      "alpha": 0.05,
+      "sample_size": {
+        "psb_years": 12,
+        "pvb_years": 12
+      },
+      "summary_stats": {
+        "psb_mean_gnpa_pct": 7.87,
+        "psb_median_gnpa_pct": 8.2,
+        "pvb_mean_gnpa_pct": 3.41,
+        "pvb_median_gnpa_pct": 3.3
+      },
+      "statistic": {
+        "mann_whitney_u": 123.0
+      },
+      "p_value": 0.003535434378339401,
+      "effect_size": {
+        "cohens_d": 1.5501
+      },
+      "reject_null": true,
+      "interpretation": "PSBs averaged 7.87% Gross NPA (median 8.20%) vs PVBs at 3.41% (median 3.30%; U p=0.0035, Cohen's d=1.55), though the spread narrowed sharply by FY 2024-25."
+    },
+    {
+      "id": "ST09",
+      "domain": "Official RBI NPA & Advances (SCBs)",
+      "data_type": "official",
+      "title": "Correlation Between SCB Gross Advances and Gross NPA Ratio (FY 2013-14 to FY 2024-25)",
+      "test_name": "Spearman Rank Correlation & Pearson r",
+      "null_hypothesis": "H0: No monotonic correlation between SCB Gross Advances and Gross NPA ratio.",
+      "alt_hypothesis": "H1: Significant monotonic association exists between SCB Gross Advances and Gross NPA ratio.",
+      "assumptions": "Macro time-series (n=12); correlation reflects co-movement during the credit/cleanup cycle, not causation.",
+      "alpha": 0.05,
+      "sample_size": {
+        "years": 12
+      },
+      "summary_stats": {
+        "min_advances_crore": 6875748,
+        "max_advances_crore": 19449465,
+        "min_gnpa_pct": 2.2,
+        "max_gnpa_pct": 11.2
+      },
+      "statistic": {
+        "spearman_rho": -0.4126,
+        "pearson_r": -0.5625
+      },
+      "p_value": 0.18256397857316675,
+      "pearson_p_value": 0.056947372034621774,
+      "effect_size": {
+        "r_squared": 0.3164
+      },
+      "reject_null": false,
+      "interpretation": "Spearman rho=-0.413 (p=0.1826), Pearson r=-0.562 (p=0.0569). Observational macro co-movement over India's post-AQR cleanup and credit expansion; non-causal."
+    }
+  ]
+}

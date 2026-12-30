@@ -1,0 +1,196 @@
+source_annex,bank_name_as_reported,financial_year,fraud_count,amount_involved_inr_crore,source_count,source_amount,answer_date,fy_start_year
+Annex-1,Bank of Baroda,2022-23,203.0,491.42,203,491.42,2025-07-22,2022
+Annex-1,Bank of Baroda,2023-24,1354.0,345.08,"1,354",345.08,2025-07-22,2023
+Annex-1,Bank of Baroda,2024-25,665.0,574.95,665,574.95,2025-07-22,2024
+Annex-1,Bank of India,2022-23,188.0,570.32,188,570.32,2025-07-22,2022
+Annex-1,Bank of India,2023-24,181.0,953.65,181,953.65,2025-07-22,2023
+Annex-1,Bank of India,2024-25,131.0,1449.24,131,"1,449.24",2025-07-22,2024
+Annex-1,Bank of Maharashtra,2022-23,66.0,878.11,66,878.11,2025-07-22,2022
+Annex-1,Bank of Maharashtra,2023-24,99.0,26.04,99,26.04,2025-07-22,2023
+Annex-1,Bank of Maharashtra,2024-25,192.0,942.1,192,942.10,2025-07-22,2024
+Annex-1,Canara Bank,2022-23,140.0,1038.86,140,"1,038.86",2025-07-22,2022
+Annex-1,Canara Bank,2023-24,138.0,1085.5,138,"1,085.50",2025-07-22,2023
+Annex-1,Canara Bank,2024-25,439.0,4951.14,439,"4,951.14",2025-07-22,2024
+Annex-1,Central Bank of India,2022-23,161.0,371.48,161,371.48,2025-07-22,2022
+Annex-1,Central Bank of India,2023-24,366.0,167.24,366,167.24,2025-07-22,2023
+Annex-1,Central Bank of India,2024-25,340.0,115.05,340,115.05,2025-07-22,2024
+Annex-1,Indian Bank,2022-23,105.0,461.63,105,461.63,2025-07-22,2022
+Annex-1,Indian Bank,2023-24,563.0,194.26,563,194.26,2025-07-22,2023
+Annex-1,Indian Bank,2024-25,357.0,2110.58,357,"2,110.58",2025-07-22,2024
+Annex-1,Indian Overseas Bank,2022-23,96.0,1150.06,96,"1,150.06",2025-07-22,2022
+Annex-1,Indian Overseas Bank,2023-24,455.0,25.78,455,25.78,2025-07-22,2023
+Annex-1,Indian Overseas Bank,2024-25,177.0,38.25,177,38.25,2025-07-22,2024
+Annex-1,Punjab And Sind Bank,2022-23,103.0,128.14,103,128.14,2025-07-22,2022
+Annex-1,Punjab And Sind Bank,2023-24,38.0,19.77,38,19.77,2025-07-22,2023
+Annex-1,Punjab And Sind Bank,2024-25,86.0,388.46,86,388.46,2025-07-22,2024
+Annex-1,Punjab National Bank,2022-23,215.0,918.15,215,918.15,2025-07-22,2022
+Annex-1,Punjab National Bank,2023-24,423.0,1624.17,423,"1,624.17",2025-07-22,2023
+Annex-1,Punjab National Bank,2024-25,228.0,3177.55,228,"3,177.55",2025-07-22,2024
+Annex-1,State Bank of India,2022-23,1648.0,4359.17,"1,648","4,359.17",2025-07-22,2022
+Annex-1,State Bank of India,2023-24,3355.0,2803.69,"3,355","2,803.69",2025-07-22,2023
+Annex-1,State Bank of India,2024-25,4012.0,7663.92,"4,012","7,663.92",2025-07-22,2024
+Annex-1,UCO Bank,2022-23,207.0,1043.66,207,"1,043.66",2025-07-22,2022
+Annex-1,UCO Bank,2023-24,100.0,174.34,100,174.34,2025-07-22,2023
+Annex-1,UCO Bank,2024-25,108.0,338.45,108,338.45,2025-07-22,2024
+Annex-1,Union Bank of India,2022-23,199.0,1146.24,199,"1,146.24",2025-07-22,2022
+Annex-1,Union Bank of India,2023-24,388.0,1834.77,388,"1,834.77",2025-07-22,2023
+Annex-1,Union Bank of India,2024-25,200.0,3917.37,200,"3,917.37",2025-07-22,2024
+Annex-2,Airtel Payments Bank Limited,2022-23,34.0,1.54,34,1.54,2025-07-22,2022
+Annex-2,Airtel Payments Bank Limited,2023-24,206.0,4.94,206,4.94,2025-07-22,2023
+Annex-2,Airtel Payments Bank Limited,2024-25,72.0,1.12,72,1.12,2025-07-22,2024
+Annex-2,American Express Banking Corporation,2022-23,192.0,7.51,192,7.51,2025-07-22,2022
+Annex-2,American Express Banking Corporation,2023-24,235.0,13.19,235,13.19,2025-07-22,2023
+Annex-2,American Express Banking Corporation,2024-25,144.0,4.81,144,4.81,2025-07-22,2024
+Annex-2,AU Small Finance Bank Limited,2022-23,54.0,6.6,54,6.60,2025-07-22,2022
+Annex-2,AU Small Finance Bank Limited,2023-24,463.0,14.93,463,14.93,2025-07-22,2023
+Annex-2,AU Small Finance Bank Limited,2024-25,790.0,18.3,790,18.30,2025-07-22,2024
+Annex-2,Axis Bank Limited,2022-23,1448.0,429.59,1448,429.59,2025-07-22,2022
+Annex-2,Axis Bank Limited,2023-24,3395.0,215.74,3395,215.74,2025-07-22,2023
+Annex-2,Axis Bank Limited,2024-25,3396.0,944.35,3396,944.35,2025-07-22,2024
+Annex-2,Bandhan Bank Limited,2022-23,146.0,31.41,146,31.41,2025-07-22,2022
+Annex-2,Bandhan Bank Limited,2023-24,779.0,40.66,779,40.66,2025-07-22,2023
+Annex-2,Bandhan Bank Limited,2024-25,620.0,41.5,620,41.50,2025-07-22,2024
+Annex-2,"Bank of America, National Association",2022-23,2.0,0.07,2,0.07,2025-07-22,2022
+Annex-2,"Bank of America, National Association",2023-24,,,-,-,2025-07-22,2023
+Annex-2,"Bank of America, National Association",2024-25,,,-,-,2025-07-22,2024
+Annex-2,BNP Paribas,2022-23,,,-,-,2025-07-22,2022
+Annex-2,BNP Paribas,2023-24,,,-,-,2025-07-22,2023
+Annex-2,BNP Paribas,2024-25,1.0,0.14,1,0.14,2025-07-22,2024
+Annex-2,Capital Small Finance Bank Limited,2022-23,3.0,0.03,3,0.03,2025-07-22,2022
+Annex-2,Capital Small Finance Bank Limited,2023-24,9.0,1.08,9,1.08,2025-07-22,2023
+Annex-2,Capital Small Finance Bank Limited,2024-25,2.0,0.16,2,0.16,2025-07-22,2024
+Annex-2,Citibank N.A.,2022-23,201.0,39.6,201,39.60,2025-07-22,2022
+Annex-2,Citibank N.A.,2023-24,1437.0,31.06,1437,31.06,2025-07-22,2023
+Annex-2,Citibank N.A.,2024-25,66.0,2.58,66,2.58,2025-07-22,2024
+Annex-2,City Union Bank Limited,2022-23,31.0,16.66,31,16.66,2025-07-22,2022
+Annex-2,City Union Bank Limited,2023-24,246.0,32.55,246,32.55,2025-07-22,2023
+Annex-2,City Union Bank Limited,2024-25,207.0,110.63,207,110.63,2025-07-22,2024
+Annex-2,Coastal Local Area Bank Limited,2022-23,,,-,-,2025-07-22,2022
+Annex-2,Coastal Local Area Bank Limited,2023-24,,,-,-,2025-07-22,2023
+Annex-2,Coastal Local Area Bank Limited,2024-25,1.0,0.04,1,0.04,2025-07-22,2024
+Annex-2,CSB Bank Limited,2022-23,145.0,10.4,145,10.40,2025-07-22,2022
+Annex-2,CSB Bank Limited,2023-24,200.0,20.58,200,20.58,2025-07-22,2023
+Annex-2,CSB Bank Limited,2024-25,84.0,10.81,84,10.81,2025-07-22,2024
+Annex-2,DBD Bank India Limited,2022-23,15.0,91.52,15,91.52,2025-07-22,2022
+Annex-2,DBD Bank India Limited,2023-24,248.0,9.09,248,9.09,2025-07-22,2023
+Annex-2,DBD Bank India Limited,2024-25,67.0,20.13,67,20.13,2025-07-22,2024
+Annex-2,DCB Bank Limited,2022-23,12.0,1.52,12,1.52,2025-07-22,2022
+Annex-2,DCB Bank Limited,2023-24,111.0,10.83,111,10.83,2025-07-22,2023
+Annex-2,DCB Bank Limited,2024-25,134.0,5.49,134,5.49,2025-07-22,2024
+Annex-2,Deutsche Bank AG,2022-23,19.0,1.61,19,1.61,2025-07-22,2022
+Annex-2,Deutsche Bank AG,2023-24,30.0,37.65,30,37.65,2025-07-22,2023
+Annex-2,Deutsche Bank AG,2024-25,25.0,19.8,25,19.80,2025-07-22,2024
+Annex-2,Doha Bank QSC,2022-23,,,-,-,2025-07-22,2022
+Annex-2,Doha Bank QSC,2023-24,,,-,-,2025-07-22,2023
+Annex-2,Doha Bank QSC,2024-25,,,-,-,2025-07-22,2024
+Annex-2,Emirates NBD Bank (P.J.S.C.),2022-23,,,-,-,2025-07-22,2022
+Annex-2,Emirates NBD Bank (P.J.S.C.),2023-24,,,-,-,2025-07-22,2023
+Annex-2,Emirates NBD Bank (P.J.S.C.),2024-25,1.0,0.35,1,0.35,2025-07-22,2024
+Annex-2,Equitas Small Finance Bank Limited,2022-23,62.0,4.8,62,4.80,2025-07-22,2022
+Annex-2,Equitas Small Finance Bank Limited,2023-24,135.0,8.87,135,8.87,2025-07-22,2023
+Annex-2,Equitas Small Finance Bank Limited,2024-25,181.0,17.96,181,17.96,2025-07-22,2024
+Annex-2,ESAF Small Finance Bank Limited,2022-23,24.0,1.4,24,1.40,2025-07-22,2022
+Annex-2,ESAF Small Finance Bank Limited,2023-24,55.0,2.87,55,2.87,2025-07-22,2023
+Annex-2,ESAF Small Finance Bank Limited,2024-25,36.0,4.23,36,4.23,2025-07-22,2024
+Annex-2,Federal Bank Limited,2022-23,169.0,159.29,169,159.29,2025-07-22,2022
+Annex-2,Federal Bank Limited,2023-24,764.0,108.67,764,108.67,2025-07-22,2023
+Annex-2,Federal Bank Limited,2024-25,261.0,73.71,261,73.71,2025-07-22,2024
+Annex-2,Fincare Small Finance Bank Limited,2022-23,56.0,6.74,56,6.74,2025-07-22,2022
+Annex-2,Fincare Small Finance Bank Limited,2023-24,63.0,12.57,63,12.57,2025-07-22,2023
+Annex-2,Fincare Small Finance Bank Limited,2024-25,,,-,-,2025-07-22,2024
+Annex-2,Fino Payments Bank Limited,2022-23,27.0,1.24,27,1.24,2025-07-22,2022
+Annex-2,Fino Payments Bank Limited,2023-24,161.0,6.34,161,6.34,2025-07-22,2023
+Annex-2,Fino Payments Bank Limited,2024-25,37.0,5.02,37,5.02,2025-07-22,2024
+Annex-2,HDFC Bank Limited,2022-23,1462.0,505.52,1462,505.52,2025-07-22,2022
+Annex-2,HDFC Bank Limited,2023-24,6453.0,805.18,6453,805.18,2025-07-22,2023
+Annex-2,HDFC Bank Limited,2024-25,3688.0,633.33,3688,633.33,2025-07-22,2024
+Annex-2,Hongkong and Shanghai Banking Corporation Limited,2022-23,127.0,3.97,127,3.97,2025-07-22,2022
+Annex-2,Hongkong and Shanghai Banking Corporation Limited,2023-24,232.0,18.1,232,18.10,2025-07-22,2023
+Annex-2,Hongkong and Shanghai Banking Corporation Limited,2024-25,585.0,34.9,585,34.90,2025-07-22,2024
+Annex-2,ICICI Bank Limited,2022-23,1415.0,365.53,1415,365.53,2025-07-22,2022
+Annex-2,ICICI Bank Limited,2023-24,7086.0,712.55,7086,712.55,2025-07-22,2023
+Annex-2,ICICI Bank Limited,2024-25,2783.0,581.75,2783,581.75,2025-07-22,2024
+Annex-2,IDBI Bank Limited,2022-23,238.0,1915.36,238,1915.36,2025-07-22,2022
+Annex-2,IDBI Bank Limited,2023-24,175.0,31.65,175,31.65,2025-07-22,2023
+Annex-2,IDBI Bank Limited,2024-25,150.0,6128.79,150,6128.79,2025-07-22,2024
+Annex-2,IDFC First Bank Limited,2022-23,87.0,22.28,87,22.28,2025-07-22,2022
+Annex-2,IDFC First Bank Limited,2023-24,268.0,12.13,268,12.13,2025-07-22,2023
+Annex-2,IDFC First Bank Limited,2024-25,221.0,16.54,221,16.54,2025-07-22,2024
+Annex-2,India Post Payments Bank Limited,2022-23,6.0,3.64,6,3.64,2025-07-22,2022
+Annex-2,India Post Payments Bank Limited,2023-24,37.0,1.71,37,1.71,2025-07-22,2023
+Annex-2,India Post Payments Bank Limited,2024-25,2.0,0.03,2,0.03,2025-07-22,2024
+Annex-2,IndusInd Bank Ltd,2022-23,2080.0,171.92,2080,171.92,2025-07-22,2022
+Annex-2,IndusInd Bank Ltd,2023-24,1710.0,54.8,1710,54.80,2025-07-22,2023
+Annex-2,IndusInd Bank Ltd,2024-25,1141.0,166.23,1141,166.23,2025-07-22,2024
+Annex-2,Jammu & Kashmir Bank Limited,2022-23,19.0,380.04,19,380.04,2025-07-22,2022
+Annex-2,Jammu & Kashmir Bank Limited,2023-24,33.0,241.33,33,241.33,2025-07-22,2023
+Annex-2,Jammu & Kashmir Bank Limited,2024-25,34.0,198.17,34,198.17,2025-07-22,2024
+Annex-2,Jana Small Finance Bank Limited,2022-23,25.0,1.31,25,1.31,2025-07-22,2022
+Annex-2,Jana Small Finance Bank Limited,2023-24,37.0,1.11,37,1.11,2025-07-22,2023
+Annex-2,Jana Small Finance Bank Limited,2024-25,11.0,0.2,11,0.20,2025-07-22,2024
+Annex-2,Jio Payments Bank Limited,2022-23,,,-,-,2025-07-22,2022
+Annex-2,Jio Payments Bank Limited,2023-24,3.0,0.04,3,0.04,2025-07-22,2023
+Annex-2,Jio Payments Bank Limited,2024-25,1.0,0.01,1,0.01,2025-07-22,2024
+Annex-2,Karnataka Bank Limited,2022-23,40.0,143.64,40,143.64,2025-07-22,2022
+Annex-2,Karnataka Bank Limited,2023-24,76.0,159.44,76,159.44,2025-07-22,2023
+Annex-2,Karnataka Bank Limited,2024-25,117.0,348.73,117,348.73,2025-07-22,2024
+Annex-2,Karur Vysya Bank Limited,2022-23,38.0,209.58,38,209.58,2025-07-22,2022
+Annex-2,Karur Vysya Bank Limited,2023-24,132.0,16.67,132,16.67,2025-07-22,2023
+Annex-2,Karur Vysya Bank Limited,2024-25,62.0,83.49,62,83.49,2025-07-22,2024
+Annex-2,Kotak Mahindra Bank Limited,2022-23,703.0,71.3,703,71.30,2025-07-22,2022
+Annex-2,Kotak Mahindra Bank Limited,2023-24,896.0,96.65,896,96.65,2025-07-22,2023
+Annex-2,Kotak Mahindra Bank Limited,2024-25,306.0,69.9,306,69.90,2025-07-22,2024
+Annex-2,Krishna Bhima Samruddhi Lab Limited,2022-23,,,-,-,2025-07-22,2022
+Annex-2,Krishna Bhima Samruddhi Lab Limited,2023-24,2.0,0.1,2,0.10,2025-07-22,2023
+Annex-2,Krishna Bhima Samruddhi Lab Limited,2024-25,4.0,0.42,4,0.42,2025-07-22,2024
+Annex-2,MUFG Bank Limited,2022-23,1.0,6.49,1,6.49,2025-07-22,2022
+Annex-2,MUFG Bank Limited,2023-24,,,-,-,2025-07-22,2023
+Annex-2,MUFG Bank Limited,2024-25,,,-,-,2025-07-22,2024
+Annex-2,Nainital Bank Limited,2022-23,2.0,0.2,2,0.20,2025-07-22,2022
+Annex-2,Nainital Bank Limited,2023-24,10.0,3.08,10,3.08,2025-07-22,2023
+Annex-2,Nainital Bank Limited,2024-25,21.0,23.61,21,23.61,2025-07-22,2024
+Annex-2,North East Small Finance Bank Limited,2022-23,4.0,0.26,4,0.26,2025-07-22,2022
+Annex-2,North East Small Finance Bank Limited,2023-24,6.0,0.81,6,0.81,2025-07-22,2023
+Annex-2,North East Small Finance Bank Limited,2024-25,7.0,0.35,7,0.35,2025-07-22,2024
+Annex-2,Paytm Payments Bank Limited,2022-23,1.0,0.4,1,0.40,2025-07-22,2022
+Annex-2,Paytm Payments Bank Limited,2023-24,65.0,22.24,65,22.24,2025-07-22,2023
+Annex-2,Paytm Payments Bank Limited,2024-25,1.0,0.03,1,0.03,2025-07-22,2024
+Annex-2,RBL Bank Limited,2022-23,627.0,274.62,627,274.62,2025-07-22,2022
+Annex-2,RBL Bank Limited,2023-24,1334.0,51.22,1334,51.22,2025-07-22,2023
+Annex-2,RBL Bank Limited,2024-25,547.0,49.95,547,49.95,2025-07-22,2024
+Annex-2,SBM Bank (India) Limited,2022-23,8.0,1.02,8,1.02,2025-07-22,2022
+Annex-2,SBM Bank (India) Limited,2023-24,30.0,0.93,30,0.93,2025-07-22,2023
+Annex-2,SBM Bank (India) Limited,2024-25,11.0,11.79,11,11.79,2025-07-22,2024
+Annex-2,Shinhan Bank,2022-23,1.0,0.46,1,0.46,2025-07-22,2022
+Annex-2,Shinhan Bank,2023-24,,,-,-,2025-07-22,2023
+Annex-2,Shinhan Bank,2024-25,2.0,0.31,2,0.31,2025-07-22,2024
+Annex-2,Shivalik Small Finance Bank Limited,2022-23,1.0,0.19,1,0.19,2025-07-22,2022
+Annex-2,Shivalik Small Finance Bank Limited,2023-24,6.0,0.21,6,0.21,2025-07-22,2023
+Annex-2,Shivalik Small Finance Bank Limited,2024-25,10.0,0.59,10,0.59,2025-07-22,2024
+Annex-2,South Indian Bank Limited,2022-23,67.0,62.59,67,62.59,2025-07-22,2022
+Annex-2,South Indian Bank Limited,2023-24,144.0,65.5,144,65.50,2025-07-22,2023
+Annex-2,South Indian Bank Limited,2024-25,78.0,118.32,78,118.32,2025-07-22,2024
+Annex-2,Standard Chartered Bank,2022-23,238.0,139.38,238,139.38,2025-07-22,2022
+Annex-2,Standard Chartered Bank,2023-24,687.0,44.2,687,44.20,2025-07-22,2023
+Annex-2,Standard Chartered Bank,2024-25,546.0,85.81,546,85.81,2025-07-22,2024
+Annex-2,Suryoday Small Finance Bank Limited,2022-23,13.0,1.22,13,1.22,2025-07-22,2022
+Annex-2,Suryoday Small Finance Bank Limited,2023-24,21.0,1.56,21,1.56,2025-07-22,2023
+Annex-2,Suryoday Small Finance Bank Limited,2024-25,33.0,4.12,33,4.12,2025-07-22,2024
+Annex-2,Tamilnad Mercantile Bank Limited,2022-23,88.0,43.85,88,43.85,2025-07-22,2022
+Annex-2,Tamilnad Mercantile Bank Limited,2023-24,12.0,10.65,12,10.65,2025-07-22,2023
+Annex-2,Tamilnad Mercantile Bank Limited,2024-25,32.0,96.34,32,96.34,2025-07-22,2024
+Annex-2,The Dhanalakshmi Bank Limited,2022-23,12.0,160.96,12,160.96,2025-07-22,2022
+Annex-2,The Dhanalakshmi Bank Limited,2023-24,41.0,4.93,41,4.93,2025-07-22,2023
+Annex-2,The Dhanalakshmi Bank Limited,2024-25,22.0,4.82,22,4.82,2025-07-22,2024
+Annex-2,Ujjivan Small Finance Bank Limited,2022-23,49.0,6.76,49,6.76,2025-07-22,2022
+Annex-2,Ujjivan Small Finance Bank Limited,2023-24,194.0,16.1,194,16.10,2025-07-22,2023
+Annex-2,Ujjivan Small Finance Bank Limited,2024-25,93.0,5.41,93,5.41,2025-07-22,2024
+Annex-2,Unity Small Finance Bank Limited,2022-23,1.0,0.11,1,0.11,2025-07-22,2022
+Annex-2,Unity Small Finance Bank Limited,2023-24,4.0,0.12,4,0.12,2025-07-22,2023
+Annex-2,Unity Small Finance Bank Limited,2024-25,13.0,3.15,13,3.15,2025-07-22,2024
+Annex-2,Utkarsh Small Finance Bank Limited,2022-23,19.0,1.5,19,1.50,2025-07-22,2022
+Annex-2,Utkarsh Small Finance Bank Limited,2023-24,26.0,3.86,26,3.86,2025-07-22,2023
+Annex-2,Utkarsh Small Finance Bank Limited,2024-25,41.0,3.69,41,3.69,2025-07-22,2024
+Annex-2,Yes Bank Limited,2022-23,142.0,229.83,142,229.83,2025-07-22,2022
+Annex-2,Yes Bank Limited,2023-24,344.0,27.69,344,27.69,2025-07-22,2023
+Annex-2,Yes Bank Limited,2024-25,329.0,381.44,329,381.44,2025-07-22,2024

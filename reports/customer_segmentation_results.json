@@ -1,0 +1,5521 @@
+{
+  "generated_at_utc": "2026-12-30T09:31:36.357145+00:00",
+  "data_type": "synthetic_kaggle_cc0",
+  "disclaimer": "Derived from simulated customer_id records in synthetic indian_banking_transactions. Neutral descriptive segments only; no fabricated CLV, profitability, or individual default outcomes.",
+  "total_customers": 79916,
+  "features_used": [
+    "txn_count",
+    "log_total_spend",
+    "log_avg_spend",
+    "log_avg_balance",
+    "avg_credit_score",
+    "has_loan",
+    "log_avg_emi",
+    "weekend_txn_pct"
+  ],
+  "chosen_k": 3,
+  "kmeans_silhouette_score": 0.2252,
+  "hierarchical_ward_silhouette_sample": 0.1776,
+  "pca_explained_variance_ratio": [
+    0.3031,
+    0.2172
+  ],
+  "elbow_silhouette_curve": [
+    {
+      "k": 2,
+      "inertia": 479512.1,
+      "silhouette_score": 0.4701
+    },
+    {
+      "k": 3,
+      "inertia": 380659.28,
+      "silhouette_score": 0.2252
+    },
+    {
+      "k": 4,
+      "inertia": 350801.77,
+      "silhouette_score": 0.1641
+    },
+    {
+      "k": 5,
+      "inertia": 326518.76,
+      "silhouette_score": 0.1594
+    },
+    {
+      "k": 6,
+      "inertia": 308101.71,
+      "silhouette_score": 0.1599
+    },
+    {
+      "k": 7,
+      "inertia": 292769.41,
+      "silhouette_score": 0.1593
+    },
+    {
+      "k": 8,
+      "inertia": 279752.87,
+      "silhouette_score": 0.1476
+    }
+  ],
+  "segments": [
+    {
+      "cluster_id": 0,
+      "customer_count": 34276,
+      "customer_share_pct": 42.89,
+      "avg_txn_count": 6.14,
+      "avg_total_spend_inr": 30544.74,
+      "avg_txn_spend_inr": 5246.54,
+      "avg_balance_inr": 82294.27,
+      "avg_credit_score": 599.6,
+      "loan_penetration_pct": 100.0,
+      "avg_emi_inr": 2678.72,
+      "weekend_txn_pct": 28.54,
+      "synthetic_fraud_rate_pct": 0.7792,
+      "top_payment_method": "UPI",
+      "top_merchant_category": "Retail",
+      "top_account_type": "Savings",
+      "top_state": "Maharashtra",
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)"
+    },
+    {
+      "cluster_id": 1,
+      "customer_count": 38490,
+      "customer_share_pct": 48.16,
+      "avg_txn_count": 7.98,
+      "avg_total_spend_inr": 375057.78,
+      "avg_txn_spend_inr": 51973.41,
+      "avg_balance_inr": 86267.66,
+      "avg_credit_score": 599.9,
+      "loan_penetration_pct": 100.0,
+      "avg_emi_inr": 2524.82,
+      "weekend_txn_pct": 28.74,
+      "synthetic_fraud_rate_pct": 0.9711,
+      "top_payment_method": "UPI",
+      "top_merchant_category": "Retail",
+      "top_account_type": "Savings",
+      "top_state": "Maharashtra",
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)"
+    },
+    {
+      "cluster_id": 2,
+      "customer_count": 7150,
+      "customer_share_pct": 8.95,
+      "avg_txn_count": 4.52,
+      "avg_total_spend_inr": 135101.58,
+      "avg_txn_spend_inr": 29741.77,
+      "avg_balance_inr": 83302.25,
+      "avg_credit_score": 599.0,
+      "loan_penetration_pct": 0.0,
+      "avg_emi_inr": 0.0,
+      "weekend_txn_pct": 28.22,
+      "synthetic_fraud_rate_pct": 0.8307,
+      "top_payment_method": "UPI",
+      "top_merchant_category": "Retail",
+      "top_account_type": "Savings",
+      "top_state": "Maharashtra",
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)"
+    }
+  ],
+  "pca_scatter_sample": [
+    {
+      "customer_id": "CUST076848",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.229,
+      "pca_2": 0.632,
+      "total_spend_inr": 50747.49,
+      "avg_credit_score": 651.3
+    },
+    {
+      "customer_id": "CUST074783",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.228,
+      "pca_2": 0.564,
+      "total_spend_inr": 63234.42,
+      "avg_credit_score": 642.6
+    },
+    {
+      "customer_id": "CUST034475",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.313,
+      "pca_2": -1.393,
+      "total_spend_inr": 1318215.02,
+      "avg_credit_score": 698.5
+    },
+    {
+      "customer_id": "CUST057788",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.361,
+      "pca_2": -3.58,
+      "total_spend_inr": 138021.98,
+      "avg_credit_score": 548.4
+    },
+    {
+      "customer_id": "CUST012954",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.726,
+      "pca_2": -4.692,
+      "total_spend_inr": 554215.38,
+      "avg_credit_score": 536.5
+    },
+    {
+      "customer_id": "CUST035380",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.469,
+      "pca_2": 0.301,
+      "total_spend_inr": 90210.01,
+      "avg_credit_score": 576.9
+    },
+    {
+      "customer_id": "CUST065329",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.196,
+      "pca_2": 0.582,
+      "total_spend_inr": 54894.38,
+      "avg_credit_score": 672.0
+    },
+    {
+      "customer_id": "CUST014305",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.746,
+      "pca_2": 0.877,
+      "total_spend_inr": 24569.98,
+      "avg_credit_score": 492.8
+    },
+    {
+      "customer_id": "CUST028266",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.366,
+      "pca_2": -2.697,
+      "total_spend_inr": 30573.05,
+      "avg_credit_score": 509.0
+    },
+    {
+      "customer_id": "CUST027185",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.477,
+      "pca_2": 1.184,
+      "total_spend_inr": 38068.73,
+      "avg_credit_score": 567.6
+    },
+    {
+      "customer_id": "CUST076491",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.429,
+      "pca_2": 0.443,
+      "total_spend_inr": 77835.49,
+      "avg_credit_score": 615.3
+    },
+    {
+      "customer_id": "CUST041417",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.521,
+      "pca_2": 1.114,
+      "total_spend_inr": 26167.98,
+      "avg_credit_score": 668.2
+    },
+    {
+      "customer_id": "CUST024500",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.088,
+      "pca_2": -1.11,
+      "total_spend_inr": 423161.88,
+      "avg_credit_score": 640.4
+    },
+    {
+      "customer_id": "CUST005069",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.807,
+      "pca_2": -0.582,
+      "total_spend_inr": 445564.72,
+      "avg_credit_score": 636.5
+    },
+    {
+      "customer_id": "CUST002343",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.352,
+      "pca_2": 2.05,
+      "total_spend_inr": 6389.12,
+      "avg_credit_score": 601.0
+    },
+    {
+      "customer_id": "CUST042923",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.021,
+      "pca_2": 1.195,
+      "total_spend_inr": 15232.83,
+      "avg_credit_score": 615.3
+    },
+    {
+      "customer_id": "CUST024521",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.228,
+      "pca_2": 1.065,
+      "total_spend_inr": 22770.66,
+      "avg_credit_score": 611.9
+    },
+    {
+      "customer_id": "CUST063636",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.161,
+      "pca_2": -0.062,
+      "total_spend_inr": 178563.05,
+      "avg_credit_score": 597.8
+    },
+    {
+      "customer_id": "CUST029453",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.723,
+      "pca_2": 1.632,
+      "total_spend_inr": 13012.62,
+      "avg_credit_score": 664.0
+    },
+    {
+      "customer_id": "CUST042313",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.028,
+      "pca_2": -0.065,
+      "total_spend_inr": 87763.06,
+      "avg_credit_score": 542.8
+    },
+    {
+      "customer_id": "CUST052491",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.284,
+      "pca_2": 1.064,
+      "total_spend_inr": 29074.65,
+      "avg_credit_score": 634.7
+    },
+    {
+      "customer_id": "CUST040233",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.689,
+      "pca_2": -1.672,
+      "total_spend_inr": 2087532.36,
+      "avg_credit_score": 613.5
+    },
+    {
+      "customer_id": "CUST024927",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.098,
+      "pca_2": 0.987,
+      "total_spend_inr": 19125.47,
+      "avg_credit_score": 594.5
+    },
+    {
+      "customer_id": "CUST079837",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.339,
+      "pca_2": -2.259,
+      "total_spend_inr": 12340.82,
+      "avg_credit_score": 572.0
+    },
+    {
+      "customer_id": "CUST018888",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.775,
+      "pca_2": 1.083,
+      "total_spend_inr": 21513.37,
+      "avg_credit_score": 507.1
+    },
+    {
+      "customer_id": "CUST034132",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.209,
+      "pca_2": 1.17,
+      "total_spend_inr": 32291.37,
+      "avg_credit_score": 602.2
+    },
+    {
+      "customer_id": "CUST057708",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.234,
+      "pca_2": -0.458,
+      "total_spend_inr": 301163.86,
+      "avg_credit_score": 600.4
+    },
+    {
+      "customer_id": "CUST079676",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.152,
+      "pca_2": 0.596,
+      "total_spend_inr": 52211.62,
+      "avg_credit_score": 649.3
+    },
+    {
+      "customer_id": "CUST076252",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.458,
+      "pca_2": -0.709,
+      "total_spend_inr": 186052.89,
+      "avg_credit_score": 567.1
+    },
+    {
+      "customer_id": "CUST038828",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.554,
+      "pca_2": 2.234,
+      "total_spend_inr": 4972.67,
+      "avg_credit_score": 630.2
+    },
+    {
+      "customer_id": "CUST047011",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.493,
+      "pca_2": -0.36,
+      "total_spend_inr": 323172.56,
+      "avg_credit_score": 668.9
+    },
+    {
+      "customer_id": "CUST062025",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.724,
+      "pca_2": -1.169,
+      "total_spend_inr": 808260.34,
+      "avg_credit_score": 667.0
+    },
+    {
+      "customer_id": "CUST039941",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.942,
+      "pca_2": 0.741,
+      "total_spend_inr": 24421.26,
+      "avg_credit_score": 666.8
+    },
+    {
+      "customer_id": "CUST017768",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.386,
+      "pca_2": 2.049,
+      "total_spend_inr": 5188.65,
+      "avg_credit_score": 607.6
+    },
+    {
+      "customer_id": "CUST014315",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.523,
+      "pca_2": 0.499,
+      "total_spend_inr": 35669.16,
+      "avg_credit_score": 636.8
+    },
+    {
+      "customer_id": "CUST033992",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.597,
+      "pca_2": -1.561,
+      "total_spend_inr": 1554989.02,
+      "avg_credit_score": 597.1
+    },
+    {
+      "customer_id": "CUST000015",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.47,
+      "pca_2": -0.984,
+      "total_spend_inr": 625037.06,
+      "avg_credit_score": 599.3
+    },
+    {
+      "customer_id": "CUST030105",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.414,
+      "pca_2": 0.52,
+      "total_spend_inr": 70317.76,
+      "avg_credit_score": 439.3
+    },
+    {
+      "customer_id": "CUST039952",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.866,
+      "pca_2": -0.75,
+      "total_spend_inr": 228510.76,
+      "avg_credit_score": 476.7
+    },
+    {
+      "customer_id": "CUST071625",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.251,
+      "pca_2": -0.563,
+      "total_spend_inr": 158482.87,
+      "avg_credit_score": 404.0
+    },
+    {
+      "customer_id": "CUST041286",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.988,
+      "pca_2": 2.981,
+      "total_spend_inr": 856.33,
+      "avg_credit_score": 457.7
+    },
+    {
+      "customer_id": "CUST006557",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.012,
+      "pca_2": 0.73,
+      "total_spend_inr": 48736.05,
+      "avg_credit_score": 506.4
+    },
+    {
+      "customer_id": "CUST067039",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.112,
+      "pca_2": 0.855,
+      "total_spend_inr": 40890.03,
+      "avg_credit_score": 583.1
+    },
+    {
+      "customer_id": "CUST001560",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.277,
+      "pca_2": 0.443,
+      "total_spend_inr": 69458.79,
+      "avg_credit_score": 539.6
+    },
+    {
+      "customer_id": "CUST069182",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.991,
+      "pca_2": 1.217,
+      "total_spend_inr": 17278.64,
+      "avg_credit_score": 576.6
+    },
+    {
+      "customer_id": "CUST037037",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.602,
+      "pca_2": 1.391,
+      "total_spend_inr": 8862.86,
+      "avg_credit_score": 689.3
+    },
+    {
+      "customer_id": "CUST064056",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.233,
+      "pca_2": -0.407,
+      "total_spend_inr": 128651.6,
+      "avg_credit_score": 616.0
+    },
+    {
+      "customer_id": "CUST029958",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.902,
+      "pca_2": 1.507,
+      "total_spend_inr": 15577.39,
+      "avg_credit_score": 598.2
+    },
+    {
+      "customer_id": "CUST053844",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.194,
+      "pca_2": 1.798,
+      "total_spend_inr": 8024.84,
+      "avg_credit_score": 511.8
+    },
+    {
+      "customer_id": "CUST042443",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.482,
+      "pca_2": 0.672,
+      "total_spend_inr": 37688.6,
+      "avg_credit_score": 636.4
+    },
+    {
+      "customer_id": "CUST017600",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.381,
+      "pca_2": -1.06,
+      "total_spend_inr": 623165.05,
+      "avg_credit_score": 621.0
+    },
+    {
+      "customer_id": "CUST063356",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.322,
+      "pca_2": -0.221,
+      "total_spend_inr": 211729.84,
+      "avg_credit_score": 646.5
+    },
+    {
+      "customer_id": "CUST049456",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.506,
+      "pca_2": -0.436,
+      "total_spend_inr": 364593.05,
+      "avg_credit_score": 577.6
+    },
+    {
+      "customer_id": "CUST049146",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.835,
+      "pca_2": -0.812,
+      "total_spend_inr": 531240.72,
+      "avg_credit_score": 614.4
+    },
+    {
+      "customer_id": "CUST064883",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.13,
+      "pca_2": 2.989,
+      "total_spend_inr": 1861.46,
+      "avg_credit_score": 571.5
+    },
+    {
+      "customer_id": "CUST007418",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.202,
+      "pca_2": 0.549,
+      "total_spend_inr": 40304.44,
+      "avg_credit_score": 649.5
+    },
+    {
+      "customer_id": "CUST061519",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.247,
+      "pca_2": 1.292,
+      "total_spend_inr": 25850.57,
+      "avg_credit_score": 633.6
+    },
+    {
+      "customer_id": "CUST032292",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.509,
+      "pca_2": 0.873,
+      "total_spend_inr": 56567.81,
+      "avg_credit_score": 558.0
+    },
+    {
+      "customer_id": "CUST051807",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.378,
+      "pca_2": -0.287,
+      "total_spend_inr": 123107.2,
+      "avg_credit_score": 635.1
+    },
+    {
+      "customer_id": "CUST077012",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.524,
+      "pca_2": -0.254,
+      "total_spend_inr": 220523.17,
+      "avg_credit_score": 621.6
+    },
+    {
+      "customer_id": "CUST003890",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.19,
+      "pca_2": 0.198,
+      "total_spend_inr": 140255.25,
+      "avg_credit_score": 656.0
+    },
+    {
+      "customer_id": "CUST009012",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.378,
+      "pca_2": -0.309,
+      "total_spend_inr": 203977.81,
+      "avg_credit_score": 613.9
+    },
+    {
+      "customer_id": "CUST073297",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.312,
+      "pca_2": 2.643,
+      "total_spend_inr": 1990.59,
+      "avg_credit_score": 696.0
+    },
+    {
+      "customer_id": "CUST033024",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.096,
+      "pca_2": 0.301,
+      "total_spend_inr": 68484.24,
+      "avg_credit_score": 652.6
+    },
+    {
+      "customer_id": "CUST048777",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.713,
+      "pca_2": 0.795,
+      "total_spend_inr": 61077.24,
+      "avg_credit_score": 607.9
+    },
+    {
+      "customer_id": "CUST005147",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.484,
+      "pca_2": -0.681,
+      "total_spend_inr": 223002.5,
+      "avg_credit_score": 668.0
+    },
+    {
+      "customer_id": "CUST022554",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.824,
+      "pca_2": -0.373,
+      "total_spend_inr": 200109.88,
+      "avg_credit_score": 540.2
+    },
+    {
+      "customer_id": "CUST057270",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.018,
+      "pca_2": -3.114,
+      "total_spend_inr": 63113.19,
+      "avg_credit_score": 490.3
+    },
+    {
+      "customer_id": "CUST043387",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.456,
+      "pca_2": -2.955,
+      "total_spend_inr": 63896.69,
+      "avg_credit_score": 565.6
+    },
+    {
+      "customer_id": "CUST069377",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.485,
+      "pca_2": 1.2,
+      "total_spend_inr": 24274.46,
+      "avg_credit_score": 527.3
+    },
+    {
+      "customer_id": "CUST067031",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.195,
+      "pca_2": 1.592,
+      "total_spend_inr": 10576.03,
+      "avg_credit_score": 453.3
+    },
+    {
+      "customer_id": "CUST021013",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.093,
+      "pca_2": 1.304,
+      "total_spend_inr": 13595.47,
+      "avg_credit_score": 617.7
+    },
+    {
+      "customer_id": "CUST004046",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.807,
+      "pca_2": -4.689,
+      "total_spend_inr": 551675.3,
+      "avg_credit_score": 521.8
+    },
+    {
+      "customer_id": "CUST025908",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.424,
+      "pca_2": 0.38,
+      "total_spend_inr": 51240.41,
+      "avg_credit_score": 508.3
+    },
+    {
+      "customer_id": "CUST014690",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.172,
+      "pca_2": 0.55,
+      "total_spend_inr": 56243.07,
+      "avg_credit_score": 675.9
+    },
+    {
+      "customer_id": "CUST045835",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.215,
+      "pca_2": -0.408,
+      "total_spend_inr": 273166.81,
+      "avg_credit_score": 661.7
+    },
+    {
+      "customer_id": "CUST015895",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.394,
+      "pca_2": -1.867,
+      "total_spend_inr": 8827.21,
+      "avg_credit_score": 497.6
+    },
+    {
+      "customer_id": "CUST004859",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.283,
+      "pca_2": -0.95,
+      "total_spend_inr": 476395.35,
+      "avg_credit_score": 573.3
+    },
+    {
+      "customer_id": "CUST013436",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.39,
+      "pca_2": -0.873,
+      "total_spend_inr": 528711.64,
+      "avg_credit_score": 569.4
+    },
+    {
+      "customer_id": "CUST073632",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.033,
+      "pca_2": 1.222,
+      "total_spend_inr": 16072.35,
+      "avg_credit_score": 667.2
+    },
+    {
+      "customer_id": "CUST014709",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.341,
+      "pca_2": -1.089,
+      "total_spend_inr": 989473.57,
+      "avg_credit_score": 655.1
+    },
+    {
+      "customer_id": "CUST033386",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.825,
+      "pca_2": 0.212,
+      "total_spend_inr": 95145.38,
+      "avg_credit_score": 481.4
+    },
+    {
+      "customer_id": "CUST028846",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.191,
+      "pca_2": 1.097,
+      "total_spend_inr": 30871.7,
+      "avg_credit_score": 675.0
+    },
+    {
+      "customer_id": "CUST023449",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.471,
+      "pca_2": 1.155,
+      "total_spend_inr": 12302.89,
+      "avg_credit_score": 484.5
+    },
+    {
+      "customer_id": "CUST063511",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.622,
+      "pca_2": 1.22,
+      "total_spend_inr": 21196.08,
+      "avg_credit_score": 520.3
+    },
+    {
+      "customer_id": "CUST079114",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.719,
+      "pca_2": -0.275,
+      "total_spend_inr": 178275.96,
+      "avg_credit_score": 512.6
+    },
+    {
+      "customer_id": "CUST072575",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.779,
+      "pca_2": 1.078,
+      "total_spend_inr": 18300.42,
+      "avg_credit_score": 561.6
+    },
+    {
+      "customer_id": "CUST064705",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.51,
+      "pca_2": -0.4,
+      "total_spend_inr": 149585.13,
+      "avg_credit_score": 482.5
+    },
+    {
+      "customer_id": "CUST060236",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.768,
+      "pca_2": -0.763,
+      "total_spend_inr": 473012.06,
+      "avg_credit_score": 562.6
+    },
+    {
+      "customer_id": "CUST045700",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.647,
+      "pca_2": -0.038,
+      "total_spend_inr": 106901.92,
+      "avg_credit_score": 626.7
+    },
+    {
+      "customer_id": "CUST054682",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.629,
+      "pca_2": -0.553,
+      "total_spend_inr": 310567.06,
+      "avg_credit_score": 607.1
+    },
+    {
+      "customer_id": "CUST052587",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.099,
+      "pca_2": 1.667,
+      "total_spend_inr": 4581.11,
+      "avg_credit_score": 637.8
+    },
+    {
+      "customer_id": "CUST068288",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.945,
+      "pca_2": -2.057,
+      "total_spend_inr": 1739398.68,
+      "avg_credit_score": 571.3
+    },
+    {
+      "customer_id": "CUST031314",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.257,
+      "pca_2": -5.028,
+      "total_spend_inr": 1023933.39,
+      "avg_credit_score": 485.2
+    },
+    {
+      "customer_id": "CUST032281",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.438,
+      "pca_2": -0.066,
+      "total_spend_inr": 183676.61,
+      "avg_credit_score": 632.5
+    },
+    {
+      "customer_id": "CUST056238",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.714,
+      "pca_2": -0.069,
+      "total_spend_inr": 141732.22,
+      "avg_credit_score": 780.0
+    },
+    {
+      "customer_id": "CUST008180",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.623,
+      "pca_2": 1.646,
+      "total_spend_inr": 14313.45,
+      "avg_credit_score": 618.0
+    },
+    {
+      "customer_id": "CUST001261",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.619,
+      "pca_2": 3.197,
+      "total_spend_inr": 879.16,
+      "avg_credit_score": 812.3
+    },
+    {
+      "customer_id": "CUST055172",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.962,
+      "pca_2": 1.23,
+      "total_spend_inr": 15014.22,
+      "avg_credit_score": 450.5
+    },
+    {
+      "customer_id": "CUST025751",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.478,
+      "pca_2": 1.083,
+      "total_spend_inr": 27555.21,
+      "avg_credit_score": 494.6
+    },
+    {
+      "customer_id": "CUST040543",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.521,
+      "pca_2": 1.33,
+      "total_spend_inr": 21978.24,
+      "avg_credit_score": 530.4
+    },
+    {
+      "customer_id": "CUST019167",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.563,
+      "pca_2": -0.3,
+      "total_spend_inr": 308297.67,
+      "avg_credit_score": 665.3
+    },
+    {
+      "customer_id": "CUST066032",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.257,
+      "pca_2": 0.753,
+      "total_spend_inr": 50287.04,
+      "avg_credit_score": 612.3
+    },
+    {
+      "customer_id": "CUST051245",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.851,
+      "pca_2": 0.317,
+      "total_spend_inr": 99512.87,
+      "avg_credit_score": 565.5
+    },
+    {
+      "customer_id": "CUST067008",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.324,
+      "pca_2": 0.725,
+      "total_spend_inr": 59080.43,
+      "avg_credit_score": 584.9
+    },
+    {
+      "customer_id": "CUST038323",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.237,
+      "pca_2": 2.094,
+      "total_spend_inr": 6874.82,
+      "avg_credit_score": 631.3
+    },
+    {
+      "customer_id": "CUST019573",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.058,
+      "pca_2": -0.573,
+      "total_spend_inr": 289960.29,
+      "avg_credit_score": 590.6
+    },
+    {
+      "customer_id": "CUST057069",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.707,
+      "pca_2": 1.42,
+      "total_spend_inr": 18471.35,
+      "avg_credit_score": 519.9
+    },
+    {
+      "customer_id": "CUST010258",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.328,
+      "pca_2": -0.402,
+      "total_spend_inr": 301655.18,
+      "avg_credit_score": 522.5
+    },
+    {
+      "customer_id": "CUST048449",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.733,
+      "pca_2": -2.153,
+      "total_spend_inr": 17271.13,
+      "avg_credit_score": 555.8
+    },
+    {
+      "customer_id": "CUST059527",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.2,
+      "pca_2": -0.24,
+      "total_spend_inr": 203928.3,
+      "avg_credit_score": 629.4
+    },
+    {
+      "customer_id": "CUST053013",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.636,
+      "pca_2": 1.924,
+      "total_spend_inr": 5267.19,
+      "avg_credit_score": 661.1
+    },
+    {
+      "customer_id": "CUST056519",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.573,
+      "pca_2": -2.417,
+      "total_spend_inr": 20223.47,
+      "avg_credit_score": 582.2
+    },
+    {
+      "customer_id": "CUST061500",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.897,
+      "pca_2": -1.118,
+      "total_spend_inr": 859042.91,
+      "avg_credit_score": 442.2
+    },
+    {
+      "customer_id": "CUST066520",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.133,
+      "pca_2": -0.841,
+      "total_spend_inr": 342936.44,
+      "avg_credit_score": 536.5
+    },
+    {
+      "customer_id": "CUST048888",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.573,
+      "pca_2": -0.15,
+      "total_spend_inr": 243887.98,
+      "avg_credit_score": 601.6
+    },
+    {
+      "customer_id": "CUST011716",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.189,
+      "pca_2": 0.266,
+      "total_spend_inr": 53390.67,
+      "avg_credit_score": 597.1
+    },
+    {
+      "customer_id": "CUST052581",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.26,
+      "pca_2": -0.179,
+      "total_spend_inr": 191724.68,
+      "avg_credit_score": 597.4
+    },
+    {
+      "customer_id": "CUST029345",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.77,
+      "pca_2": 0.054,
+      "total_spend_inr": 138050.99,
+      "avg_credit_score": 551.9
+    },
+    {
+      "customer_id": "CUST050694",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.101,
+      "pca_2": 1.857,
+      "total_spend_inr": 9585.44,
+      "avg_credit_score": 443.6
+    },
+    {
+      "customer_id": "CUST014562",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.398,
+      "pca_2": 0.02,
+      "total_spend_inr": 115090.63,
+      "avg_credit_score": 531.8
+    },
+    {
+      "customer_id": "CUST029201",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.247,
+      "pca_2": 1.271,
+      "total_spend_inr": 27967.54,
+      "avg_credit_score": 620.6
+    },
+    {
+      "customer_id": "CUST076648",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.117,
+      "pca_2": 0.993,
+      "total_spend_inr": 40140.6,
+      "avg_credit_score": 601.8
+    },
+    {
+      "customer_id": "CUST052598",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.119,
+      "pca_2": 1.494,
+      "total_spend_inr": 11485.21,
+      "avg_credit_score": 491.7
+    },
+    {
+      "customer_id": "CUST045573",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.124,
+      "pca_2": 0.083,
+      "total_spend_inr": 82725.66,
+      "avg_credit_score": 624.5
+    },
+    {
+      "customer_id": "CUST076132",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.58,
+      "pca_2": -0.511,
+      "total_spend_inr": 380233.23,
+      "avg_credit_score": 559.7
+    },
+    {
+      "customer_id": "CUST010487",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.346,
+      "pca_2": -0.558,
+      "total_spend_inr": 156109.3,
+      "avg_credit_score": 569.8
+    },
+    {
+      "customer_id": "CUST030222",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.313,
+      "pca_2": 0.592,
+      "total_spend_inr": 45443.54,
+      "avg_credit_score": 568.0
+    },
+    {
+      "customer_id": "CUST065164",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.15,
+      "pca_2": -0.845,
+      "total_spend_inr": 648699.25,
+      "avg_credit_score": 637.5
+    },
+    {
+      "customer_id": "CUST017309",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.838,
+      "pca_2": -1.273,
+      "total_spend_inr": 3582.56,
+      "avg_credit_score": 471.2
+    },
+    {
+      "customer_id": "CUST077806",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.564,
+      "pca_2": -1.422,
+      "total_spend_inr": 1613367.69,
+      "avg_credit_score": 602.9
+    },
+    {
+      "customer_id": "CUST037256",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.229,
+      "pca_2": -0.377,
+      "total_spend_inr": 307693.35,
+      "avg_credit_score": 519.3
+    },
+    {
+      "customer_id": "CUST079665",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.352,
+      "pca_2": 1.337,
+      "total_spend_inr": 19977.27,
+      "avg_credit_score": 699.3
+    },
+    {
+      "customer_id": "CUST058984",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.248,
+      "pca_2": 0.095,
+      "total_spend_inr": 160371.89,
+      "avg_credit_score": 556.1
+    },
+    {
+      "customer_id": "CUST062738",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.892,
+      "pca_2": 0.676,
+      "total_spend_inr": 25899.73,
+      "avg_credit_score": 770.0
+    },
+    {
+      "customer_id": "CUST048809",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.103,
+      "pca_2": 0.349,
+      "total_spend_inr": 107672.59,
+      "avg_credit_score": 561.4
+    },
+    {
+      "customer_id": "CUST079479",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.485,
+      "pca_2": 0.468,
+      "total_spend_inr": 71108.56,
+      "avg_credit_score": 624.1
+    },
+    {
+      "customer_id": "CUST051760",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.611,
+      "pca_2": 1.914,
+      "total_spend_inr": 2422.06,
+      "avg_credit_score": 517.0
+    },
+    {
+      "customer_id": "CUST009025",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.79,
+      "pca_2": 2.024,
+      "total_spend_inr": 3836.92,
+      "avg_credit_score": 553.5
+    },
+    {
+      "customer_id": "CUST019273",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.376,
+      "pca_2": -0.991,
+      "total_spend_inr": 516572.19,
+      "avg_credit_score": 716.0
+    },
+    {
+      "customer_id": "CUST031514",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.221,
+      "pca_2": 0.283,
+      "total_spend_inr": 80401.02,
+      "avg_credit_score": 609.6
+    },
+    {
+      "customer_id": "CUST005579",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.887,
+      "pca_2": 0.02,
+      "total_spend_inr": 170072.92,
+      "avg_credit_score": 567.3
+    },
+    {
+      "customer_id": "CUST046009",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.331,
+      "pca_2": 2.065,
+      "total_spend_inr": 2841.54,
+      "avg_credit_score": 477.0
+    },
+    {
+      "customer_id": "CUST063369",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.882,
+      "pca_2": 1.725,
+      "total_spend_inr": 10495.52,
+      "avg_credit_score": 605.0
+    },
+    {
+      "customer_id": "CUST035129",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.471,
+      "pca_2": 1.358,
+      "total_spend_inr": 19847.19,
+      "avg_credit_score": 593.1
+    },
+    {
+      "customer_id": "CUST070372",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.72,
+      "pca_2": -0.304,
+      "total_spend_inr": 318033.81,
+      "avg_credit_score": 579.9
+    },
+    {
+      "customer_id": "CUST028897",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.42,
+      "pca_2": 1.235,
+      "total_spend_inr": 19186.2,
+      "avg_credit_score": 599.1
+    },
+    {
+      "customer_id": "CUST005423",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.707,
+      "pca_2": -2.048,
+      "total_spend_inr": 9242.58,
+      "avg_credit_score": 768.0
+    },
+    {
+      "customer_id": "CUST045400",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.75,
+      "pca_2": 1.227,
+      "total_spend_inr": 18696.57,
+      "avg_credit_score": 576.5
+    },
+    {
+      "customer_id": "CUST036181",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.042,
+      "pca_2": 0.556,
+      "total_spend_inr": 58041.28,
+      "avg_credit_score": 556.8
+    },
+    {
+      "customer_id": "CUST064335",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.672,
+      "pca_2": -0.23,
+      "total_spend_inr": 170012.28,
+      "avg_credit_score": 536.4
+    },
+    {
+      "customer_id": "CUST025342",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.367,
+      "pca_2": 0.226,
+      "total_spend_inr": 59441.64,
+      "avg_credit_score": 587.4
+    },
+    {
+      "customer_id": "CUST073278",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.335,
+      "pca_2": -0.211,
+      "total_spend_inr": 219616.03,
+      "avg_credit_score": 571.3
+    },
+    {
+      "customer_id": "CUST077308",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.658,
+      "pca_2": -0.893,
+      "total_spend_inr": 567926.17,
+      "avg_credit_score": 516.0
+    },
+    {
+      "customer_id": "CUST011326",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.449,
+      "pca_2": -1.097,
+      "total_spend_inr": 933285.95,
+      "avg_credit_score": 700.8
+    },
+    {
+      "customer_id": "CUST065635",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.082,
+      "pca_2": -1.678,
+      "total_spend_inr": 647215.03,
+      "avg_credit_score": 535.3
+    },
+    {
+      "customer_id": "CUST054567",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.246,
+      "pca_2": 0.428,
+      "total_spend_inr": 74611.41,
+      "avg_credit_score": 614.0
+    },
+    {
+      "customer_id": "CUST000097",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.725,
+      "pca_2": 1.555,
+      "total_spend_inr": 13803.59,
+      "avg_credit_score": 528.2
+    },
+    {
+      "customer_id": "CUST035195",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.078,
+      "pca_2": 0.316,
+      "total_spend_inr": 72900.82,
+      "avg_credit_score": 670.1
+    },
+    {
+      "customer_id": "CUST015215",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.214,
+      "pca_2": 0.943,
+      "total_spend_inr": 35678.78,
+      "avg_credit_score": 554.3
+    },
+    {
+      "customer_id": "CUST013459",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.512,
+      "pca_2": -0.408,
+      "total_spend_inr": 166143.45,
+      "avg_credit_score": 648.0
+    },
+    {
+      "customer_id": "CUST018422",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.748,
+      "pca_2": -0.097,
+      "total_spend_inr": 174600.44,
+      "avg_credit_score": 762.4
+    },
+    {
+      "customer_id": "CUST017293",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.412,
+      "pca_2": -4.183,
+      "total_spend_inr": 258818.88,
+      "avg_credit_score": 523.0
+    },
+    {
+      "customer_id": "CUST027545",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.022,
+      "pca_2": -0.577,
+      "total_spend_inr": 300661.22,
+      "avg_credit_score": 496.9
+    },
+    {
+      "customer_id": "CUST076551",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.561,
+      "pca_2": 0.721,
+      "total_spend_inr": 33328.82,
+      "avg_credit_score": 585.8
+    },
+    {
+      "customer_id": "CUST009466",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.173,
+      "pca_2": 0.851,
+      "total_spend_inr": 44813.01,
+      "avg_credit_score": 596.5
+    },
+    {
+      "customer_id": "CUST023522",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.644,
+      "pca_2": 0.412,
+      "total_spend_inr": 85601.33,
+      "avg_credit_score": 665.0
+    },
+    {
+      "customer_id": "CUST053976",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.169,
+      "pca_2": 1.633,
+      "total_spend_inr": 10479.94,
+      "avg_credit_score": 507.3
+    },
+    {
+      "customer_id": "CUST032832",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.661,
+      "pca_2": -0.665,
+      "total_spend_inr": 384259.07,
+      "avg_credit_score": 494.3
+    },
+    {
+      "customer_id": "CUST044692",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.87,
+      "pca_2": 2.213,
+      "total_spend_inr": 4090.79,
+      "avg_credit_score": 473.5
+    },
+    {
+      "customer_id": "CUST041537",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.489,
+      "pca_2": 0.371,
+      "total_spend_inr": 43240.48,
+      "avg_credit_score": 655.3
+    },
+    {
+      "customer_id": "CUST010595",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.059,
+      "pca_2": 0.339,
+      "total_spend_inr": 59425.74,
+      "avg_credit_score": 494.8
+    },
+    {
+      "customer_id": "CUST079429",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.383,
+      "pca_2": 0.735,
+      "total_spend_inr": 56055.4,
+      "avg_credit_score": 607.8
+    },
+    {
+      "customer_id": "CUST018551",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.494,
+      "pca_2": 2.8,
+      "total_spend_inr": 1700.15,
+      "avg_credit_score": 572.2
+    },
+    {
+      "customer_id": "CUST047755",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.054,
+      "pca_2": -0.544,
+      "total_spend_inr": 234895.43,
+      "avg_credit_score": 545.9
+    },
+    {
+      "customer_id": "CUST062330",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.856,
+      "pca_2": 0.062,
+      "total_spend_inr": 143005.61,
+      "avg_credit_score": 687.5
+    },
+    {
+      "customer_id": "CUST000832",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.436,
+      "pca_2": 2.924,
+      "total_spend_inr": 1239.0,
+      "avg_credit_score": 511.0
+    },
+    {
+      "customer_id": "CUST064245",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.806,
+      "pca_2": -0.001,
+      "total_spend_inr": 146952.58,
+      "avg_credit_score": 816.8
+    },
+    {
+      "customer_id": "CUST056282",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.986,
+      "pca_2": -0.115,
+      "total_spend_inr": 228251.91,
+      "avg_credit_score": 548.0
+    },
+    {
+      "customer_id": "CUST057730",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.027,
+      "pca_2": -0.26,
+      "total_spend_inr": 92670.32,
+      "avg_credit_score": 661.4
+    },
+    {
+      "customer_id": "CUST001383",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.068,
+      "pca_2": 2.274,
+      "total_spend_inr": 3247.73,
+      "avg_credit_score": 568.5
+    },
+    {
+      "customer_id": "CUST066891",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.168,
+      "pca_2": 0.312,
+      "total_spend_inr": 43290.49,
+      "avg_credit_score": 599.0
+    },
+    {
+      "customer_id": "CUST005184",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.057,
+      "pca_2": -0.47,
+      "total_spend_inr": 391425.52,
+      "avg_credit_score": 672.8
+    },
+    {
+      "customer_id": "CUST021616",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.711,
+      "pca_2": 1.79,
+      "total_spend_inr": 11337.12,
+      "avg_credit_score": 614.0
+    },
+    {
+      "customer_id": "CUST041764",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.588,
+      "pca_2": 1.03,
+      "total_spend_inr": 19710.84,
+      "avg_credit_score": 552.8
+    },
+    {
+      "customer_id": "CUST078650",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.874,
+      "pca_2": -0.203,
+      "total_spend_inr": 169976.52,
+      "avg_credit_score": 392.3
+    },
+    {
+      "customer_id": "CUST029507",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.209,
+      "pca_2": 1.02,
+      "total_spend_inr": 15205.64,
+      "avg_credit_score": 588.3
+    },
+    {
+      "customer_id": "CUST028259",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.112,
+      "pca_2": -0.182,
+      "total_spend_inr": 100481.8,
+      "avg_credit_score": 542.8
+    },
+    {
+      "customer_id": "CUST051217",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.242,
+      "pca_2": -0.181,
+      "total_spend_inr": 197595.62,
+      "avg_credit_score": 595.9
+    },
+    {
+      "customer_id": "CUST000663",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.25,
+      "pca_2": -3.111,
+      "total_spend_inr": 44883.21,
+      "avg_credit_score": 713.7
+    },
+    {
+      "customer_id": "CUST025543",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.472,
+      "pca_2": 1.597,
+      "total_spend_inr": 7510.22,
+      "avg_credit_score": 625.0
+    },
+    {
+      "customer_id": "CUST028357",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.71,
+      "pca_2": 0.261,
+      "total_spend_inr": 76124.13,
+      "avg_credit_score": 562.0
+    },
+    {
+      "customer_id": "CUST040702",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.631,
+      "pca_2": -0.974,
+      "total_spend_inr": 285016.19,
+      "avg_credit_score": 605.8
+    },
+    {
+      "customer_id": "CUST079383",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.2,
+      "pca_2": -4.025,
+      "total_spend_inr": 228346.71,
+      "avg_credit_score": 566.2
+    },
+    {
+      "customer_id": "CUST037686",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.271,
+      "pca_2": 0.664,
+      "total_spend_inr": 51560.61,
+      "avg_credit_score": 556.3
+    },
+    {
+      "customer_id": "CUST070364",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.847,
+      "pca_2": -1.192,
+      "total_spend_inr": 374340.07,
+      "avg_credit_score": 604.2
+    },
+    {
+      "customer_id": "CUST042547",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.934,
+      "pca_2": 0.983,
+      "total_spend_inr": 20653.12,
+      "avg_credit_score": 564.3
+    },
+    {
+      "customer_id": "CUST072672",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.484,
+      "pca_2": 1.206,
+      "total_spend_inr": 24478.33,
+      "avg_credit_score": 594.4
+    },
+    {
+      "customer_id": "CUST051201",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.81,
+      "pca_2": 1.141,
+      "total_spend_inr": 19030.98,
+      "avg_credit_score": 615.9
+    },
+    {
+      "customer_id": "CUST044767",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.732,
+      "pca_2": 0.977,
+      "total_spend_inr": 19863.28,
+      "avg_credit_score": 702.8
+    },
+    {
+      "customer_id": "CUST029630",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.976,
+      "pca_2": 0.016,
+      "total_spend_inr": 129706.14,
+      "avg_credit_score": 565.6
+    },
+    {
+      "customer_id": "CUST034300",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.538,
+      "pca_2": 0.047,
+      "total_spend_inr": 130977.97,
+      "avg_credit_score": 525.3
+    },
+    {
+      "customer_id": "CUST048272",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.004,
+      "pca_2": 0.964,
+      "total_spend_inr": 35317.11,
+      "avg_credit_score": 592.3
+    },
+    {
+      "customer_id": "CUST046800",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.016,
+      "pca_2": 0.272,
+      "total_spend_inr": 148326.3,
+      "avg_credit_score": 672.3
+    },
+    {
+      "customer_id": "CUST046318",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.681,
+      "pca_2": -0.342,
+      "total_spend_inr": 344534.33,
+      "avg_credit_score": 647.3
+    },
+    {
+      "customer_id": "CUST073758",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.086,
+      "pca_2": -0.403,
+      "total_spend_inr": 267843.23,
+      "avg_credit_score": 565.6
+    },
+    {
+      "customer_id": "CUST049620",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.903,
+      "pca_2": 1.274,
+      "total_spend_inr": 17891.37,
+      "avg_credit_score": 646.8
+    },
+    {
+      "customer_id": "CUST048494",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.445,
+      "pca_2": 1.686,
+      "total_spend_inr": 7402.75,
+      "avg_credit_score": 496.3
+    },
+    {
+      "customer_id": "CUST005152",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.416,
+      "pca_2": 0.918,
+      "total_spend_inr": 29915.23,
+      "avg_credit_score": 653.2
+    },
+    {
+      "customer_id": "CUST062214",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.071,
+      "pca_2": -0.672,
+      "total_spend_inr": 279985.61,
+      "avg_credit_score": 589.5
+    },
+    {
+      "customer_id": "CUST071588",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.465,
+      "pca_2": -0.969,
+      "total_spend_inr": 534455.83,
+      "avg_credit_score": 755.1
+    },
+    {
+      "customer_id": "CUST035636",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.351,
+      "pca_2": -1.251,
+      "total_spend_inr": 596433.39,
+      "avg_credit_score": 520.2
+    },
+    {
+      "customer_id": "CUST048662",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.412,
+      "pca_2": -0.384,
+      "total_spend_inr": 321090.81,
+      "avg_credit_score": 522.3
+    },
+    {
+      "customer_id": "CUST039720",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.142,
+      "pca_2": -2.317,
+      "total_spend_inr": 17622.69,
+      "avg_credit_score": 569.6
+    },
+    {
+      "customer_id": "CUST039854",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.781,
+      "pca_2": 0.682,
+      "total_spend_inr": 28628.02,
+      "avg_credit_score": 469.0
+    },
+    {
+      "customer_id": "CUST008901",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.49,
+      "pca_2": -0.149,
+      "total_spend_inr": 105357.43,
+      "avg_credit_score": 738.4
+    },
+    {
+      "customer_id": "CUST070701",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.894,
+      "pca_2": -3.176,
+      "total_spend_inr": 70739.67,
+      "avg_credit_score": 686.0
+    },
+    {
+      "customer_id": "CUST017326",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.271,
+      "pca_2": 1.471,
+      "total_spend_inr": 18162.7,
+      "avg_credit_score": 603.8
+    },
+    {
+      "customer_id": "CUST046956",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.587,
+      "pca_2": -1.566,
+      "total_spend_inr": 820925.91,
+      "avg_credit_score": 768.2
+    },
+    {
+      "customer_id": "CUST044757",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.957,
+      "pca_2": 1.353,
+      "total_spend_inr": 15124.83,
+      "avg_credit_score": 668.6
+    },
+    {
+      "customer_id": "CUST043420",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.218,
+      "pca_2": -1.427,
+      "total_spend_inr": 759727.49,
+      "avg_credit_score": 776.5
+    },
+    {
+      "customer_id": "CUST026997",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.121,
+      "pca_2": 1.377,
+      "total_spend_inr": 23161.32,
+      "avg_credit_score": 644.2
+    },
+    {
+      "customer_id": "CUST054965",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.078,
+      "pca_2": 0.132,
+      "total_spend_inr": 65458.87,
+      "avg_credit_score": 587.5
+    },
+    {
+      "customer_id": "CUST036380",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.309,
+      "pca_2": 1.03,
+      "total_spend_inr": 28341.47,
+      "avg_credit_score": 552.8
+    },
+    {
+      "customer_id": "CUST079859",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.66,
+      "pca_2": -0.559,
+      "total_spend_inr": 224984.04,
+      "avg_credit_score": 585.0
+    },
+    {
+      "customer_id": "CUST014473",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.289,
+      "pca_2": 0.947,
+      "total_spend_inr": 33075.46,
+      "avg_credit_score": 676.6
+    },
+    {
+      "customer_id": "CUST014626",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.256,
+      "pca_2": -4.044,
+      "total_spend_inr": 235249.37,
+      "avg_credit_score": 567.2
+    },
+    {
+      "customer_id": "CUST046371",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.183,
+      "pca_2": 0.277,
+      "total_spend_inr": 128908.16,
+      "avg_credit_score": 525.8
+    },
+    {
+      "customer_id": "CUST018865",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.583,
+      "pca_2": 1.73,
+      "total_spend_inr": 7792.65,
+      "avg_credit_score": 572.5
+    },
+    {
+      "customer_id": "CUST073696",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.128,
+      "pca_2": 1.103,
+      "total_spend_inr": 35096.39,
+      "avg_credit_score": 704.4
+    },
+    {
+      "customer_id": "CUST076578",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.775,
+      "pca_2": -0.048,
+      "total_spend_inr": 165814.48,
+      "avg_credit_score": 643.3
+    },
+    {
+      "customer_id": "CUST049730",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.871,
+      "pca_2": 0.854,
+      "total_spend_inr": 23233.67,
+      "avg_credit_score": 579.3
+    },
+    {
+      "customer_id": "CUST030149",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.978,
+      "pca_2": 1.47,
+      "total_spend_inr": 13827.16,
+      "avg_credit_score": 668.3
+    },
+    {
+      "customer_id": "CUST001293",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.407,
+      "pca_2": -0.959,
+      "total_spend_inr": 537198.39,
+      "avg_credit_score": 472.2
+    },
+    {
+      "customer_id": "CUST013678",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.911,
+      "pca_2": 1.898,
+      "total_spend_inr": 9709.64,
+      "avg_credit_score": 499.4
+    },
+    {
+      "customer_id": "CUST010973",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.4,
+      "pca_2": 0.423,
+      "total_spend_inr": 67989.53,
+      "avg_credit_score": 564.1
+    },
+    {
+      "customer_id": "CUST012133",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.925,
+      "pca_2": -0.365,
+      "total_spend_inr": 221851.45,
+      "avg_credit_score": 518.5
+    },
+    {
+      "customer_id": "CUST078300",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.012,
+      "pca_2": -1.203,
+      "total_spend_inr": 423471.68,
+      "avg_credit_score": 510.2
+    },
+    {
+      "customer_id": "CUST013912",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.285,
+      "pca_2": 0.973,
+      "total_spend_inr": 32670.82,
+      "avg_credit_score": 675.7
+    },
+    {
+      "customer_id": "CUST066687",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.374,
+      "pca_2": -0.742,
+      "total_spend_inr": 457127.07,
+      "avg_credit_score": 692.0
+    },
+    {
+      "customer_id": "CUST005836",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.533,
+      "pca_2": 0.994,
+      "total_spend_inr": 44361.89,
+      "avg_credit_score": 628.2
+    },
+    {
+      "customer_id": "CUST054043",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.846,
+      "pca_2": 1.173,
+      "total_spend_inr": 18887.08,
+      "avg_credit_score": 702.0
+    },
+    {
+      "customer_id": "CUST023754",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.757,
+      "pca_2": 2.359,
+      "total_spend_inr": 4233.51,
+      "avg_credit_score": 645.6
+    },
+    {
+      "customer_id": "CUST059854",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.887,
+      "pca_2": -0.38,
+      "total_spend_inr": 236361.46,
+      "avg_credit_score": 534.9
+    },
+    {
+      "customer_id": "CUST070911",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.859,
+      "pca_2": 1.736,
+      "total_spend_inr": 12169.09,
+      "avg_credit_score": 727.0
+    },
+    {
+      "customer_id": "CUST006931",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.185,
+      "pca_2": 0.957,
+      "total_spend_inr": 41366.73,
+      "avg_credit_score": 661.8
+    },
+    {
+      "customer_id": "CUST067728",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.049,
+      "pca_2": 0.32,
+      "total_spend_inr": 66424.51,
+      "avg_credit_score": 550.8
+    },
+    {
+      "customer_id": "CUST074638",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.281,
+      "pca_2": 1.68,
+      "total_spend_inr": 9085.15,
+      "avg_credit_score": 595.6
+    },
+    {
+      "customer_id": "CUST040361",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.335,
+      "pca_2": -0.862,
+      "total_spend_inr": 470176.76,
+      "avg_credit_score": 530.2
+    },
+    {
+      "customer_id": "CUST065488",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.147,
+      "pca_2": 0.929,
+      "total_spend_inr": 42222.38,
+      "avg_credit_score": 631.4
+    },
+    {
+      "customer_id": "CUST079840",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.02,
+      "pca_2": -0.952,
+      "total_spend_inr": 721456.25,
+      "avg_credit_score": 576.0
+    },
+    {
+      "customer_id": "CUST018575",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.167,
+      "pca_2": 2.555,
+      "total_spend_inr": 2262.89,
+      "avg_credit_score": 674.0
+    },
+    {
+      "customer_id": "CUST037160",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.799,
+      "pca_2": -0.347,
+      "total_spend_inr": 197726.34,
+      "avg_credit_score": 566.6
+    },
+    {
+      "customer_id": "CUST041120",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.893,
+      "pca_2": 0.271,
+      "total_spend_inr": 116377.25,
+      "avg_credit_score": 606.2
+    },
+    {
+      "customer_id": "CUST038195",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.545,
+      "pca_2": 2.587,
+      "total_spend_inr": 1896.72,
+      "avg_credit_score": 820.0
+    },
+    {
+      "customer_id": "CUST000169",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.299,
+      "pca_2": 1.03,
+      "total_spend_inr": 31308.87,
+      "avg_credit_score": 611.0
+    },
+    {
+      "customer_id": "CUST052095",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.028,
+      "pca_2": 1.212,
+      "total_spend_inr": 16277.46,
+      "avg_credit_score": 585.2
+    },
+    {
+      "customer_id": "CUST075636",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.671,
+      "pca_2": 1.533,
+      "total_spend_inr": 7363.43,
+      "avg_credit_score": 489.0
+    },
+    {
+      "customer_id": "CUST034392",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.719,
+      "pca_2": 0.528,
+      "total_spend_inr": 31013.67,
+      "avg_credit_score": 521.0
+    },
+    {
+      "customer_id": "CUST054444",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.769,
+      "pca_2": -0.149,
+      "total_spend_inr": 160685.97,
+      "avg_credit_score": 628.4
+    },
+    {
+      "customer_id": "CUST054302",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.718,
+      "pca_2": -1.565,
+      "total_spend_inr": 1054683.44,
+      "avg_credit_score": 603.1
+    },
+    {
+      "customer_id": "CUST017889",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.724,
+      "pca_2": -0.035,
+      "total_spend_inr": 102047.2,
+      "avg_credit_score": 709.3
+    },
+    {
+      "customer_id": "CUST036002",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.353,
+      "pca_2": 0.363,
+      "total_spend_inr": 90726.7,
+      "avg_credit_score": 575.9
+    },
+    {
+      "customer_id": "CUST027851",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.674,
+      "pca_2": 0.077,
+      "total_spend_inr": 148765.22,
+      "avg_credit_score": 580.2
+    },
+    {
+      "customer_id": "CUST011098",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.424,
+      "pca_2": 0.34,
+      "total_spend_inr": 49026.97,
+      "avg_credit_score": 589.8
+    },
+    {
+      "customer_id": "CUST044762",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.505,
+      "pca_2": -0.138,
+      "total_spend_inr": 144710.11,
+      "avg_credit_score": 414.7
+    },
+    {
+      "customer_id": "CUST057253",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.346,
+      "pca_2": 1.109,
+      "total_spend_inr": 24196.2,
+      "avg_credit_score": 523.2
+    },
+    {
+      "customer_id": "CUST060473",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.132,
+      "pca_2": 0.567,
+      "total_spend_inr": 59039.6,
+      "avg_credit_score": 584.7
+    },
+    {
+      "customer_id": "CUST060426",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.027,
+      "pca_2": -0.199,
+      "total_spend_inr": 97888.66,
+      "avg_credit_score": 592.1
+    },
+    {
+      "customer_id": "CUST045868",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.591,
+      "pca_2": -0.217,
+      "total_spend_inr": 65418.74,
+      "avg_credit_score": 681.5
+    },
+    {
+      "customer_id": "CUST050099",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.212,
+      "pca_2": -4.291,
+      "total_spend_inr": 306570.57,
+      "avg_credit_score": 609.0
+    },
+    {
+      "customer_id": "CUST049458",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.015,
+      "pca_2": 2.065,
+      "total_spend_inr": 7143.08,
+      "avg_credit_score": 606.3
+    },
+    {
+      "customer_id": "CUST012713",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.589,
+      "pca_2": 0.227,
+      "total_spend_inr": 87964.14,
+      "avg_credit_score": 558.4
+    },
+    {
+      "customer_id": "CUST019197",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.5,
+      "pca_2": -0.785,
+      "total_spend_inr": 493667.11,
+      "avg_credit_score": 680.0
+    },
+    {
+      "customer_id": "CUST018089",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.208,
+      "pca_2": 0.767,
+      "total_spend_inr": 39788.69,
+      "avg_credit_score": 515.2
+    },
+    {
+      "customer_id": "CUST037653",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.484,
+      "pca_2": 1.792,
+      "total_spend_inr": 6229.28,
+      "avg_credit_score": 439.0
+    },
+    {
+      "customer_id": "CUST061245",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.511,
+      "pca_2": -0.029,
+      "total_spend_inr": 114115.93,
+      "avg_credit_score": 574.8
+    },
+    {
+      "customer_id": "CUST057767",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.098,
+      "pca_2": -0.278,
+      "total_spend_inr": 214078.31,
+      "avg_credit_score": 571.1
+    },
+    {
+      "customer_id": "CUST079071",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.938,
+      "pca_2": 1.637,
+      "total_spend_inr": 11302.72,
+      "avg_credit_score": 619.6
+    },
+    {
+      "customer_id": "CUST040839",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.26,
+      "pca_2": -0.64,
+      "total_spend_inr": 407031.66,
+      "avg_credit_score": 689.8
+    },
+    {
+      "customer_id": "CUST012560",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.388,
+      "pca_2": -0.497,
+      "total_spend_inr": 184413.68,
+      "avg_credit_score": 584.8
+    },
+    {
+      "customer_id": "CUST002023",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.34,
+      "pca_2": -1.236,
+      "total_spend_inr": 568631.23,
+      "avg_credit_score": 630.0
+    },
+    {
+      "customer_id": "CUST068543",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.033,
+      "pca_2": 0.853,
+      "total_spend_inr": 38527.09,
+      "avg_credit_score": 604.3
+    },
+    {
+      "customer_id": "CUST037769",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.888,
+      "pca_2": -0.223,
+      "total_spend_inr": 158284.51,
+      "avg_credit_score": 658.4
+    },
+    {
+      "customer_id": "CUST071821",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.196,
+      "pca_2": -1.251,
+      "total_spend_inr": 470896.91,
+      "avg_credit_score": 593.9
+    },
+    {
+      "customer_id": "CUST030276",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.083,
+      "pca_2": 1.752,
+      "total_spend_inr": 4589.27,
+      "avg_credit_score": 569.3
+    },
+    {
+      "customer_id": "CUST007570",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.097,
+      "pca_2": 0.637,
+      "total_spend_inr": 51807.63,
+      "avg_credit_score": 525.3
+    },
+    {
+      "customer_id": "CUST056566",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.566,
+      "pca_2": -0.331,
+      "total_spend_inr": 248120.33,
+      "avg_credit_score": 613.3
+    },
+    {
+      "customer_id": "CUST045572",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.084,
+      "pca_2": -1.971,
+      "total_spend_inr": 11271.21,
+      "avg_credit_score": 492.0
+    },
+    {
+      "customer_id": "CUST060300",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.093,
+      "pca_2": 0.212,
+      "total_spend_inr": 88457.56,
+      "avg_credit_score": 636.6
+    },
+    {
+      "customer_id": "CUST042500",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.424,
+      "pca_2": -1.19,
+      "total_spend_inr": 1146490.42,
+      "avg_credit_score": 607.0
+    },
+    {
+      "customer_id": "CUST015755",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.727,
+      "pca_2": -1.163,
+      "total_spend_inr": 371015.62,
+      "avg_credit_score": 618.2
+    },
+    {
+      "customer_id": "CUST051206",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.005,
+      "pca_2": -0.168,
+      "total_spend_inr": 98489.45,
+      "avg_credit_score": 635.6
+    },
+    {
+      "customer_id": "CUST004202",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.699,
+      "pca_2": 1.224,
+      "total_spend_inr": 19749.63,
+      "avg_credit_score": 681.7
+    },
+    {
+      "customer_id": "CUST075818",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.592,
+      "pca_2": 1.12,
+      "total_spend_inr": 21996.58,
+      "avg_credit_score": 564.6
+    },
+    {
+      "customer_id": "CUST009042",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.018,
+      "pca_2": -0.283,
+      "total_spend_inr": 216811.07,
+      "avg_credit_score": 518.3
+    },
+    {
+      "customer_id": "CUST048952",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.321,
+      "pca_2": -0.055,
+      "total_spend_inr": 209550.18,
+      "avg_credit_score": 555.5
+    },
+    {
+      "customer_id": "CUST041783",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.158,
+      "pca_2": -0.494,
+      "total_spend_inr": 345945.07,
+      "avg_credit_score": 641.5
+    },
+    {
+      "customer_id": "CUST013210",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.555,
+      "pca_2": 1.092,
+      "total_spend_inr": 12270.41,
+      "avg_credit_score": 693.0
+    },
+    {
+      "customer_id": "CUST067214",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.34,
+      "pca_2": 0.938,
+      "total_spend_inr": 15863.18,
+      "avg_credit_score": 499.8
+    },
+    {
+      "customer_id": "CUST048787",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.684,
+      "pca_2": -0.761,
+      "total_spend_inr": 562723.38,
+      "avg_credit_score": 665.0
+    },
+    {
+      "customer_id": "CUST022959",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.054,
+      "pca_2": -0.856,
+      "total_spend_inr": 351478.32,
+      "avg_credit_score": 687.0
+    },
+    {
+      "customer_id": "CUST019319",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.318,
+      "pca_2": 1.357,
+      "total_spend_inr": 23610.64,
+      "avg_credit_score": 523.1
+    },
+    {
+      "customer_id": "CUST017617",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.486,
+      "pca_2": -0.401,
+      "total_spend_inr": 293184.16,
+      "avg_credit_score": 590.7
+    },
+    {
+      "customer_id": "CUST069486",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.518,
+      "pca_2": -0.225,
+      "total_spend_inr": 254075.67,
+      "avg_credit_score": 524.6
+    },
+    {
+      "customer_id": "CUST054341",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.274,
+      "pca_2": 0.814,
+      "total_spend_inr": 32814.91,
+      "avg_credit_score": 455.6
+    },
+    {
+      "customer_id": "CUST027354",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.579,
+      "pca_2": -4.994,
+      "total_spend_inr": 886119.04,
+      "avg_credit_score": 630.5
+    },
+    {
+      "customer_id": "CUST045068",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.562,
+      "pca_2": 0.111,
+      "total_spend_inr": 134865.57,
+      "avg_credit_score": 683.6
+    },
+    {
+      "customer_id": "CUST069393",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.053,
+      "pca_2": -0.764,
+      "total_spend_inr": 328811.67,
+      "avg_credit_score": 715.0
+    },
+    {
+      "customer_id": "CUST023887",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.407,
+      "pca_2": -0.587,
+      "total_spend_inr": 299915.3,
+      "avg_credit_score": 595.3
+    },
+    {
+      "customer_id": "CUST045917",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.507,
+      "pca_2": -0.868,
+      "total_spend_inr": 392563.95,
+      "avg_credit_score": 653.3
+    },
+    {
+      "customer_id": "CUST002188",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.946,
+      "pca_2": -0.157,
+      "total_spend_inr": 139345.8,
+      "avg_credit_score": 660.4
+    },
+    {
+      "customer_id": "CUST009852",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.698,
+      "pca_2": -0.328,
+      "total_spend_inr": 196556.54,
+      "avg_credit_score": 710.7
+    },
+    {
+      "customer_id": "CUST051402",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.825,
+      "pca_2": 0.091,
+      "total_spend_inr": 149370.02,
+      "avg_credit_score": 584.0
+    },
+    {
+      "customer_id": "CUST051346",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.501,
+      "pca_2": -0.811,
+      "total_spend_inr": 450256.69,
+      "avg_credit_score": 503.8
+    },
+    {
+      "customer_id": "CUST013849",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.02,
+      "pca_2": -0.001,
+      "total_spend_inr": 169613.62,
+      "avg_credit_score": 558.4
+    },
+    {
+      "customer_id": "CUST078026",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.58,
+      "pca_2": 0.513,
+      "total_spend_inr": 79908.64,
+      "avg_credit_score": 676.4
+    },
+    {
+      "customer_id": "CUST054124",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.576,
+      "pca_2": -1.931,
+      "total_spend_inr": 7514.23,
+      "avg_credit_score": 578.3
+    },
+    {
+      "customer_id": "CUST042177",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.233,
+      "pca_2": 1.184,
+      "total_spend_inr": 13463.49,
+      "avg_credit_score": 761.8
+    },
+    {
+      "customer_id": "CUST044012",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.911,
+      "pca_2": -0.763,
+      "total_spend_inr": 311570.92,
+      "avg_credit_score": 530.3
+    },
+    {
+      "customer_id": "CUST064349",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.552,
+      "pca_2": -2.79,
+      "total_spend_inr": 35413.92,
+      "avg_credit_score": 496.4
+    },
+    {
+      "customer_id": "CUST006883",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.947,
+      "pca_2": -0.565,
+      "total_spend_inr": 221644.4,
+      "avg_credit_score": 561.1
+    },
+    {
+      "customer_id": "CUST077741",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.09,
+      "pca_2": 0.893,
+      "total_spend_inr": 15952.69,
+      "avg_credit_score": 548.1
+    },
+    {
+      "customer_id": "CUST027225",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.406,
+      "pca_2": -0.148,
+      "total_spend_inr": 234426.11,
+      "avg_credit_score": 709.1
+    },
+    {
+      "customer_id": "CUST019476",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.579,
+      "pca_2": 0.619,
+      "total_spend_inr": 37135.02,
+      "avg_credit_score": 563.0
+    },
+    {
+      "customer_id": "CUST007610",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.791,
+      "pca_2": -0.963,
+      "total_spend_inr": 923527.99,
+      "avg_credit_score": 601.0
+    },
+    {
+      "customer_id": "CUST074435",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.152,
+      "pca_2": 0.664,
+      "total_spend_inr": 41598.15,
+      "avg_credit_score": 545.8
+    },
+    {
+      "customer_id": "CUST045824",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.79,
+      "pca_2": -0.363,
+      "total_spend_inr": 191076.22,
+      "avg_credit_score": 517.1
+    },
+    {
+      "customer_id": "CUST073268",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.744,
+      "pca_2": 0.567,
+      "total_spend_inr": 26443.36,
+      "avg_credit_score": 644.9
+    },
+    {
+      "customer_id": "CUST029826",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.896,
+      "pca_2": -0.278,
+      "total_spend_inr": 185787.24,
+      "avg_credit_score": 642.8
+    },
+    {
+      "customer_id": "CUST013041",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.664,
+      "pca_2": 0.362,
+      "total_spend_inr": 110957.23,
+      "avg_credit_score": 621.6
+    },
+    {
+      "customer_id": "CUST017746",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.146,
+      "pca_2": -0.319,
+      "total_spend_inr": 223136.94,
+      "avg_credit_score": 672.7
+    },
+    {
+      "customer_id": "CUST002393",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.976,
+      "pca_2": 2.075,
+      "total_spend_inr": 3998.88,
+      "avg_credit_score": 645.6
+    },
+    {
+      "customer_id": "CUST031184",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.527,
+      "pca_2": -1.003,
+      "total_spend_inr": 283207.64,
+      "avg_credit_score": 607.0
+    },
+    {
+      "customer_id": "CUST044557",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.406,
+      "pca_2": -1.909,
+      "total_spend_inr": 8466.92,
+      "avg_credit_score": 606.0
+    },
+    {
+      "customer_id": "CUST076365",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.331,
+      "pca_2": -0.063,
+      "total_spend_inr": 202555.84,
+      "avg_credit_score": 757.6
+    },
+    {
+      "customer_id": "CUST055092",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.469,
+      "pca_2": 0.093,
+      "total_spend_inr": 176688.29,
+      "avg_credit_score": 653.3
+    },
+    {
+      "customer_id": "CUST000054",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.339,
+      "pca_2": -0.081,
+      "total_spend_inr": 118293.97,
+      "avg_credit_score": 619.6
+    },
+    {
+      "customer_id": "CUST023238",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.451,
+      "pca_2": -0.54,
+      "total_spend_inr": 297428.05,
+      "avg_credit_score": 542.0
+    },
+    {
+      "customer_id": "CUST015846",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.666,
+      "pca_2": 1.826,
+      "total_spend_inr": 5965.12,
+      "avg_credit_score": 521.5
+    },
+    {
+      "customer_id": "CUST001578",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.648,
+      "pca_2": 0.629,
+      "total_spend_inr": 27097.34,
+      "avg_credit_score": 615.3
+    },
+    {
+      "customer_id": "CUST059533",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.042,
+      "pca_2": 1.469,
+      "total_spend_inr": 24397.5,
+      "avg_credit_score": 539.3
+    },
+    {
+      "customer_id": "CUST055110",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.784,
+      "pca_2": 0.198,
+      "total_spend_inr": 121821.98,
+      "avg_credit_score": 524.3
+    },
+    {
+      "customer_id": "CUST050281",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.46,
+      "pca_2": 0.014,
+      "total_spend_inr": 122208.55,
+      "avg_credit_score": 583.2
+    },
+    {
+      "customer_id": "CUST013661",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.69,
+      "pca_2": 0.564,
+      "total_spend_inr": 30501.77,
+      "avg_credit_score": 605.8
+    },
+    {
+      "customer_id": "CUST007634",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.015,
+      "pca_2": 0.207,
+      "total_spend_inr": 63337.21,
+      "avg_credit_score": 640.4
+    },
+    {
+      "customer_id": "CUST036420",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.015,
+      "pca_2": -1.563,
+      "total_spend_inr": 1390150.74,
+      "avg_credit_score": 479.5
+    },
+    {
+      "customer_id": "CUST079555",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.485,
+      "pca_2": -1.178,
+      "total_spend_inr": 700361.5,
+      "avg_credit_score": 527.0
+    },
+    {
+      "customer_id": "CUST000809",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.663,
+      "pca_2": -0.649,
+      "total_spend_inr": 406675.73,
+      "avg_credit_score": 574.2
+    },
+    {
+      "customer_id": "CUST013220",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.59,
+      "pca_2": -3.93,
+      "total_spend_inr": 198605.17,
+      "avg_credit_score": 516.8
+    },
+    {
+      "customer_id": "CUST072701",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.281,
+      "pca_2": 1.199,
+      "total_spend_inr": 12490.67,
+      "avg_credit_score": 727.5
+    },
+    {
+      "customer_id": "CUST075111",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.045,
+      "pca_2": -0.948,
+      "total_spend_inr": 809740.09,
+      "avg_credit_score": 539.1
+    },
+    {
+      "customer_id": "CUST012187",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.979,
+      "pca_2": 2.488,
+      "total_spend_inr": 1097.97,
+      "avg_credit_score": 360.0
+    },
+    {
+      "customer_id": "CUST025821",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.395,
+      "pca_2": -3.751,
+      "total_spend_inr": 167719.5,
+      "avg_credit_score": 654.7
+    },
+    {
+      "customer_id": "CUST032801",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.029,
+      "pca_2": 1.587,
+      "total_spend_inr": 11927.78,
+      "avg_credit_score": 498.6
+    },
+    {
+      "customer_id": "CUST025997",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.133,
+      "pca_2": -0.268,
+      "total_spend_inr": 113116.39,
+      "avg_credit_score": 431.4
+    },
+    {
+      "customer_id": "CUST058030",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.096,
+      "pca_2": 0.09,
+      "total_spend_inr": 144527.64,
+      "avg_credit_score": 537.4
+    },
+    {
+      "customer_id": "CUST014809",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.204,
+      "pca_2": -0.342,
+      "total_spend_inr": 109053.88,
+      "avg_credit_score": 601.2
+    },
+    {
+      "customer_id": "CUST076125",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.123,
+      "pca_2": 0.936,
+      "total_spend_inr": 37948.05,
+      "avg_credit_score": 583.5
+    },
+    {
+      "customer_id": "CUST079144",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.344,
+      "pca_2": -1.652,
+      "total_spend_inr": 6964.13,
+      "avg_credit_score": 488.2
+    },
+    {
+      "customer_id": "CUST057905",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.096,
+      "pca_2": 0.446,
+      "total_spend_inr": 48558.45,
+      "avg_credit_score": 566.8
+    },
+    {
+      "customer_id": "CUST004452",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.536,
+      "pca_2": 0.245,
+      "total_spend_inr": 102108.79,
+      "avg_credit_score": 641.6
+    },
+    {
+      "customer_id": "CUST032254",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.9,
+      "pca_2": -3.35,
+      "total_spend_inr": 82078.6,
+      "avg_credit_score": 498.0
+    },
+    {
+      "customer_id": "CUST001820",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.701,
+      "pca_2": 1.653,
+      "total_spend_inr": 7245.75,
+      "avg_credit_score": 731.3
+    },
+    {
+      "customer_id": "CUST024554",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.305,
+      "pca_2": 2.292,
+      "total_spend_inr": 5842.36,
+      "avg_credit_score": 592.8
+    },
+    {
+      "customer_id": "CUST068302",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.032,
+      "pca_2": 1.939,
+      "total_spend_inr": 8634.73,
+      "avg_credit_score": 537.2
+    },
+    {
+      "customer_id": "CUST002225",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.515,
+      "pca_2": 0.313,
+      "total_spend_inr": 83106.46,
+      "avg_credit_score": 600.5
+    },
+    {
+      "customer_id": "CUST025887",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.51,
+      "pca_2": -0.322,
+      "total_spend_inr": 253953.07,
+      "avg_credit_score": 613.8
+    },
+    {
+      "customer_id": "CUST059289",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.061,
+      "pca_2": -0.659,
+      "total_spend_inr": 284440.29,
+      "avg_credit_score": 540.4
+    },
+    {
+      "customer_id": "CUST026913",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.911,
+      "pca_2": -0.236,
+      "total_spend_inr": 177947.73,
+      "avg_credit_score": 669.8
+    },
+    {
+      "customer_id": "CUST045602",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.265,
+      "pca_2": 1.529,
+      "total_spend_inr": 18441.97,
+      "avg_credit_score": 593.1
+    },
+    {
+      "customer_id": "CUST006763",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.002,
+      "pca_2": 0.093,
+      "total_spend_inr": 80263.47,
+      "avg_credit_score": 530.7
+    },
+    {
+      "customer_id": "CUST010196",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.838,
+      "pca_2": -0.627,
+      "total_spend_inr": 456247.58,
+      "avg_credit_score": 579.3
+    },
+    {
+      "customer_id": "CUST026242",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -6.861,
+      "pca_2": -0.463,
+      "total_spend_inr": 452.31,
+      "avg_credit_score": 348.0
+    },
+    {
+      "customer_id": "CUST045533",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.705,
+      "pca_2": 0.132,
+      "total_spend_inr": 177407.22,
+      "avg_credit_score": 606.8
+    },
+    {
+      "customer_id": "CUST037672",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.926,
+      "pca_2": -0.532,
+      "total_spend_inr": 512938.73,
+      "avg_credit_score": 681.0
+    },
+    {
+      "customer_id": "CUST047782",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.424,
+      "pca_2": -0.376,
+      "total_spend_inr": 328084.82,
+      "avg_credit_score": 676.2
+    },
+    {
+      "customer_id": "CUST077486",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.122,
+      "pca_2": 1.069,
+      "total_spend_inr": 26547.96,
+      "avg_credit_score": 598.4
+    },
+    {
+      "customer_id": "CUST028891",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.356,
+      "pca_2": 1.879,
+      "total_spend_inr": 6945.16,
+      "avg_credit_score": 459.5
+    },
+    {
+      "customer_id": "CUST053569",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.863,
+      "pca_2": -1.16,
+      "total_spend_inr": 846599.23,
+      "avg_credit_score": 632.3
+    },
+    {
+      "customer_id": "CUST002078",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.402,
+      "pca_2": 1.109,
+      "total_spend_inr": 23844.7,
+      "avg_credit_score": 602.0
+    },
+    {
+      "customer_id": "CUST050385",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.277,
+      "pca_2": -0.301,
+      "total_spend_inr": 161556.51,
+      "avg_credit_score": 595.0
+    },
+    {
+      "customer_id": "CUST061064",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.547,
+      "pca_2": 0.231,
+      "total_spend_inr": 85035.51,
+      "avg_credit_score": 601.3
+    },
+    {
+      "customer_id": "CUST029734",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.94,
+      "pca_2": 1.96,
+      "total_spend_inr": 7994.56,
+      "avg_credit_score": 561.1
+    },
+    {
+      "customer_id": "CUST053572",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.15,
+      "pca_2": 0.092,
+      "total_spend_inr": 140973.21,
+      "avg_credit_score": 552.6
+    },
+    {
+      "customer_id": "CUST041562",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.441,
+      "pca_2": -1.804,
+      "total_spend_inr": 1020011.04,
+      "avg_credit_score": 666.8
+    },
+    {
+      "customer_id": "CUST025098",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.648,
+      "pca_2": 0.569,
+      "total_spend_inr": 34893.79,
+      "avg_credit_score": 671.7
+    },
+    {
+      "customer_id": "CUST011479",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.781,
+      "pca_2": 0.196,
+      "total_spend_inr": 43146.05,
+      "avg_credit_score": 595.5
+    },
+    {
+      "customer_id": "CUST046317",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.21,
+      "pca_2": 0.655,
+      "total_spend_inr": 51665.87,
+      "avg_credit_score": 595.5
+    },
+    {
+      "customer_id": "CUST028085",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.517,
+      "pca_2": 1.289,
+      "total_spend_inr": 19380.31,
+      "avg_credit_score": 644.3
+    },
+    {
+      "customer_id": "CUST011152",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.761,
+      "pca_2": -1.899,
+      "total_spend_inr": 2604898.94,
+      "avg_credit_score": 542.9
+    },
+    {
+      "customer_id": "CUST066904",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.785,
+      "pca_2": 2.198,
+      "total_spend_inr": 4207.45,
+      "avg_credit_score": 528.0
+    },
+    {
+      "customer_id": "CUST073471",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.855,
+      "pca_2": 0.51,
+      "total_spend_inr": 68492.31,
+      "avg_credit_score": 474.5
+    },
+    {
+      "customer_id": "CUST021827",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.528,
+      "pca_2": 0.54,
+      "total_spend_inr": 106260.6,
+      "avg_credit_score": 598.9
+    },
+    {
+      "customer_id": "CUST038216",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.547,
+      "pca_2": 1.097,
+      "total_spend_inr": 13929.18,
+      "avg_credit_score": 644.5
+    },
+    {
+      "customer_id": "CUST024162",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.667,
+      "pca_2": 2.213,
+      "total_spend_inr": 4598.61,
+      "avg_credit_score": 560.3
+    },
+    {
+      "customer_id": "CUST064589",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.143,
+      "pca_2": 0.793,
+      "total_spend_inr": 42418.5,
+      "avg_credit_score": 573.8
+    },
+    {
+      "customer_id": "CUST000622",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.184,
+      "pca_2": -1.058,
+      "total_spend_inr": 517737.07,
+      "avg_credit_score": 568.2
+    },
+    {
+      "customer_id": "CUST020880",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.44,
+      "pca_2": 0.341,
+      "total_spend_inr": 103904.31,
+      "avg_credit_score": 595.4
+    },
+    {
+      "customer_id": "CUST028543",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.926,
+      "pca_2": 1.942,
+      "total_spend_inr": 4514.87,
+      "avg_credit_score": 778.0
+    },
+    {
+      "customer_id": "CUST042698",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.242,
+      "pca_2": 1.283,
+      "total_spend_inr": 26996.36,
+      "avg_credit_score": 591.1
+    },
+    {
+      "customer_id": "CUST073552",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.09,
+      "pca_2": 0.186,
+      "total_spend_inr": 67402.42,
+      "avg_credit_score": 599.0
+    },
+    {
+      "customer_id": "CUST030907",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.315,
+      "pca_2": 1.199,
+      "total_spend_inr": 29742.14,
+      "avg_credit_score": 603.9
+    },
+    {
+      "customer_id": "CUST029323",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.542,
+      "pca_2": 0.424,
+      "total_spend_inr": 74089.84,
+      "avg_credit_score": 575.6
+    },
+    {
+      "customer_id": "CUST011463",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.827,
+      "pca_2": -1.624,
+      "total_spend_inr": 4812.38,
+      "avg_credit_score": 720.7
+    },
+    {
+      "customer_id": "CUST059519",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.139,
+      "pca_2": 0.359,
+      "total_spend_inr": 114972.61,
+      "avg_credit_score": 590.3
+    },
+    {
+      "customer_id": "CUST010375",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.434,
+      "pca_2": 1.302,
+      "total_spend_inr": 11084.51,
+      "avg_credit_score": 561.5
+    },
+    {
+      "customer_id": "CUST006070",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.214,
+      "pca_2": -1.284,
+      "total_spend_inr": 514016.04,
+      "avg_credit_score": 514.0
+    },
+    {
+      "customer_id": "CUST034513",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.253,
+      "pca_2": -0.463,
+      "total_spend_inr": 289690.03,
+      "avg_credit_score": 544.8
+    },
+    {
+      "customer_id": "CUST078223",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.012,
+      "pca_2": -0.362,
+      "total_spend_inr": 286664.9,
+      "avg_credit_score": 605.4
+    },
+    {
+      "customer_id": "CUST002743",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.213,
+      "pca_2": -3.115,
+      "total_spend_inr": 58095.69,
+      "avg_credit_score": 543.4
+    },
+    {
+      "customer_id": "CUST042775",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.061,
+      "pca_2": 0.113,
+      "total_spend_inr": 116315.18,
+      "avg_credit_score": 609.8
+    },
+    {
+      "customer_id": "CUST003414",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.264,
+      "pca_2": -1.017,
+      "total_spend_inr": 777729.89,
+      "avg_credit_score": 702.9
+    },
+    {
+      "customer_id": "CUST068244",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.732,
+      "pca_2": 2.048,
+      "total_spend_inr": 4762.81,
+      "avg_credit_score": 547.0
+    },
+    {
+      "customer_id": "CUST019810",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.036,
+      "pca_2": -2.933,
+      "total_spend_inr": 52592.9,
+      "avg_credit_score": 611.3
+    },
+    {
+      "customer_id": "CUST077234",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.98,
+      "pca_2": -0.842,
+      "total_spend_inr": 346314.21,
+      "avg_credit_score": 632.8
+    },
+    {
+      "customer_id": "CUST038622",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.713,
+      "pca_2": 0.816,
+      "total_spend_inr": 27851.01,
+      "avg_credit_score": 521.0
+    },
+    {
+      "customer_id": "CUST065109",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.496,
+      "pca_2": 1.227,
+      "total_spend_inr": 10643.98,
+      "avg_credit_score": 724.5
+    },
+    {
+      "customer_id": "CUST027680",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.275,
+      "pca_2": 1.054,
+      "total_spend_inr": 29271.82,
+      "avg_credit_score": 659.4
+    },
+    {
+      "customer_id": "CUST046018",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.386,
+      "pca_2": -1.095,
+      "total_spend_inr": 582540.57,
+      "avg_credit_score": 639.2
+    },
+    {
+      "customer_id": "CUST004573",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.91,
+      "pca_2": -1.577,
+      "total_spend_inr": 1338879.41,
+      "avg_credit_score": 393.5
+    },
+    {
+      "customer_id": "CUST003441",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.847,
+      "pca_2": -0.297,
+      "total_spend_inr": 210483.55,
+      "avg_credit_score": 663.2
+    },
+    {
+      "customer_id": "CUST032965",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.431,
+      "pca_2": -1.402,
+      "total_spend_inr": 589069.85,
+      "avg_credit_score": 689.6
+    },
+    {
+      "customer_id": "CUST067790",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.533,
+      "pca_2": 0.56,
+      "total_spend_inr": 34795.09,
+      "avg_credit_score": 609.7
+    },
+    {
+      "customer_id": "CUST067688",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.83,
+      "pca_2": 0.575,
+      "total_spend_inr": 91781.9,
+      "avg_credit_score": 565.2
+    },
+    {
+      "customer_id": "CUST047729",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.447,
+      "pca_2": 0.502,
+      "total_spend_inr": 35671.04,
+      "avg_credit_score": 540.4
+    },
+    {
+      "customer_id": "CUST061158",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.02,
+      "pca_2": -0.617,
+      "total_spend_inr": 480832.54,
+      "avg_credit_score": 550.3
+    },
+    {
+      "customer_id": "CUST032566",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.572,
+      "pca_2": 2.201,
+      "total_spend_inr": 4866.23,
+      "avg_credit_score": 572.4
+    },
+    {
+      "customer_id": "CUST040271",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.361,
+      "pca_2": -1.264,
+      "total_spend_inr": 611419.52,
+      "avg_credit_score": 639.4
+    },
+    {
+      "customer_id": "CUST031559",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.509,
+      "pca_2": -0.185,
+      "total_spend_inr": 217719.61,
+      "avg_credit_score": 602.8
+    },
+    {
+      "customer_id": "CUST078966",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.618,
+      "pca_2": 0.36,
+      "total_spend_inr": 94978.31,
+      "avg_credit_score": 621.7
+    },
+    {
+      "customer_id": "CUST048639",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.637,
+      "pca_2": 0.277,
+      "total_spend_inr": 97770.91,
+      "avg_credit_score": 559.1
+    },
+    {
+      "customer_id": "CUST005262",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.053,
+      "pca_2": 0.204,
+      "total_spend_inr": 122499.59,
+      "avg_credit_score": 729.1
+    },
+    {
+      "customer_id": "CUST018425",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.471,
+      "pca_2": -0.032,
+      "total_spend_inr": 122549.29,
+      "avg_credit_score": 546.7
+    },
+    {
+      "customer_id": "CUST047467",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.927,
+      "pca_2": -0.369,
+      "total_spend_inr": 240305.28,
+      "avg_credit_score": 589.3
+    },
+    {
+      "customer_id": "CUST002736",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.146,
+      "pca_2": 0.48,
+      "total_spend_inr": 59780.61,
+      "avg_credit_score": 626.0
+    },
+    {
+      "customer_id": "CUST037424",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.042,
+      "pca_2": 0.117,
+      "total_spend_inr": 85302.66,
+      "avg_credit_score": 646.8
+    },
+    {
+      "customer_id": "CUST046412",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.093,
+      "pca_2": 0.872,
+      "total_spend_inr": 17033.11,
+      "avg_credit_score": 635.4
+    },
+    {
+      "customer_id": "CUST050996",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.025,
+      "pca_2": 0.936,
+      "total_spend_inr": 37611.35,
+      "avg_credit_score": 637.6
+    },
+    {
+      "customer_id": "CUST048770",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.589,
+      "pca_2": 2.377,
+      "total_spend_inr": 4001.96,
+      "avg_credit_score": 504.3
+    },
+    {
+      "customer_id": "CUST033484",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.109,
+      "pca_2": 0.5,
+      "total_spend_inr": 65067.32,
+      "avg_credit_score": 699.2
+    },
+    {
+      "customer_id": "CUST017277",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.078,
+      "pca_2": 0.968,
+      "total_spend_inr": 35937.76,
+      "avg_credit_score": 535.3
+    },
+    {
+      "customer_id": "CUST047275",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.823,
+      "pca_2": -2.581,
+      "total_spend_inr": 23086.69,
+      "avg_credit_score": 519.5
+    },
+    {
+      "customer_id": "CUST036735",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.811,
+      "pca_2": 1.064,
+      "total_spend_inr": 10708.24,
+      "avg_credit_score": 479.5
+    },
+    {
+      "customer_id": "CUST034949",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.115,
+      "pca_2": -0.974,
+      "total_spend_inr": 726405.01,
+      "avg_credit_score": 643.0
+    },
+    {
+      "customer_id": "CUST079167",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.975,
+      "pca_2": 1.86,
+      "total_spend_inr": 4276.32,
+      "avg_credit_score": 554.3
+    },
+    {
+      "customer_id": "CUST004991",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.62,
+      "pca_2": 0.232,
+      "total_spend_inr": 108593.9,
+      "avg_credit_score": 639.9
+    },
+    {
+      "customer_id": "CUST014279",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.312,
+      "pca_2": 0.203,
+      "total_spend_inr": 97207.87,
+      "avg_credit_score": 622.4
+    },
+    {
+      "customer_id": "CUST050317",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.258,
+      "pca_2": 1.769,
+      "total_spend_inr": 16035.36,
+      "avg_credit_score": 547.0
+    },
+    {
+      "customer_id": "CUST075141",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.013,
+      "pca_2": 0.878,
+      "total_spend_inr": 45795.38,
+      "avg_credit_score": 534.0
+    },
+    {
+      "customer_id": "CUST011956",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.687,
+      "pca_2": -1.033,
+      "total_spend_inr": 682905.52,
+      "avg_credit_score": 585.8
+    },
+    {
+      "customer_id": "CUST073883",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.207,
+      "pca_2": 1.246,
+      "total_spend_inr": 26793.81,
+      "avg_credit_score": 605.9
+    },
+    {
+      "customer_id": "CUST008617",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.241,
+      "pca_2": -0.666,
+      "total_spend_inr": 322052.25,
+      "avg_credit_score": 548.8
+    },
+    {
+      "customer_id": "CUST062014",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.428,
+      "pca_2": -0.237,
+      "total_spend_inr": 264920.81,
+      "avg_credit_score": 482.1
+    },
+    {
+      "customer_id": "CUST000450",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.385,
+      "pca_2": -0.412,
+      "total_spend_inr": 286427.81,
+      "avg_credit_score": 504.3
+    },
+    {
+      "customer_id": "CUST073761",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.192,
+      "pca_2": -3.858,
+      "total_spend_inr": 193895.24,
+      "avg_credit_score": 541.7
+    },
+    {
+      "customer_id": "CUST020328",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.069,
+      "pca_2": 0.761,
+      "total_spend_inr": 48715.13,
+      "avg_credit_score": 627.8
+    },
+    {
+      "customer_id": "CUST061531",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.381,
+      "pca_2": 1.227,
+      "total_spend_inr": 27667.74,
+      "avg_credit_score": 688.0
+    },
+    {
+      "customer_id": "CUST025187",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.638,
+      "pca_2": -1.393,
+      "total_spend_inr": 3903.06,
+      "avg_credit_score": 693.3
+    },
+    {
+      "customer_id": "CUST014526",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.036,
+      "pca_2": 0.889,
+      "total_spend_inr": 40037.21,
+      "avg_credit_score": 552.6
+    },
+    {
+      "customer_id": "CUST037760",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.342,
+      "pca_2": -0.22,
+      "total_spend_inr": 86488.03,
+      "avg_credit_score": 612.0
+    },
+    {
+      "customer_id": "CUST040462",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.875,
+      "pca_2": -1.215,
+      "total_spend_inr": 777671.69,
+      "avg_credit_score": 558.3
+    },
+    {
+      "customer_id": "CUST026332",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -2.912,
+      "pca_2": -3.403,
+      "total_spend_inr": 90908.43,
+      "avg_credit_score": 673.8
+    },
+    {
+      "customer_id": "CUST036711",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.677,
+      "pca_2": 1.283,
+      "total_spend_inr": 18485.93,
+      "avg_credit_score": 516.6
+    },
+    {
+      "customer_id": "CUST017623",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.289,
+      "pca_2": 1.158,
+      "total_spend_inr": 30930.84,
+      "avg_credit_score": 633.3
+    },
+    {
+      "customer_id": "CUST051819",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.89,
+      "pca_2": 0.329,
+      "total_spend_inr": 90629.87,
+      "avg_credit_score": 558.3
+    },
+    {
+      "customer_id": "CUST057286",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.572,
+      "pca_2": 0.998,
+      "total_spend_inr": 23257.54,
+      "avg_credit_score": 786.5
+    },
+    {
+      "customer_id": "CUST050014",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.688,
+      "pca_2": 1.123,
+      "total_spend_inr": 21844.16,
+      "avg_credit_score": 647.6
+    },
+    {
+      "customer_id": "CUST011145",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.738,
+      "pca_2": 0.147,
+      "total_spend_inr": 103782.81,
+      "avg_credit_score": 680.4
+    },
+    {
+      "customer_id": "CUST060312",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.335,
+      "pca_2": 0.8,
+      "total_spend_inr": 15998.75,
+      "avg_credit_score": 526.3
+    },
+    {
+      "customer_id": "CUST010438",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.838,
+      "pca_2": -4.149,
+      "total_spend_inr": 323654.59,
+      "avg_credit_score": 505.0
+    },
+    {
+      "customer_id": "CUST071867",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -5.73,
+      "pca_2": -1.292,
+      "total_spend_inr": 2361.83,
+      "avg_credit_score": 639.0
+    },
+    {
+      "customer_id": "CUST060787",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.104,
+      "pca_2": 0.512,
+      "total_spend_inr": 58467.58,
+      "avg_credit_score": 597.0
+    },
+    {
+      "customer_id": "CUST052533",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.144,
+      "pca_2": -0.77,
+      "total_spend_inr": 350849.12,
+      "avg_credit_score": 619.3
+    },
+    {
+      "customer_id": "CUST033505",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -5.07,
+      "pca_2": -1.954,
+      "total_spend_inr": 4450.56,
+      "avg_credit_score": 767.0
+    },
+    {
+      "customer_id": "CUST052706",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.323,
+      "pca_2": 0.812,
+      "total_spend_inr": 54785.6,
+      "avg_credit_score": 612.3
+    },
+    {
+      "customer_id": "CUST024409",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.988,
+      "pca_2": 1.923,
+      "total_spend_inr": 9263.35,
+      "avg_credit_score": 676.0
+    },
+    {
+      "customer_id": "CUST014920",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.142,
+      "pca_2": -0.068,
+      "total_spend_inr": 63487.26,
+      "avg_credit_score": 589.3
+    },
+    {
+      "customer_id": "CUST041053",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.4,
+      "pca_2": 1.659,
+      "total_spend_inr": 9419.15,
+      "avg_credit_score": 527.0
+    },
+    {
+      "customer_id": "CUST060360",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.259,
+      "pca_2": -0.43,
+      "total_spend_inr": 135937.98,
+      "avg_credit_score": 633.5
+    },
+    {
+      "customer_id": "CUST001921",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.23,
+      "pca_2": 0.167,
+      "total_spend_inr": 131767.64,
+      "avg_credit_score": 567.2
+    },
+    {
+      "customer_id": "CUST078595",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.576,
+      "pca_2": -0.12,
+      "total_spend_inr": 134898.85,
+      "avg_credit_score": 379.3
+    },
+    {
+      "customer_id": "CUST011859",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.429,
+      "pca_2": 1.375,
+      "total_spend_inr": 9770.02,
+      "avg_credit_score": 629.3
+    },
+    {
+      "customer_id": "CUST053774",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.659,
+      "pca_2": -0.01,
+      "total_spend_inr": 130746.5,
+      "avg_credit_score": 622.7
+    },
+    {
+      "customer_id": "CUST001057",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.09,
+      "pca_2": -0.319,
+      "total_spend_inr": 238007.59,
+      "avg_credit_score": 603.3
+    },
+    {
+      "customer_id": "CUST017622",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.27,
+      "pca_2": -0.236,
+      "total_spend_inr": 230209.02,
+      "avg_credit_score": 491.1
+    },
+    {
+      "customer_id": "CUST078204",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.287,
+      "pca_2": 0.509,
+      "total_spend_inr": 67498.36,
+      "avg_credit_score": 601.4
+    },
+    {
+      "customer_id": "CUST032606",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.477,
+      "pca_2": -0.223,
+      "total_spend_inr": 278811.6,
+      "avg_credit_score": 556.4
+    },
+    {
+      "customer_id": "CUST022197",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.242,
+      "pca_2": 0.449,
+      "total_spend_inr": 54110.23,
+      "avg_credit_score": 591.0
+    },
+    {
+      "customer_id": "CUST051762",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.603,
+      "pca_2": -0.063,
+      "total_spend_inr": 126239.19,
+      "avg_credit_score": 731.4
+    },
+    {
+      "customer_id": "CUST071624",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.285,
+      "pca_2": 0.964,
+      "total_spend_inr": 23503.01,
+      "avg_credit_score": 625.4
+    },
+    {
+      "customer_id": "CUST074388",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.308,
+      "pca_2": 0.642,
+      "total_spend_inr": 52505.81,
+      "avg_credit_score": 777.9
+    },
+    {
+      "customer_id": "CUST064731",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.791,
+      "pca_2": -2.826,
+      "total_spend_inr": 28837.35,
+      "avg_credit_score": 538.7
+    },
+    {
+      "customer_id": "CUST059256",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.398,
+      "pca_2": 1.202,
+      "total_spend_inr": 24175.25,
+      "avg_credit_score": 633.0
+    },
+    {
+      "customer_id": "CUST021752",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.024,
+      "pca_2": -3.493,
+      "total_spend_inr": 78332.8,
+      "avg_credit_score": 515.3
+    },
+    {
+      "customer_id": "CUST016924",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.202,
+      "pca_2": -0.221,
+      "total_spend_inr": 207560.26,
+      "avg_credit_score": 577.5
+    },
+    {
+      "customer_id": "CUST020916",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.035,
+      "pca_2": 1.463,
+      "total_spend_inr": 13363.83,
+      "avg_credit_score": 604.7
+    },
+    {
+      "customer_id": "CUST034535",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.032,
+      "pca_2": -0.708,
+      "total_spend_inr": 290691.65,
+      "avg_credit_score": 578.5
+    },
+    {
+      "customer_id": "CUST020648",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.245,
+      "pca_2": 1.083,
+      "total_spend_inr": 35513.88,
+      "avg_credit_score": 594.9
+    },
+    {
+      "customer_id": "CUST028643",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.193,
+      "pca_2": -0.132,
+      "total_spend_inr": 64059.32,
+      "avg_credit_score": 525.7
+    },
+    {
+      "customer_id": "CUST069463",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.338,
+      "pca_2": -0.702,
+      "total_spend_inr": 181692.53,
+      "avg_credit_score": 563.7
+    },
+    {
+      "customer_id": "CUST045234",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.591,
+      "pca_2": 1.828,
+      "total_spend_inr": 2967.89,
+      "avg_credit_score": 572.5
+    },
+    {
+      "customer_id": "CUST045062",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.419,
+      "pca_2": 0.688,
+      "total_spend_inr": 58851.93,
+      "avg_credit_score": 699.0
+    },
+    {
+      "customer_id": "CUST060030",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.779,
+      "pca_2": -1.986,
+      "total_spend_inr": 2838177.67,
+      "avg_credit_score": 574.8
+    },
+    {
+      "customer_id": "CUST051644",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.898,
+      "pca_2": -0.748,
+      "total_spend_inr": 233206.73,
+      "avg_credit_score": 614.0
+    },
+    {
+      "customer_id": "CUST055809",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.295,
+      "pca_2": 1.132,
+      "total_spend_inr": 29697.46,
+      "avg_credit_score": 526.8
+    },
+    {
+      "customer_id": "CUST072842",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.26,
+      "pca_2": 0.387,
+      "total_spend_inr": 57744.64,
+      "avg_credit_score": 562.0
+    },
+    {
+      "customer_id": "CUST034708",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.735,
+      "pca_2": -1.058,
+      "total_spend_inr": 676690.99,
+      "avg_credit_score": 539.3
+    },
+    {
+      "customer_id": "CUST037348",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -5.637,
+      "pca_2": -0.851,
+      "total_spend_inr": 1504.16,
+      "avg_credit_score": 724.0
+    },
+    {
+      "customer_id": "CUST059445",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.243,
+      "pca_2": -0.36,
+      "total_spend_inr": 274368.17,
+      "avg_credit_score": 482.1
+    },
+    {
+      "customer_id": "CUST060908",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.794,
+      "pca_2": -2.541,
+      "total_spend_inr": 22171.16,
+      "avg_credit_score": 701.8
+    },
+    {
+      "customer_id": "CUST077255",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.18,
+      "pca_2": 0.196,
+      "total_spend_inr": 56758.09,
+      "avg_credit_score": 579.0
+    },
+    {
+      "customer_id": "CUST032520",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.702,
+      "pca_2": -1.17,
+      "total_spend_inr": 683246.29,
+      "avg_credit_score": 704.7
+    },
+    {
+      "customer_id": "CUST058106",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.301,
+      "pca_2": 0.238,
+      "total_spend_inr": 69291.57,
+      "avg_credit_score": 671.4
+    },
+    {
+      "customer_id": "CUST071051",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.936,
+      "pca_2": -4.413,
+      "total_spend_inr": 365296.19,
+      "avg_credit_score": 582.3
+    },
+    {
+      "customer_id": "CUST070705",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.108,
+      "pca_2": 1.256,
+      "total_spend_inr": 27295.33,
+      "avg_credit_score": 666.2
+    },
+    {
+      "customer_id": "CUST066566",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.025,
+      "pca_2": -0.25,
+      "total_spend_inr": 243213.8,
+      "avg_credit_score": 668.0
+    },
+    {
+      "customer_id": "CUST060501",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.521,
+      "pca_2": -0.419,
+      "total_spend_inr": 258526.17,
+      "avg_credit_score": 538.8
+    },
+    {
+      "customer_id": "CUST053056",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.129,
+      "pca_2": 0.39,
+      "total_spend_inr": 50637.28,
+      "avg_credit_score": 664.5
+    },
+    {
+      "customer_id": "CUST069238",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.814,
+      "pca_2": -0.663,
+      "total_spend_inr": 251060.14,
+      "avg_credit_score": 559.0
+    },
+    {
+      "customer_id": "CUST012858",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.497,
+      "pca_2": 1.037,
+      "total_spend_inr": 24282.87,
+      "avg_credit_score": 636.9
+    },
+    {
+      "customer_id": "CUST046146",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.356,
+      "pca_2": 0.257,
+      "total_spend_inr": 90984.82,
+      "avg_credit_score": 568.6
+    },
+    {
+      "customer_id": "CUST013808",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.102,
+      "pca_2": 0.256,
+      "total_spend_inr": 76084.79,
+      "avg_credit_score": 639.0
+    },
+    {
+      "customer_id": "CUST074512",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.272,
+      "pca_2": 1.019,
+      "total_spend_inr": 31099.08,
+      "avg_credit_score": 630.9
+    },
+    {
+      "customer_id": "CUST013225",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.891,
+      "pca_2": -0.211,
+      "total_spend_inr": 180014.79,
+      "avg_credit_score": 562.7
+    },
+    {
+      "customer_id": "CUST006777",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.309,
+      "pca_2": 0.553,
+      "total_spend_inr": 65095.64,
+      "avg_credit_score": 617.6
+    },
+    {
+      "customer_id": "CUST001643",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.231,
+      "pca_2": 0.247,
+      "total_spend_inr": 51442.72,
+      "avg_credit_score": 643.6
+    },
+    {
+      "customer_id": "CUST046547",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.519,
+      "pca_2": -0.713,
+      "total_spend_inr": 280135.5,
+      "avg_credit_score": 655.1
+    },
+    {
+      "customer_id": "CUST070950",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.127,
+      "pca_2": -1.171,
+      "total_spend_inr": 448093.85,
+      "avg_credit_score": 560.4
+    },
+    {
+      "customer_id": "CUST055738",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.261,
+      "pca_2": -0.388,
+      "total_spend_inr": 283293.0,
+      "avg_credit_score": 625.5
+    },
+    {
+      "customer_id": "CUST035314",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.273,
+      "pca_2": -0.089,
+      "total_spend_inr": 134790.32,
+      "avg_credit_score": 555.8
+    },
+    {
+      "customer_id": "CUST066731",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.644,
+      "pca_2": -1.001,
+      "total_spend_inr": 664011.83,
+      "avg_credit_score": 469.1
+    },
+    {
+      "customer_id": "CUST052977",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.722,
+      "pca_2": 0.305,
+      "total_spend_inr": 129338.85,
+      "avg_credit_score": 613.5
+    },
+    {
+      "customer_id": "CUST026554",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.014,
+      "pca_2": 0.096,
+      "total_spend_inr": 78647.01,
+      "avg_credit_score": 440.4
+    },
+    {
+      "customer_id": "CUST021943",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.003,
+      "pca_2": 1.651,
+      "total_spend_inr": 18833.58,
+      "avg_credit_score": 607.0
+    },
+    {
+      "customer_id": "CUST067671",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.031,
+      "pca_2": 0.531,
+      "total_spend_inr": 94722.92,
+      "avg_credit_score": 668.9
+    },
+    {
+      "customer_id": "CUST063280",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.445,
+      "pca_2": -0.938,
+      "total_spend_inr": 239012.65,
+      "avg_credit_score": 585.2
+    },
+    {
+      "customer_id": "CUST033444",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.705,
+      "pca_2": 1.558,
+      "total_spend_inr": 12382.8,
+      "avg_credit_score": 594.4
+    },
+    {
+      "customer_id": "CUST045923",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.217,
+      "pca_2": 1.667,
+      "total_spend_inr": 9731.82,
+      "avg_credit_score": 547.3
+    },
+    {
+      "customer_id": "CUST006481",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.961,
+      "pca_2": -1.136,
+      "total_spend_inr": 825579.78,
+      "avg_credit_score": 635.1
+    },
+    {
+      "customer_id": "CUST008405",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.366,
+      "pca_2": 1.145,
+      "total_spend_inr": 25553.33,
+      "avg_credit_score": 625.6
+    },
+    {
+      "customer_id": "CUST043478",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.151,
+      "pca_2": 0.03,
+      "total_spend_inr": 148851.93,
+      "avg_credit_score": 527.4
+    },
+    {
+      "customer_id": "CUST071868",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.826,
+      "pca_2": 2.084,
+      "total_spend_inr": 3487.05,
+      "avg_credit_score": 556.7
+    },
+    {
+      "customer_id": "CUST023650",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.372,
+      "pca_2": -0.864,
+      "total_spend_inr": 411519.0,
+      "avg_credit_score": 585.1
+    },
+    {
+      "customer_id": "CUST038856",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.66,
+      "pca_2": 1.203,
+      "total_spend_inr": 21335.06,
+      "avg_credit_score": 712.0
+    },
+    {
+      "customer_id": "CUST043741",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.625,
+      "pca_2": -1.187,
+      "total_spend_inr": 1054500.72,
+      "avg_credit_score": 593.8
+    },
+    {
+      "customer_id": "CUST000859",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.905,
+      "pca_2": -0.837,
+      "total_spend_inr": 622857.87,
+      "avg_credit_score": 672.3
+    },
+    {
+      "customer_id": "CUST017978",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.473,
+      "pca_2": 0.169,
+      "total_spend_inr": 124484.28,
+      "avg_credit_score": 587.2
+    },
+    {
+      "customer_id": "CUST057267",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -4.0,
+      "pca_2": -2.774,
+      "total_spend_inr": 21700.89,
+      "avg_credit_score": 605.5
+    },
+    {
+      "customer_id": "CUST052875",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.598,
+      "pca_2": 1.093,
+      "total_spend_inr": 24257.98,
+      "avg_credit_score": 639.4
+    },
+    {
+      "customer_id": "CUST013540",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.496,
+      "pca_2": 0.694,
+      "total_spend_inr": 35465.37,
+      "avg_credit_score": 663.0
+    },
+    {
+      "customer_id": "CUST036728",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.83,
+      "pca_2": -0.142,
+      "total_spend_inr": 176327.77,
+      "avg_credit_score": 474.8
+    },
+    {
+      "customer_id": "CUST077534",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.955,
+      "pca_2": 1.368,
+      "total_spend_inr": 12179.69,
+      "avg_credit_score": 570.8
+    },
+    {
+      "customer_id": "CUST016341",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.739,
+      "pca_2": 0.89,
+      "total_spend_inr": 27033.38,
+      "avg_credit_score": 678.8
+    },
+    {
+      "customer_id": "CUST021055",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -5.862,
+      "pca_2": -1.252,
+      "total_spend_inr": 1506.37,
+      "avg_credit_score": 518.0
+    },
+    {
+      "customer_id": "CUST011185",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.408,
+      "pca_2": 1.543,
+      "total_spend_inr": 17326.77,
+      "avg_credit_score": 571.8
+    },
+    {
+      "customer_id": "CUST025201",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.044,
+      "pca_2": 0.68,
+      "total_spend_inr": 41688.13,
+      "avg_credit_score": 468.2
+    },
+    {
+      "customer_id": "CUST057288",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.442,
+      "pca_2": 2.067,
+      "total_spend_inr": 5974.72,
+      "avg_credit_score": 574.4
+    },
+    {
+      "customer_id": "CUST056407",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.815,
+      "pca_2": 0.004,
+      "total_spend_inr": 146316.81,
+      "avg_credit_score": 688.4
+    },
+    {
+      "customer_id": "CUST020230",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.716,
+      "pca_2": 0.55,
+      "total_spend_inr": 76594.39,
+      "avg_credit_score": 606.4
+    },
+    {
+      "customer_id": "CUST074310",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 2.131,
+      "pca_2": -1.719,
+      "total_spend_inr": 1406914.2,
+      "avg_credit_score": 633.0
+    },
+    {
+      "customer_id": "CUST047229",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.913,
+      "pca_2": 0.175,
+      "total_spend_inr": 119421.21,
+      "avg_credit_score": 643.1
+    },
+    {
+      "customer_id": "CUST015043",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.534,
+      "pca_2": 0.626,
+      "total_spend_inr": 36646.69,
+      "avg_credit_score": 647.4
+    },
+    {
+      "customer_id": "CUST007447",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.532,
+      "pca_2": 0.595,
+      "total_spend_inr": 31167.16,
+      "avg_credit_score": 508.6
+    },
+    {
+      "customer_id": "CUST026029",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.815,
+      "pca_2": -0.064,
+      "total_spend_inr": 132088.19,
+      "avg_credit_score": 638.5
+    },
+    {
+      "customer_id": "CUST074936",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.344,
+      "pca_2": -0.445,
+      "total_spend_inr": 286647.29,
+      "avg_credit_score": 522.8
+    },
+    {
+      "customer_id": "CUST010646",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.139,
+      "pca_2": 0.3,
+      "total_spend_inr": 73112.61,
+      "avg_credit_score": 443.0
+    },
+    {
+      "customer_id": "CUST046855",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.713,
+      "pca_2": 1.112,
+      "total_spend_inr": 20059.35,
+      "avg_credit_score": 600.1
+    },
+    {
+      "customer_id": "CUST043365",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.022,
+      "pca_2": 0.737,
+      "total_spend_inr": 35752.12,
+      "avg_credit_score": 469.7
+    },
+    {
+      "customer_id": "CUST055310",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.28,
+      "pca_2": -0.372,
+      "total_spend_inr": 152967.75,
+      "avg_credit_score": 508.2
+    },
+    {
+      "customer_id": "CUST024610",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -1.635,
+      "pca_2": -5.53,
+      "total_spend_inr": 926278.31,
+      "avg_credit_score": 401.0
+    },
+    {
+      "customer_id": "CUST035397",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.087,
+      "pca_2": 0.275,
+      "total_spend_inr": 62172.72,
+      "avg_credit_score": 696.7
+    },
+    {
+      "customer_id": "CUST076580",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.327,
+      "pca_2": -0.302,
+      "total_spend_inr": 134640.73,
+      "avg_credit_score": 690.3
+    },
+    {
+      "customer_id": "CUST072165",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.114,
+      "pca_2": 0.381,
+      "total_spend_inr": 130624.39,
+      "avg_credit_score": 611.7
+    },
+    {
+      "customer_id": "CUST023500",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.982,
+      "pca_2": -0.287,
+      "total_spend_inr": 218986.77,
+      "avg_credit_score": 607.5
+    },
+    {
+      "customer_id": "CUST068504",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -2.346,
+      "pca_2": 2.853,
+      "total_spend_inr": 1797.07,
+      "avg_credit_score": 563.7
+    },
+    {
+      "customer_id": "CUST017846",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.247,
+      "pca_2": -0.527,
+      "total_spend_inr": 306373.03,
+      "avg_credit_score": 539.6
+    },
+    {
+      "customer_id": "CUST000250",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.742,
+      "pca_2": -0.523,
+      "total_spend_inr": 395824.92,
+      "avg_credit_score": 579.2
+    },
+    {
+      "customer_id": "CUST040536",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.154,
+      "pca_2": 0.606,
+      "total_spend_inr": 50231.81,
+      "avg_credit_score": 648.4
+    },
+    {
+      "customer_id": "CUST025640",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.208,
+      "pca_2": 0.913,
+      "total_spend_inr": 30171.52,
+      "avg_credit_score": 539.8
+    },
+    {
+      "customer_id": "CUST045356",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.515,
+      "pca_2": -0.681,
+      "total_spend_inr": 369885.83,
+      "avg_credit_score": 635.8
+    },
+    {
+      "customer_id": "CUST047368",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.08,
+      "pca_2": 0.526,
+      "total_spend_inr": 59679.59,
+      "avg_credit_score": 623.3
+    },
+    {
+      "customer_id": "CUST007359",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.399,
+      "pca_2": -3.029,
+      "total_spend_inr": 45311.32,
+      "avg_credit_score": 514.8
+    },
+    {
+      "customer_id": "CUST066275",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.291,
+      "pca_2": 1.448,
+      "total_spend_inr": 10161.55,
+      "avg_credit_score": 593.5
+    },
+    {
+      "customer_id": "CUST071700",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.29,
+      "pca_2": 1.464,
+      "total_spend_inr": 18764.3,
+      "avg_credit_score": 547.6
+    },
+    {
+      "customer_id": "CUST062543",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.125,
+      "pca_2": 0.507,
+      "total_spend_inr": 46295.63,
+      "avg_credit_score": 626.6
+    },
+    {
+      "customer_id": "CUST004642",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.945,
+      "pca_2": 1.536,
+      "total_spend_inr": 13690.23,
+      "avg_credit_score": 672.7
+    },
+    {
+      "customer_id": "CUST037040",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.709,
+      "pca_2": -1.094,
+      "total_spend_inr": 748317.85,
+      "avg_credit_score": 607.0
+    },
+    {
+      "customer_id": "CUST040438",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.661,
+      "pca_2": 0.989,
+      "total_spend_inr": 22768.5,
+      "avg_credit_score": 555.5
+    },
+    {
+      "customer_id": "CUST068482",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.414,
+      "pca_2": -0.515,
+      "total_spend_inr": 369559.57,
+      "avg_credit_score": 485.4
+    },
+    {
+      "customer_id": "CUST011551",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.033,
+      "pca_2": -0.033,
+      "total_spend_inr": 135546.63,
+      "avg_credit_score": 533.7
+    },
+    {
+      "customer_id": "CUST037403",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.818,
+      "pca_2": 0.421,
+      "total_spend_inr": 103378.68,
+      "avg_credit_score": 528.6
+    },
+    {
+      "customer_id": "CUST061799",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.646,
+      "pca_2": -0.339,
+      "total_spend_inr": 156597.45,
+      "avg_credit_score": 561.2
+    },
+    {
+      "customer_id": "CUST066494",
+      "cluster_id": 2,
+      "segment_label": "Low-Spend Non-Loan (Standard-Balance)",
+      "pca_1": -3.743,
+      "pca_2": -1.837,
+      "total_spend_inr": 11446.66,
+      "avg_credit_score": 658.6
+    },
+    {
+      "customer_id": "CUST079301",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 1.691,
+      "pca_2": -1.086,
+      "total_spend_inr": 630622.67,
+      "avg_credit_score": 587.4
+    },
+    {
+      "customer_id": "CUST017407",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.19,
+      "pca_2": 0.188,
+      "total_spend_inr": 101217.85,
+      "avg_credit_score": 655.2
+    },
+    {
+      "customer_id": "CUST000247",
+      "cluster_id": 1,
+      "segment_label": "High-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.667,
+      "pca_2": -0.134,
+      "total_spend_inr": 148113.51,
+      "avg_credit_score": 539.0
+    },
+    {
+      "customer_id": "CUST001160",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -0.74,
+      "pca_2": 1.321,
+      "total_spend_inr": 17909.63,
+      "avg_credit_score": 467.7
+    },
+    {
+      "customer_id": "CUST027213",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": 0.155,
+      "pca_2": 0.566,
+      "total_spend_inr": 53968.56,
+      "avg_credit_score": 608.3
+    },
+    {
+      "customer_id": "CUST058320",
+      "cluster_id": 0,
+      "segment_label": "Low-Spend Loan-Active (Standard-Balance)",
+      "pca_1": -1.661,
+      "pca_2": 1.986,
+      "total_spend_inr": 5075.5,
+      "avg_credit_score": 620.5
+    }
+  ]
+}

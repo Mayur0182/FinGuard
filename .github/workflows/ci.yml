@@ -1,0 +1,26 @@
+name: FinGuard India 360 CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-backend-and-frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Verify Python syntax
+        run: python -m py_compile src/ingestion/etl_pipeline.py src/analytics/sql_queries_catalog.py src/analytics/statistical_research.py src/models/train_fraud_models.py src/models/customer_segmentation.py src/models/financial_forecasting.py backend/main.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+      - name: Build React TypeScript Frontend
+        working-directory: frontend
+        run: npm ci && npm run build

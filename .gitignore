@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large raw/processed data & model binaries (reproducible via pipeline)
+data/official/
+data/synthetic/
+data/parquet/
+data/processed/*.duckdb
+models/*.joblib
+models/*.db
+mlruns/
+
+# Frontend build & deps
+frontend/node_modules/
+frontend/dist/
+
+# Secrets & OS
+.env
+.DS_Store
+Thumbs.db
+
+data/source/
+data/processed/*.sqlite
+data/processed/*.parquet
+models/*.joblib
+.venv/
